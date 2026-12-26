@@ -260,14 +260,14 @@
                 "destination": "Flet {modifier} mod {destination}"
             },
             "left": {
-                "default": "Flet til venstre",
-                "name": "Flet til venstre ad {way_name}",
-                "destination": "Flet til venstre mod {destination}"
+                "default": "Flet {modifier}",
+                "name": "Flet {modifier} ad {way_name}",
+                "destination": "Flet {modifier} mod {destination}"
             },
             "right": {
-                "default": "Flet til højre",
-                "name": "Flet til højre ad {way_name}",
-                "destination": "Flet til højre mod {destination}"
+                "default": "Flet {modifier}",
+                "name": "Flet {modifier} ad {way_name}",
+                "destination": "Flet {modifier} mod {destination}"
             },
             "straight": {
                 "default": "Flet",
@@ -307,14 +307,14 @@
                 "destination": "Fortsæt {modifier} mod {destination}"
             },
             "left": {
-                "default": "Fortsæt til venstre",
-                "name": "Fortsæt til venstre ad {way_name}",
-                "destination": "Fortsæt til venstre mod {destination}"
+                "default": "Fortsæt {modifier}",
+                "name": "Fortsæt {modifier} ad {way_name}",
+                "destination": "Fortsæt {modifier} mod {destination}"
             },
             "right": {
-                "default": "Fortsæt til højre",
-                "name": "Fortsæt til højre ad {way_name}",
-                "destination": "Fortsæt til højre mod {destination}"
+                "default": "Fortsæt {modifier}",
+                "name": "Fortsæt {modifier} ad {way_name}",
+                "destination": "Fortsæt {modifier} mod {destination}"
             },
             "straight": {
                 "default": "Fortsæt ligeud",

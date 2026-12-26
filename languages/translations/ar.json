@@ -123,16 +123,16 @@
                 "exit": "انعطف {modifier}ا على {way_name}"
             },
             "left": {
-                "default": "انعطف يسارا",
-                "name": "انعطف يسارا لتبقى على {way_name}",
-                "destination": "انعطف يسارا نحو {destination}",
-                "exit": "انعطف يسارا على {way_name}"
+                "default": "انعطف {modifier}ا",
+                "name": "انعطف {modifier}ا لتبقى على {way_name}",
+                "destination": "انعطف {modifier}ا نحو {destination}",
+                "exit": "انعطف {modifier}ا على {way_name}"
             },
             "right": {
-                "default": "انعطف يمينا",
-                "name": "انعطف يمينا لتبقى على {way_name}",
-                "destination": "انعطف يمينا نحو {destination}",
-                "exit": "انعطف يمينا على {way_name}"
+                "default": "انعطف {modifier}ا",
+                "name": "انعطف {modifier}ا لتبقى على {way_name}",
+                "destination": "انعطف {modifier}ا نحو {destination}",
+                "exit": "انعطف {modifier}ا على {way_name}"
             },
             "straight": {
                 "default": "تابع قدما",
@@ -187,16 +187,16 @@
                 "junction_name": "انعطف {modifier}ا على {junction_name}"
             },
             "left": {
-                "default": "انعطف يسارا",
-                "name": "انعطف يسارا على {way_name}",
-                "destination": "انعطف يسارا نحو {destination}",
-                "junction_name": "انعطف يسارا على {junction_name}"
+                "default": "انعطف {modifier}ا",
+                "name": "انعطف {modifier}ا على {way_name}",
+                "destination": "انعطف {modifier}ا نحو {destination}",
+                "junction_name": "انعطف {modifier}ا على {junction_name}"
             },
             "right": {
-                "default": "انعطف يمينا",
-                "name": "انعطف يمينا على {way_name}",
-                "destination": "انعطف يمينا نحو {destination}",
-                "junction_name": "انعطف يمينا على {junction_name}"
+                "default": "انعطف {modifier}ا",
+                "name": "انعطف {modifier}ا على {way_name}",
+                "destination": "انعطف {modifier}ا نحو {destination}",
+                "junction_name": "انعطف {modifier}ا على {junction_name}"
             },
             "straight": {
                 "default": "تابع قدماً",
@@ -218,14 +218,14 @@
                 "destination": "توجّه نحو {modifier} لمسافة {distance} "
             },
             "left": {
-                "default": " توجّه يسار",
-                "name": "الزم يسار على {way_name}",
-                "destination": "توجّه نحو يسار لمسافة {distance} "
+                "default": " توجّه {modifier}",
+                "name": "الزم {modifier} على {way_name}",
+                "destination": "توجّه نحو {modifier} لمسافة {distance} "
             },
             "right": {
-                "default": " توجّه يمين",
-                "name": "الزم يمين على {way_name}",
-                "destination": "توجّه نحو يمين لمسافة {distance} "
+                "default": " توجّه {modifier}",
+                "name": "الزم {modifier} على {way_name}",
+                "destination": "توجّه نحو {modifier} لمسافة {distance} "
             },
             "slight left": {
                 "default": "انعطف يساراً قليلاً",
@@ -260,14 +260,14 @@
                 "destination": "انعطف {modifier} باتجاه {destination}"
             },
             "left": {
-                "default": "انعطف يسار",
-                "name": "انعطف يسار على {way_name}",
-                "destination": "انعطف يسار باتجاه {destination}"
+                "default": "انعطف {modifier}",
+                "name": "انعطف {modifier} على {way_name}",
+                "destination": "انعطف {modifier} باتجاه {destination}"
             },
             "right": {
-                "default": "انعطف يمين",
-                "name": "انعطف يمين على {way_name}",
-                "destination": "انعطف يمين باتجاه {destination}"
+                "default": "انعطف {modifier}",
+                "name": "انعطف {modifier} على {way_name}",
+                "destination": "انعطف {modifier} باتجاه {destination}"
             },
             "straight": {
                 "default": "تابع قدماً",
@@ -307,14 +307,14 @@
                 "destination": "تابع {modifier} نحو {destination}"
             },
             "left": {
-                "default": "تابع يسارا",
-                "name": "تابع يسارا على {way_name}",
-                "destination": "تابع يسار نحو {destination}"
+                "default": "تابع {modifier}ا",
+                "name": "تابع {modifier}ا على {way_name}",
+                "destination": "تابع {modifier} نحو {destination}"
             },
             "right": {
-                "default": "تابع يمينا",
-                "name": "تابع يمينا على {way_name}",
-                "destination": "تابع يمين نحو {destination}"
+                "default": "تابع {modifier}ا",
+                "name": "تابع {modifier}ا على {way_name}",
+                "destination": "تابع {modifier} نحو {destination}"
             },
             "straight": {
                 "default": "تابع قدما",

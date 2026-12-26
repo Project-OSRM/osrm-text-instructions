@@ -123,16 +123,16 @@
                 "exit": "Virați {modifier} pe {way_name}"
             },
             "left": {
-                "default": "Virați stânga",
-                "name": "Virați stânga pe {way_name}",
-                "destination": "Virați stânga spre {destination}",
-                "exit": "Virați stânga pe {way_name}"
+                "default": "Virați {modifier}",
+                "name": "Virați {modifier} pe {way_name}",
+                "destination": "Virați {modifier} spre {destination}",
+                "exit": "Virați {modifier} pe {way_name}"
             },
             "right": {
-                "default": "Virați dreapta",
-                "name": "Virați dreapta pe {way_name}",
-                "destination": "Virați dreapta spre {destination}",
-                "exit": "Virați dreapta pe {way_name}"
+                "default": "Virați {modifier}",
+                "name": "Virați {modifier} pe {way_name}",
+                "destination": "Virați {modifier} spre {destination}",
+                "exit": "Virați {modifier} pe {way_name}"
             },
             "straight": {
                 "default": "Mergeți înainte",
@@ -187,16 +187,16 @@
                 "junction_name": "Virați {modifier} la {junction_name}"
             },
             "left": {
-                "default": "Virați stânga",
-                "name": "Virați stânga pe {way_name}",
-                "destination": "Virați stânga spre {destination}",
-                "junction_name": "Virați stânga la {junction_name}"
+                "default": "Virați {modifier}",
+                "name": "Virați {modifier} pe {way_name}",
+                "destination": "Virați {modifier} spre {destination}",
+                "junction_name": "Virați {modifier} la {junction_name}"
             },
             "right": {
-                "default": "Virați dreapta",
-                "name": "Virați dreapta pe {way_name}",
-                "destination": "Virați dreapta spre {destination}",
-                "junction_name": "Virați dreapta la {junction_name}"
+                "default": "Virați {modifier}",
+                "name": "Virați {modifier} pe {way_name}",
+                "destination": "Virați {modifier} spre {destination}",
+                "junction_name": "Virați {modifier} la {junction_name}"
             },
             "straight": {
                 "default": "Continuați înainte",
@@ -218,14 +218,14 @@
                 "destination": "Țineți {modifier} la bifurcație spre {destination}"
             },
             "left": {
-                "default": "Țineți stânga la bifurcație",
-                "name": "Țineți stânga la bifurcație pe {way_name}",
-                "destination": "Țineți stânga la bifurcație spre {destination}"
+                "default": "Țineți {modifier} la bifurcație",
+                "name": "Țineți {modifier} la bifurcație pe {way_name}",
+                "destination": "Țineți {modifier} la bifurcație spre {destination}"
             },
             "right": {
-                "default": "Țineți dreapta la bifurcație",
-                "name": "Țineți dreapta la bifurcație pe {way_name}",
-                "destination": "Țineți dreapta la bifurcație spre {destination}"
+                "default": "Țineți {modifier} la bifurcație",
+                "name": "Țineți {modifier} la bifurcație pe {way_name}",
+                "destination": "Țineți {modifier} la bifurcație spre {destination}"
             },
             "slight left": {
                 "default": "Țineți pe stânga la bifurcație",
@@ -260,14 +260,14 @@
                 "destination": "Intrați în {modifier} spre {destination}"
             },
             "left": {
-                "default": "Intrați în stânga",
-                "name": "Intrați în stânga pe {way_name}",
-                "destination": "Intrați în stânga spre {destination}"
+                "default": "Intrați în {modifier}",
+                "name": "Intrați în {modifier} pe {way_name}",
+                "destination": "Intrați în {modifier} spre {destination}"
             },
             "right": {
-                "default": "Intrați în dreapta",
-                "name": "Intrați în dreapta pe {way_name}",
-                "destination": "Intrați în dreapta spre {destination}"
+                "default": "Intrați în {modifier}",
+                "name": "Intrați în {modifier} pe {way_name}",
+                "destination": "Intrați în {modifier} spre {destination}"
             },
             "straight": {
                 "default": "Intrați",
@@ -307,14 +307,14 @@
                 "destination": "Continuați {modifier} spre {destination}"
             },
             "left": {
-                "default": "Continuați stânga",
-                "name": "Continuați stânga pe {way_name}",
-                "destination": "Continuați stânga spre {destination}"
+                "default": "Continuați {modifier}",
+                "name": "Continuați {modifier} pe {way_name}",
+                "destination": "Continuați {modifier} spre {destination}"
             },
             "right": {
-                "default": "Continuați dreapta",
-                "name": "Continuați dreapta pe {way_name}",
-                "destination": "Continuați dreapta spre {destination}"
+                "default": "Continuați {modifier}",
+                "name": "Continuați {modifier} pe {way_name}",
+                "destination": "Continuați {modifier} spre {destination}"
             },
             "straight": {
                 "default": "Continuați înainte",

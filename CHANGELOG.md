@@ -3,7 +3,7 @@ All notable changes to this project will be documented in this file. For change 
 
 ## Unreleased
 - Add TypeScript support. [#321](https://github.com/Project-OSRM/osrm-text-instructions/pull/321)
-- Fixed `continue`, `end of road`, `fork`, `merge`, and `new name` maneuver types relying on the default `modifier` subkey by adding explicit `left` and `right` instructions. Fixes #240
+- Fixed `continue`, `end of road`, `fork`, `merge`, and `new name` maneuver types relying on the default `modifier` subkey by adding explicit `left` and `right` instructions. The direction word in those instructions stays a `{modifier}` token, so a `formatToken` callback still sees it and can format it. Fixes #240
 
 ## 0.15.0 2024-03-03
 

@@ -52,3 +52,23 @@ tape.test('v5 compiles a bare left or right from the explicit instruction', func
     });
     assert.end();
 });
+
+tape.test('v5 keeps the direction word as a token for formatToken', function(assert) {
+    var v5 = compiler('v5');
+    var tag = function(name, value) {
+        return name === 'modifier' ? '[' + value + ']' : value;
+    };
+    Object.keys(instructions).forEach(function(code) {
+        MANEUVERS.forEach(function(maneuver) {
+            MODIFIERS.forEach(function(modifier) {
+                var step = {maneuver: {type: maneuver,
+                    modifier: modifier}};
+                assert.ok(
+                    v5.compile(code, step, {formatToken: tag}).indexOf('[') !== -1,
+                    code + ': ' + maneuver + ' ' + modifier + ' keeps its direction word formattable'
+                );
+            });
+        });
+    });
+    assert.end();
+});
