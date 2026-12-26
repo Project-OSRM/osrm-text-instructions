@@ -122,6 +122,18 @@
                 "destination": "{modifier}行驶，{destination}方向",
                 "exit": "{modifier}行驶，驶入{way_name}"
             },
+            "left": {
+                "default": "向左行驶",
+                "name": "在{way_name}上继续向左行驶",
+                "destination": "向左行驶，{destination}方向",
+                "exit": "向左行驶，驶入{way_name}"
+            },
+            "right": {
+                "default": "向右行驶",
+                "name": "在{way_name}上继续向右行驶",
+                "destination": "向右行驶，{destination}方向",
+                "exit": "向右行驶，驶入{way_name}"
+            },
             "straight": {
                 "default": "继续直行",
                 "name": "在{way_name}上继续直行",
@@ -174,6 +186,18 @@
                 "destination": "{modifier}行驶，前往{destination}",
                 "junction_name": "Turn {modifier} at {junction_name}"
             },
+            "left": {
+                "default": "向左行驶",
+                "name": "向左行驶，驶入{way_name}",
+                "destination": "向左行驶，前往{destination}",
+                "junction_name": "Turn 向左 at {junction_name}"
+            },
+            "right": {
+                "default": "向右行驶",
+                "name": "向右行驶，驶入{way_name}",
+                "destination": "向右行驶，前往{destination}",
+                "junction_name": "Turn 向右 at {junction_name}"
+            },
             "straight": {
                 "default": "继续直行",
                 "name": "继续直行，驶入{way_name}",
@@ -192,6 +216,16 @@
                 "default": "在岔道保持{modifier}",
                 "name": "在岔道口保持{modifier}，驶入{way_name}",
                 "destination": "在岔道口保持{modifier}，前往{destination}"
+            },
+            "left": {
+                "default": "在岔道保持向左",
+                "name": "在岔道口保持向左，驶入{way_name}",
+                "destination": "在岔道口保持向左，前往{destination}"
+            },
+            "right": {
+                "default": "在岔道保持向右",
+                "name": "在岔道口保持向右，驶入{way_name}",
+                "destination": "在岔道口保持向右，前往{destination}"
             },
             "slight left": {
                 "default": "在岔道口保持左侧行驶",
@@ -224,6 +258,16 @@
                 "default": "{modifier}并道",
                 "name": "{modifier}并道，驶入{way_name}",
                 "destination": "{modifier}并道，前往{destination}"
+            },
+            "left": {
+                "default": "向左并道",
+                "name": "向左并道，驶入{way_name}",
+                "destination": "向左并道，前往{destination}"
+            },
+            "right": {
+                "default": "向右并道",
+                "name": "向右并道，驶入{way_name}",
+                "destination": "向右并道，前往{destination}"
             },
             "straight": {
                 "default": "直行并道",
@@ -261,6 +305,16 @@
                 "default": "继续{modifier}",
                 "name": "继续{modifier}，驶入{way_name}",
                 "destination": "继续{modifier}，前往{destination}"
+            },
+            "left": {
+                "default": "继续向左",
+                "name": "继续向左，驶入{way_name}",
+                "destination": "继续向左，前往{destination}"
+            },
+            "right": {
+                "default": "继续向右",
+                "name": "继续向右，驶入{way_name}",
+                "destination": "继续向右，前往{destination}"
             },
             "straight": {
                 "default": "继续直行",

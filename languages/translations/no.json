@@ -122,6 +122,18 @@
                 "destination": "Ta til {modifier} mot {destination}",
                 "exit": "Ta til {modifier} inn på {way_name}"
             },
+            "left": {
+                "default": "Ta til venstre",
+                "name": "Ta til venstre for å bli værende på {way_name}",
+                "destination": "Ta til venstre mot {destination}",
+                "exit": "Ta til venstre inn på {way_name}"
+            },
+            "right": {
+                "default": "Ta til høyre",
+                "name": "Ta til høyre for å bli værende på {way_name}",
+                "destination": "Ta til høyre mot {destination}",
+                "exit": "Ta til høyre inn på {way_name}"
+            },
             "straight": {
                 "default": "Fortsett rett frem",
                 "name": "Fortsett rett frem for å bli værende på {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Sving {modifier} mot {destination}",
                 "junction_name": "Sving {modifier} i {junction_name}"
             },
+            "left": {
+                "default": "Sving venstre",
+                "name": "Ta til venstre inn på {way_name}",
+                "destination": "Sving venstre mot {destination}",
+                "junction_name": "Sving venstre i {junction_name}"
+            },
+            "right": {
+                "default": "Sving høyre",
+                "name": "Ta til høyre inn på {way_name}",
+                "destination": "Sving høyre mot {destination}",
+                "junction_name": "Sving høyre i {junction_name}"
+            },
             "straight": {
                 "default": "Fortsett rett frem",
                 "name": "Fortsett rett frem til {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Hold til {modifier} i veikrysset",
                 "name": "Hold til {modifier} inn på {way_name}",
                 "destination": "Hold til {modifier} mot {destination}"
+            },
+            "left": {
+                "default": "Hold til venstre i veikrysset",
+                "name": "Hold til venstre inn på {way_name}",
+                "destination": "Hold til venstre mot {destination}"
+            },
+            "right": {
+                "default": "Hold til høyre i veikrysset",
+                "name": "Hold til høyre inn på {way_name}",
+                "destination": "Hold til høyre mot {destination}"
             },
             "slight left": {
                 "default": "Hold til venstre i veikrysset",
@@ -224,6 +258,16 @@
                 "default": "Hold {modifier} kjørefelt",
                 "name": "Hold {modifier} kjørefelt inn på {way_name}",
                 "destination": "Hold {modifier} kjørefelt mot {destination}"
+            },
+            "left": {
+                "default": "Hold venstre kjørefelt",
+                "name": "Hold venstre kjørefelt inn på {way_name}",
+                "destination": "Hold venstre kjørefelt mot {destination}"
+            },
+            "right": {
+                "default": "Hold høyre kjørefelt",
+                "name": "Hold høyre kjørefelt inn på {way_name}",
+                "destination": "Hold høyre kjørefelt mot {destination}"
             },
             "straight": {
                 "default": "Hold kjørefelt",
@@ -261,6 +305,16 @@
                 "default": "Fortsett {modifier}",
                 "name": "Fortsett {modifier} til {way_name}",
                 "destination": "Fortsett {modifier} mot {destination}"
+            },
+            "left": {
+                "default": "Fortsett venstre",
+                "name": "Fortsett venstre til {way_name}",
+                "destination": "Fortsett venstre mot {destination}"
+            },
+            "right": {
+                "default": "Fortsett høyre",
+                "name": "Fortsett høyre til {way_name}",
+                "destination": "Fortsett høyre mot {destination}"
             },
             "straight": {
                 "default": "Fortsett rett frem",

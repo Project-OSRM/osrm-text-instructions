@@ -122,6 +122,18 @@
                 "destination": "Двигайтесь {modifier} в направлении {destination}",
                 "exit": "Двигайтесь {modifier} на {way_name:accusative}"
             },
+            "left": {
+                "default": "Двигайтесь налево",
+                "name": "Двигайтесь налево по {way_name:dative}",
+                "destination": "Двигайтесь налево в направлении {destination}",
+                "exit": "Двигайтесь налево на {way_name:accusative}"
+            },
+            "right": {
+                "default": "Двигайтесь направо",
+                "name": "Двигайтесь направо по {way_name:dative}",
+                "destination": "Двигайтесь направо в направлении {destination}",
+                "exit": "Двигайтесь направо на {way_name:accusative}"
+            },
             "straight": {
                 "default": "Двигайтесь прямо",
                 "name": "Продолжите движение по {way_name:dative}",
@@ -174,6 +186,18 @@
                 "destination": "Поверните {modifier} в направлении {destination}",
                 "junction_name": "На {junction_name} поверните {modifier}"
             },
+            "left": {
+                "default": "Поверните налево",
+                "name": "Поверните налево на {way_name:accusative}",
+                "destination": "Поверните налево в направлении {destination}",
+                "junction_name": "На {junction_name} поверните налево"
+            },
+            "right": {
+                "default": "Поверните направо",
+                "name": "Поверните направо на {way_name:accusative}",
+                "destination": "Поверните направо в направлении {destination}",
+                "junction_name": "На {junction_name} поверните направо"
+            },
             "straight": {
                 "default": "Двигайтесь прямо",
                 "name": "Двигайтесь прямо по {way_name:dative}",
@@ -192,6 +216,16 @@
                 "default": "На развилке двигайтесь {modifier}",
                 "name": "На развилке двигайтесь {modifier} на {way_name:accusative}",
                 "destination": "На развилке двигайтесь {modifier} в направлении {destination}"
+            },
+            "left": {
+                "default": "На развилке двигайтесь налево",
+                "name": "На развилке двигайтесь налево на {way_name:accusative}",
+                "destination": "На развилке двигайтесь налево в направлении {destination}"
+            },
+            "right": {
+                "default": "На развилке двигайтесь направо",
+                "name": "На развилке двигайтесь направо на {way_name:accusative}",
+                "destination": "На развилке двигайтесь направо в направлении {destination}"
             },
             "slight left": {
                 "default": "На развилке держитесь левее",
@@ -224,6 +258,16 @@
                 "default": "Перестройтесь {modifier}",
                 "name": "Перестройтесь {modifier} на {way_name:accusative}",
                 "destination": "Перестройтесь {modifier} в направлении {destination}"
+            },
+            "left": {
+                "default": "Перестройтесь налево",
+                "name": "Перестройтесь налево на {way_name:accusative}",
+                "destination": "Перестройтесь налево в направлении {destination}"
+            },
+            "right": {
+                "default": "Перестройтесь направо",
+                "name": "Перестройтесь направо на {way_name:accusative}",
+                "destination": "Перестройтесь направо в направлении {destination}"
             },
             "straight": {
                 "default": "Двигайтесь прямо",
@@ -261,6 +305,16 @@
                 "default": "Двигайтесь {modifier}",
                 "name": "Двигайтесь {modifier} на {way_name:accusative}",
                 "destination": "Двигайтесь {modifier} в направлении {destination}"
+            },
+            "left": {
+                "default": "Двигайтесь налево",
+                "name": "Двигайтесь налево на {way_name:accusative}",
+                "destination": "Двигайтесь налево в направлении {destination}"
+            },
+            "right": {
+                "default": "Двигайтесь направо",
+                "name": "Двигайтесь направо на {way_name:accusative}",
+                "destination": "Двигайтесь направо в направлении {destination}"
             },
             "straight": {
                 "default": "Двигайтесь прямо",

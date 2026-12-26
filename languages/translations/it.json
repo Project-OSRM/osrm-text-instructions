@@ -122,6 +122,18 @@
                 "destination": "Gira a {modifier} verso {destination}",
                 "exit": "Gira a {modifier} in {way_name}"
             },
+            "left": {
+                "default": "Gira a sinistra",
+                "name": "Gira a sinistra per stare su {way_name}",
+                "destination": "Gira a sinistra verso {destination}",
+                "exit": "Gira a sinistra in {way_name}"
+            },
+            "right": {
+                "default": "Gira a destra",
+                "name": "Gira a destra per stare su {way_name}",
+                "destination": "Gira a destra verso {destination}",
+                "exit": "Gira a destra in {way_name}"
+            },
             "straight": {
                 "default": "Continua dritto",
                 "name": "Continua dritto per stare su {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Gira a {modifier} verso {destination}",
                 "junction_name": "Gira a {modifier} al {junction_name}"
             },
+            "left": {
+                "default": "Gira a sinistra",
+                "name": "Gira a sinistra in {way_name}",
+                "destination": "Gira a sinistra verso {destination}",
+                "junction_name": "Gira a sinistra al {junction_name}"
+            },
+            "right": {
+                "default": "Gira a destra",
+                "name": "Gira a destra in {way_name}",
+                "destination": "Gira a destra verso {destination}",
+                "junction_name": "Gira a destra al {junction_name}"
+            },
             "straight": {
                 "default": "Continua dritto",
                 "name": "Continua dritto in {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Mantieni la {modifier} al bivio",
                 "name": "Mantieni la {modifier} al bivio in {way_name}",
                 "destination": "Mantieni la {modifier} al bivio verso {destination}"
+            },
+            "left": {
+                "default": "Mantieni la sinistra al bivio",
+                "name": "Mantieni la sinistra al bivio in {way_name}",
+                "destination": "Mantieni la sinistra al bivio verso {destination}"
+            },
+            "right": {
+                "default": "Mantieni la destra al bivio",
+                "name": "Mantieni la destra al bivio in {way_name}",
+                "destination": "Mantieni la destra al bivio verso {destination}"
             },
             "slight left": {
                 "default": "Mantieni la sinistra al bivio",
@@ -224,6 +258,16 @@
                 "default": "Immettiti a {modifier}",
                 "name": "Immettiti {modifier} in {way_name}",
                 "destination": "Immettiti {modifier} verso {destination}"
+            },
+            "left": {
+                "default": "Immettiti a sinistra",
+                "name": "Immettiti sinistra in {way_name}",
+                "destination": "Immettiti sinistra verso {destination}"
+            },
+            "right": {
+                "default": "Immettiti a destra",
+                "name": "Immettiti destra in {way_name}",
+                "destination": "Immettiti destra verso {destination}"
             },
             "straight": {
                 "default": "Immettiti a dritto",
@@ -261,6 +305,16 @@
                 "default": "Continua a {modifier}",
                 "name": "Continua a {modifier} in {way_name}",
                 "destination": "Continua a {modifier} verso {destination}"
+            },
+            "left": {
+                "default": "Continua a sinistra",
+                "name": "Continua a sinistra in {way_name}",
+                "destination": "Continua a sinistra verso {destination}"
+            },
+            "right": {
+                "default": "Continua a destra",
+                "name": "Continua a destra in {way_name}",
+                "destination": "Continua a destra verso {destination}"
             },
             "straight": {
                 "default": "Continua dritto",

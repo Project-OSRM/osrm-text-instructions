@@ -122,6 +122,18 @@
                 "destination": "Turn {modifier} towards {destination}",
                 "exit": "Turn {modifier} onto {way_name}"
             },
+            "left": {
+                "default": "Turn left",
+                "name": "Turn left to stay on {way_name}",
+                "destination": "Turn left towards {destination}",
+                "exit": "Turn left onto {way_name}"
+            },
+            "right": {
+                "default": "Turn right",
+                "name": "Turn right to stay on {way_name}",
+                "destination": "Turn right towards {destination}",
+                "exit": "Turn right onto {way_name}"
+            },
             "straight": {
                 "default": "Continue straight",
                 "name": "Continue straight to stay on {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Turn {modifier} towards {destination}",
                 "junction_name": "Turn {modifier} at {junction_name}"
             },
+            "left": {
+                "default": "Turn left",
+                "name": "Turn left onto {way_name}",
+                "destination": "Turn left towards {destination}",
+                "junction_name": "Turn left at {junction_name}"
+            },
+            "right": {
+                "default": "Turn right",
+                "name": "Turn right onto {way_name}",
+                "destination": "Turn right towards {destination}",
+                "junction_name": "Turn right at {junction_name}"
+            },
             "straight": {
                 "default": "Continue straight",
                 "name": "Continue straight onto {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Keep {modifier} at the fork",
                 "name": "Keep {modifier} onto {way_name}",
                 "destination": "Keep {modifier} towards {destination}"
+            },
+            "left": {
+                "default": "Keep left at the fork",
+                "name": "Keep left onto {way_name}",
+                "destination": "Keep left towards {destination}"
+            },
+            "right": {
+                "default": "Keep right at the fork",
+                "name": "Keep right onto {way_name}",
+                "destination": "Keep right towards {destination}"
             },
             "slight left": {
                 "default": "Keep left at the fork",
@@ -224,6 +258,16 @@
                 "default": "Merge {modifier}",
                 "name": "Merge {modifier} onto {way_name}",
                 "destination": "Merge {modifier} towards {destination}"
+            },
+            "left": {
+                "default": "Merge left",
+                "name": "Merge left onto {way_name}",
+                "destination": "Merge left towards {destination}"
+            },
+            "right": {
+                "default": "Merge right",
+                "name": "Merge right onto {way_name}",
+                "destination": "Merge right towards {destination}"
             },
             "straight": {
                 "default": "Merge",
@@ -261,6 +305,16 @@
                 "default": "Continue {modifier}",
                 "name": "Continue {modifier} onto {way_name}",
                 "destination": "Continue {modifier} towards {destination}"
+            },
+            "left": {
+                "default": "Continue left",
+                "name": "Continue left onto {way_name}",
+                "destination": "Continue left towards {destination}"
+            },
+            "right": {
+                "default": "Continue right",
+                "name": "Continue right onto {way_name}",
+                "destination": "Continue right towards {destination}"
             },
             "straight": {
                 "default": "Continue straight",

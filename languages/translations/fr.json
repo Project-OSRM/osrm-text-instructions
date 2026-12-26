@@ -122,6 +122,18 @@
                 "destination": "Tourner {modifier} en direction {destination:preposition}",
                 "exit": "Tourner {modifier} sur {way_name:article}"
             },
+            "left": {
+                "default": "Tourner à gauche",
+                "name": "Tourner à gauche pour rester sur {way_name:article}",
+                "destination": "Tourner à gauche en direction {destination:preposition}",
+                "exit": "Tourner à gauche sur {way_name:article}"
+            },
+            "right": {
+                "default": "Tourner à droite",
+                "name": "Tourner à droite pour rester sur {way_name:article}",
+                "destination": "Tourner à droite en direction {destination:preposition}",
+                "exit": "Tourner à droite sur {way_name:article}"
+            },
             "straight": {
                 "default": "Continuer tout droit",
                 "name": "Continuer tout droit pour rester sur {way_name:article}",
@@ -174,6 +186,18 @@
                 "destination": "Tourner {modifier} en direction {destination:preposition}",
                 "junction_name": "Tourner {modifier} à {junction_name}"
             },
+            "left": {
+                "default": "Tourner à gauche",
+                "name": "Tourner à gauche sur {way_name:article}",
+                "destination": "Tourner à gauche en direction {destination:preposition}",
+                "junction_name": "Tourner à gauche à {junction_name}"
+            },
+            "right": {
+                "default": "Tourner à droite",
+                "name": "Tourner à droite sur {way_name:article}",
+                "destination": "Tourner à droite en direction {destination:preposition}",
+                "junction_name": "Tourner à droite à {junction_name}"
+            },
             "straight": {
                 "default": "Continuer tout droit",
                 "name": "Continuer tout droit sur {way_name:article}",
@@ -192,6 +216,16 @@
                 "default": "Tenir {modifier} à l’embranchement",
                 "name": "Tenir {modifier} sur {way_name:article}",
                 "destination": "Tenir {modifier} en direction {destination:preposition}"
+            },
+            "left": {
+                "default": "Tenir à gauche à l’embranchement",
+                "name": "Tenir à gauche sur {way_name:article}",
+                "destination": "Tenir à gauche en direction {destination:preposition}"
+            },
+            "right": {
+                "default": "Tenir à droite à l’embranchement",
+                "name": "Tenir à droite sur {way_name:article}",
+                "destination": "Tenir à droite en direction {destination:preposition}"
             },
             "slight left": {
                 "default": "Tenir la gauche à l’embranchement",
@@ -224,6 +258,16 @@
                 "default": "S’insérer {modifier}",
                 "name": "S’insérer {modifier} sur {way_name:article}",
                 "destination": "S’insérer {modifier} en direction {destination:preposition}"
+            },
+            "left": {
+                "default": "S’insérer à gauche",
+                "name": "S’insérer à gauche sur {way_name:article}",
+                "destination": "S’insérer à gauche en direction {destination:preposition}"
+            },
+            "right": {
+                "default": "S’insérer à droite",
+                "name": "S’insérer à droite sur {way_name:article}",
+                "destination": "S’insérer à droite en direction {destination:preposition}"
             },
             "straight": {
                 "default": "S’insérer",
@@ -261,6 +305,16 @@
                 "default": "Continuer {modifier}",
                 "name": "Continuer {modifier} sur {way_name:article}",
                 "destination": "Continuer {modifier} en direction {destination:preposition}"
+            },
+            "left": {
+                "default": "Continuer à gauche",
+                "name": "Continuer à gauche sur {way_name:article}",
+                "destination": "Continuer à gauche en direction {destination:preposition}"
+            },
+            "right": {
+                "default": "Continuer à droite",
+                "name": "Continuer à droite sur {way_name:article}",
+                "destination": "Continuer à droite en direction {destination:preposition}"
             },
             "straight": {
                 "default": "Continuer tout droit",

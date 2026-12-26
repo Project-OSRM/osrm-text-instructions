@@ -122,6 +122,18 @@
                 "destination": "{modifier} abbiegen Richtung {destination}",
                 "exit": "{modifier} abbiegen auf {way_name}"
             },
+            "left": {
+                "default": "links abbiegen",
+                "name": "links weiterfahren auf {way_name}",
+                "destination": "links abbiegen Richtung {destination}",
+                "exit": "links abbiegen auf {way_name}"
+            },
+            "right": {
+                "default": "rechts abbiegen",
+                "name": "rechts weiterfahren auf {way_name}",
+                "destination": "rechts abbiegen Richtung {destination}",
+                "exit": "rechts abbiegen auf {way_name}"
+            },
             "straight": {
                 "default": "Geradeaus weiterfahren",
                 "name": "Geradeaus weiterfahren auf {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "{modifier} abbiegen Richtung {destination}",
                 "junction_name": "{modifier} abbiegen an {junction_name}"
             },
+            "left": {
+                "default": "links abbiegen",
+                "name": "links abbiegen auf {way_name}",
+                "destination": "links abbiegen Richtung {destination}",
+                "junction_name": "links abbiegen an {junction_name}"
+            },
+            "right": {
+                "default": "rechts abbiegen",
+                "name": "rechts abbiegen auf {way_name}",
+                "destination": "rechts abbiegen Richtung {destination}",
+                "junction_name": "rechts abbiegen an {junction_name}"
+            },
             "straight": {
                 "default": "Geradeaus weiterfahren",
                 "name": "Geradeaus weiterfahren auf {way_name}",
@@ -192,6 +216,16 @@
                 "default": "{modifier} halten an der Gabelung",
                 "name": "{modifier} halten an der Gabelung auf {way_name}",
                 "destination": "{modifier} halten an der Gabelung Richtung {destination}"
+            },
+            "left": {
+                "default": "links halten an der Gabelung",
+                "name": "links halten an der Gabelung auf {way_name}",
+                "destination": "links halten an der Gabelung Richtung {destination}"
+            },
+            "right": {
+                "default": "rechts halten an der Gabelung",
+                "name": "rechts halten an der Gabelung auf {way_name}",
+                "destination": "rechts halten an der Gabelung Richtung {destination}"
             },
             "slight left": {
                 "default": "Links halten an der Gabelung",
@@ -224,6 +258,16 @@
                 "default": "{modifier} auffahren",
                 "name": "{modifier} auffahren auf {way_name}",
                 "destination": "{modifier} auffahren Richtung {destination}"
+            },
+            "left": {
+                "default": "links auffahren",
+                "name": "links auffahren auf {way_name}",
+                "destination": "links auffahren Richtung {destination}"
+            },
+            "right": {
+                "default": "rechts auffahren",
+                "name": "rechts auffahren auf {way_name}",
+                "destination": "rechts auffahren Richtung {destination}"
             },
             "straight": {
                 "default": "geradeaus auffahren",
@@ -261,6 +305,16 @@
                 "default": "{modifier} weiterfahren",
                 "name": "{modifier} weiterfahren auf {way_name}",
                 "destination": "{modifier} weiterfahren Richtung {destination}"
+            },
+            "left": {
+                "default": "links weiterfahren",
+                "name": "links weiterfahren auf {way_name}",
+                "destination": "links weiterfahren Richtung {destination}"
+            },
+            "right": {
+                "default": "rechts weiterfahren",
+                "name": "rechts weiterfahren auf {way_name}",
+                "destination": "rechts weiterfahren Richtung {destination}"
             },
             "straight": {
                 "default": "Geradeaus weiterfahren",

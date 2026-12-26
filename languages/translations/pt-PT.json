@@ -122,6 +122,18 @@
                 "destination": "Vire {modifier} em direção a {destination}",
                 "exit": "Vire {modifier} para {way_name}"
             },
+            "left": {
+                "default": "Vire à esquerda",
+                "name": "Vire à esquerda para se manter em {way_name}",
+                "destination": "Vire à esquerda em direção a {destination}",
+                "exit": "Vire à esquerda para {way_name}"
+            },
+            "right": {
+                "default": "Vire à direita",
+                "name": "Vire à direita para se manter em {way_name}",
+                "destination": "Vire à direita em direção a {destination}",
+                "exit": "Vire à direita para {way_name}"
+            },
             "straight": {
                 "default": "Continue em frente",
                 "name": "Continue em frente para se manter em {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Vire {modifier} em direção a {destination}",
                 "junction_name": "Vire {modifier} em {junction_name}"
             },
+            "left": {
+                "default": "Vire à esquerda",
+                "name": "Vire à esquerda para {way_name}",
+                "destination": "Vire à esquerda em direção a {destination}",
+                "junction_name": "Vire à esquerda em {junction_name}"
+            },
+            "right": {
+                "default": "Vire à direita",
+                "name": "Vire à direita para {way_name}",
+                "destination": "Vire à direita em direção a {destination}",
+                "junction_name": "Vire à direita em {junction_name}"
+            },
             "straight": {
                 "default": "Continue em frente",
                 "name": "Continue em frente para {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Na bifurcação mantenha-se {modifier}",
                 "name": "Mantenha-se {modifier} para {way_name}",
                 "destination": "Mantenha-se {modifier} em direção a {destination}"
+            },
+            "left": {
+                "default": "Na bifurcação mantenha-se à esquerda",
+                "name": "Mantenha-se à esquerda para {way_name}",
+                "destination": "Mantenha-se à esquerda em direção a {destination}"
+            },
+            "right": {
+                "default": "Na bifurcação mantenha-se à direita",
+                "name": "Mantenha-se à direita para {way_name}",
+                "destination": "Mantenha-se à direita em direção a {destination}"
             },
             "slight left": {
                 "default": "Na bifurcação mantenha-se à esquerda",
@@ -224,6 +258,16 @@
                 "default": "Una-se ao tráfego {modifier}",
                 "name": "Una-se ao tráfego {modifier} para {way_name}",
                 "destination": "Una-se ao tráfego {modifier} em direção a {destination}"
+            },
+            "left": {
+                "default": "Una-se ao tráfego à esquerda",
+                "name": "Una-se ao tráfego à esquerda para {way_name}",
+                "destination": "Una-se ao tráfego à esquerda em direção a {destination}"
+            },
+            "right": {
+                "default": "Una-se ao tráfego à direita",
+                "name": "Una-se ao tráfego à direita para {way_name}",
+                "destination": "Una-se ao tráfego à direita em direção a {destination}"
             },
             "straight": {
                 "default": "Una-se ao tráfego",
@@ -261,6 +305,16 @@
                 "default": "Continue {modifier}",
                 "name": "Continue {modifier} para {way_name}",
                 "destination": "Continue {modifier} em direção a {destination}"
+            },
+            "left": {
+                "default": "Continue à esquerda",
+                "name": "Continue à esquerda para {way_name}",
+                "destination": "Continue à esquerda em direção a {destination}"
+            },
+            "right": {
+                "default": "Continue à direita",
+                "name": "Continue à direita para {way_name}",
+                "destination": "Continue à direita em direção a {destination}"
             },
             "straight": {
                 "default": "Continue em frente",
