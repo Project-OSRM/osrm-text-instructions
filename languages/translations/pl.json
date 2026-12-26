@@ -122,6 +122,18 @@
                 "destination": "Skręć {modifier} w kierunku {destination}",
                 "exit": "Skręć {modifier} na {way_name}"
             },
+            "left": {
+                "default": "Skręć lewo",
+                "name": "Skręć w lewo, aby pozostać na {way_name}",
+                "destination": "Skręć lewo w kierunku {destination}",
+                "exit": "Skręć lewo na {way_name}"
+            },
+            "right": {
+                "default": "Skręć prawo",
+                "name": "Skręć w prawo, aby pozostać na {way_name}",
+                "destination": "Skręć prawo w kierunku {destination}",
+                "exit": "Skręć prawo na {way_name}"
+            },
             "straight": {
                 "default": "Kontynuuj prosto",
                 "name": "Jedź dalej prosto, aby pozostać na {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Skręć {modifier} w kierunku {destination}",
                 "junction_name": "Skręć {modifier} na {junction_name}"
             },
+            "left": {
+                "default": "Skręć lewo",
+                "name": "Skręć lewo na {way_name}",
+                "destination": "Skręć lewo w kierunku {destination}",
+                "junction_name": "Skręć lewo na {junction_name}"
+            },
+            "right": {
+                "default": "Skręć prawo",
+                "name": "Skręć prawo na {way_name}",
+                "destination": "Skręć prawo w kierunku {destination}",
+                "junction_name": "Skręć prawo na {junction_name}"
+            },
             "straight": {
                 "default": "Kontynuuj prosto",
                 "name": "Kontynuuj prosto na {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Na rozwidleniu trzymaj się {modifier}",
                 "name": "Na rozwidleniu trzymaj się {modifier} na {way_name}",
                 "destination": "Na rozwidleniu trzymaj się {modifier} w kierunku {destination}"
+            },
+            "left": {
+                "default": "Na rozwidleniu trzymaj się lewo",
+                "name": "Na rozwidleniu trzymaj się lewo na {way_name}",
+                "destination": "Na rozwidleniu trzymaj się lewo w kierunku {destination}"
+            },
+            "right": {
+                "default": "Na rozwidleniu trzymaj się prawo",
+                "name": "Na rozwidleniu trzymaj się prawo na {way_name}",
+                "destination": "Na rozwidleniu trzymaj się prawo w kierunku {destination}"
             },
             "slight left": {
                 "default": "Na rozwidleniu trzymaj się lewej strony",
@@ -224,6 +258,16 @@
                 "default": "Włącz się {modifier}",
                 "name": "Włącz się {modifier} na {way_name}",
                 "destination": "Włącz się {modifier} w kierunku {destination}"
+            },
+            "left": {
+                "default": "Włącz się lewo",
+                "name": "Włącz się lewo na {way_name}",
+                "destination": "Włącz się lewo w kierunku {destination}"
+            },
+            "right": {
+                "default": "Włącz się prawo",
+                "name": "Włącz się prawo na {way_name}",
+                "destination": "Włącz się prawo w kierunku {destination}"
             },
             "straight": {
                 "default": "Włącz się prosto",
@@ -261,6 +305,16 @@
                 "default": "Kontynuuj {modifier}",
                 "name": "Kontynuuj {modifier} na {way_name}",
                 "destination": "Kontynuuj {modifier} w kierunku {destination}"
+            },
+            "left": {
+                "default": "Kontynuuj lewo",
+                "name": "Kontynuuj lewo na {way_name}",
+                "destination": "Kontynuuj lewo w kierunku {destination}"
+            },
+            "right": {
+                "default": "Kontynuuj prawo",
+                "name": "Kontynuuj prawo na {way_name}",
+                "destination": "Kontynuuj prawo w kierunku {destination}"
             },
             "straight": {
                 "default": "Kontynuuj prosto",

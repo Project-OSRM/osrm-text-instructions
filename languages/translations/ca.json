@@ -122,6 +122,18 @@
                 "destination": "Giri {modifier} cap a {destination}",
                 "exit": "Giri {modifier} a {way_name}"
             },
+            "left": {
+                "default": "Giri esquerra",
+                "name": "Giri a esquerra per a mantenir-se a {way_name}",
+                "destination": "Giri esquerra cap a {destination}",
+                "exit": "Giri esquerra a {way_name}"
+            },
+            "right": {
+                "default": "Giri dreta",
+                "name": "Giri a dreta per a mantenir-se a {way_name}",
+                "destination": "Giri dreta cap a {destination}",
+                "exit": "Giri dreta a {way_name}"
+            },
             "straight": {
                 "default": "Continueu recte",
                 "name": "Continueu a {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Giri {modifier} cap a {destination}",
                 "junction_name": "Gireu {modifier} a {junction_name}"
             },
+            "left": {
+                "default": "Giri esquerra",
+                "name": "Giri esquerra a {way_name}",
+                "destination": "Giri esquerra cap a {destination}",
+                "junction_name": "Gireu esquerra a {junction_name}"
+            },
+            "right": {
+                "default": "Giri dreta",
+                "name": "Giri dreta a {way_name}",
+                "destination": "Giri dreta cap a {destination}",
+                "junction_name": "Gireu dreta a {junction_name}"
+            },
             "straight": {
                 "default": "Continueu recte",
                 "name": "Continueu recte per {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Mantingueu-vos {modifier} a la bifurcació",
                 "name": "Mantingueu-vos {modifier} per {way_name}",
                 "destination": "Mantingueu-vos {modifier} cap a {destination}"
+            },
+            "left": {
+                "default": "Mantingueu-vos esquerra a la bifurcació",
+                "name": "Mantingueu-vos esquerra per {way_name}",
+                "destination": "Mantingueu-vos esquerra cap a {destination}"
+            },
+            "right": {
+                "default": "Mantingueu-vos dreta a la bifurcació",
+                "name": "Mantingueu-vos dreta per {way_name}",
+                "destination": "Mantingueu-vos dreta cap a {destination}"
             },
             "slight left": {
                 "default": "Mantingueu-vos a l’esquerra a la bifurcació",
@@ -224,6 +258,16 @@
                 "default": "Incorpora’t {modifier}",
                 "name": "Incorpora’t {modifier} a {way_name}",
                 "destination": "Incorpora’t {modifier} cap a {destination}"
+            },
+            "left": {
+                "default": "Incorpora’t esquerra",
+                "name": "Incorpora’t esquerra a {way_name}",
+                "destination": "Incorpora’t esquerra cap a {destination}"
+            },
+            "right": {
+                "default": "Incorpora’t dreta",
+                "name": "Incorpora’t dreta a {way_name}",
+                "destination": "Incorpora’t dreta cap a {destination}"
             },
             "straight": {
                 "default": "Incorpora’t",
@@ -261,6 +305,16 @@
                 "default": "Continua {modifier}",
                 "name": "Continua {modifier} a {way_name}",
                 "destination": "Continua {modifier} cap a {destination}"
+            },
+            "left": {
+                "default": "Continua esquerra",
+                "name": "Continua esquerra a {way_name}",
+                "destination": "Continua esquerra cap a {destination}"
+            },
+            "right": {
+                "default": "Continua dreta",
+                "name": "Continua dreta a {way_name}",
+                "destination": "Continua dreta cap a {destination}"
             },
             "straight": {
                 "default": "Continueu recte",

@@ -122,6 +122,18 @@
                 "destination": "Gire {modifier} hacia {destination}",
                 "exit": "Gire {modifier} en {way_name}"
             },
+            "left": {
+                "default": "Gire a la izquierda",
+                "name": "Cruce a la izquierda en {way_name}",
+                "destination": "Gire a la izquierda hacia {destination}",
+                "exit": "Gire a la izquierda en {way_name}"
+            },
+            "right": {
+                "default": "Gire a la derecha",
+                "name": "Cruce a la derecha en {way_name}",
+                "destination": "Gire a la derecha hacia {destination}",
+                "exit": "Gire a la derecha en {way_name}"
+            },
             "straight": {
                 "default": "Continúa recto",
                 "name": "Continúa en {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Al final de la calle gira {modifier} hacia {destination}",
                 "junction_name": "Al final de la calle gira {modifier} en {junction_name}"
             },
+            "left": {
+                "default": "Al final de la calle gira a la izquierda",
+                "name": "Al final de la calle gira a la izquierda por {way_name}",
+                "destination": "Al final de la calle gira a la izquierda hacia {destination}",
+                "junction_name": "Al final de la calle gira a la izquierda en {junction_name}"
+            },
+            "right": {
+                "default": "Al final de la calle gira a la derecha",
+                "name": "Al final de la calle gira a la derecha por {way_name}",
+                "destination": "Al final de la calle gira a la derecha hacia {destination}",
+                "junction_name": "Al final de la calle gira a la derecha en {junction_name}"
+            },
             "straight": {
                 "default": "Al final de la calle continúa recto",
                 "name": "Al final de la calle continúa recto por {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Mantente {modifier} en el cruce",
                 "name": "Mantente {modifier} por {way_name}",
                 "destination": "Mantente {modifier} hacia {destination}"
+            },
+            "left": {
+                "default": "Mantente a la izquierda en el cruce",
+                "name": "Mantente a la izquierda por {way_name}",
+                "destination": "Mantente a la izquierda hacia {destination}"
+            },
+            "right": {
+                "default": "Mantente a la derecha en el cruce",
+                "name": "Mantente a la derecha por {way_name}",
+                "destination": "Mantente a la derecha hacia {destination}"
             },
             "slight left": {
                 "default": "Mantente a la izquierda en el cruce",
@@ -224,6 +258,16 @@
                 "default": "Incorpórate {modifier}",
                 "name": "Incorpórate {modifier} por {way_name}",
                 "destination": "Incorpórate {modifier} hacia {destination}"
+            },
+            "left": {
+                "default": "Incorpórate a la izquierda",
+                "name": "Incorpórate a la izquierda por {way_name}",
+                "destination": "Incorpórate a la izquierda hacia {destination}"
+            },
+            "right": {
+                "default": "Incorpórate a la derecha",
+                "name": "Incorpórate a la derecha por {way_name}",
+                "destination": "Incorpórate a la derecha hacia {destination}"
             },
             "straight": {
                 "default": "Incorpórate",
@@ -261,6 +305,16 @@
                 "default": "Continúa {modifier}",
                 "name": "Continúa {modifier} por {way_name}",
                 "destination": "Continúa {modifier} hacia {destination}"
+            },
+            "left": {
+                "default": "Continúa a la izquierda",
+                "name": "Continúa a la izquierda por {way_name}",
+                "destination": "Continúa a la izquierda hacia {destination}"
+            },
+            "right": {
+                "default": "Continúa a la derecha",
+                "name": "Continúa a la derecha por {way_name}",
+                "destination": "Continúa a la derecha hacia {destination}"
             },
             "straight": {
                 "default": "Continúa recto",

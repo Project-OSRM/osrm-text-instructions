@@ -122,6 +122,18 @@
                 "destination": "Quẹo {modifier} về {destination}",
                 "exit": "Quẹo {modifier} vào {way_name}"
             },
+            "left": {
+                "default": "Quẹo trái",
+                "name": "Quẹo trái để chạy tiếp trên {way_name}",
+                "destination": "Quẹo trái về {destination}",
+                "exit": "Quẹo trái vào {way_name}"
+            },
+            "right": {
+                "default": "Quẹo phải",
+                "name": "Quẹo phải để chạy tiếp trên {way_name}",
+                "destination": "Quẹo phải về {destination}",
+                "exit": "Quẹo phải vào {way_name}"
+            },
             "straight": {
                 "default": "Chạy thẳng",
                 "name": "Chạy tiếp trên {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Quẹo {modifier} về {destination}",
                 "junction_name": "Quẹo {modifier} ở {junction_name}"
             },
+            "left": {
+                "default": "Quẹo trái",
+                "name": "Quẹo trái vào {way_name}",
+                "destination": "Quẹo trái về {destination}",
+                "junction_name": "Quẹo trái ở {junction_name}"
+            },
+            "right": {
+                "default": "Quẹo phải",
+                "name": "Quẹo phải vào {way_name}",
+                "destination": "Quẹo phải về {destination}",
+                "junction_name": "Quẹo phải ở {junction_name}"
+            },
             "straight": {
                 "default": "Chạy thẳng",
                 "name": "Chạy tiếp trên {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Đi bên {modifier} ở ngã ba",
                 "name": "Giữ bên {modifier} vào {way_name}",
                 "destination": "Giữ bên {modifier} về {destination}"
+            },
+            "left": {
+                "default": "Đi bên trái ở ngã ba",
+                "name": "Giữ bên trái vào {way_name}",
+                "destination": "Giữ bên trái về {destination}"
+            },
+            "right": {
+                "default": "Đi bên phải ở ngã ba",
+                "name": "Giữ bên phải vào {way_name}",
+                "destination": "Giữ bên phải về {destination}"
             },
             "slight left": {
                 "default": "Nghiêng về bên trái ở ngã ba",
@@ -224,6 +258,16 @@
                 "default": "Nhập sang {modifier}",
                 "name": "Nhập sang {modifier} vào {way_name}",
                 "destination": "Nhập sang {modifier} về {destination}"
+            },
+            "left": {
+                "default": "Nhập sang trái",
+                "name": "Nhập sang trái vào {way_name}",
+                "destination": "Nhập sang trái về {destination}"
+            },
+            "right": {
+                "default": "Nhập sang phải",
+                "name": "Nhập sang phải vào {way_name}",
+                "destination": "Nhập sang phải về {destination}"
             },
             "straight": {
                 "default": "Nhập đường",
@@ -261,6 +305,16 @@
                 "default": "Chạy tiếp bên {modifier}",
                 "name": "Chạy tiếp bên {modifier} trên {way_name}",
                 "destination": "Chạy tiếp bên {modifier} về {destination}"
+            },
+            "left": {
+                "default": "Chạy tiếp bên trái",
+                "name": "Chạy tiếp bên trái trên {way_name}",
+                "destination": "Chạy tiếp bên trái về {destination}"
+            },
+            "right": {
+                "default": "Chạy tiếp bên phải",
+                "name": "Chạy tiếp bên phải trên {way_name}",
+                "destination": "Chạy tiếp bên phải về {destination}"
             },
             "straight": {
                 "default": "Chạy thẳng",

@@ -122,6 +122,18 @@
                 "destination": "{destination}ဆီသို့ {modifier}ကို လှည့်ပါ",
                 "exit": "{way_name}​ပေါ်သို့ {modifier}ကိုလှည့်ပါ"
             },
+            "left": {
+                "default": "ဘယ်ဘက်ကိုလှည့်ပါ",
+                "name": "{way_name}​ပေါ်တွင်နေရန် ဘယ်ဘက်ကိုလှည့်ပါ",
+                "destination": "{destination}ဆီသို့ ဘယ်ဘက်ကို လှည့်ပါ",
+                "exit": "{way_name}​ပေါ်သို့ ဘယ်ဘက်ကိုလှည့်ပါ"
+            },
+            "right": {
+                "default": "ညာဘက်ကိုလှည့်ပါ",
+                "name": "{way_name}​ပေါ်တွင်နေရန် ညာဘက်ကိုလှည့်ပါ",
+                "destination": "{destination}ဆီသို့ ညာဘက်ကို လှည့်ပါ",
+                "exit": "{way_name}​ပေါ်သို့ ညာဘက်ကိုလှည့်ပါ"
+            },
             "straight": {
                 "default": "ဖြောင့်ဖြောင့်တန်းတန်း ဆက်သွားပါ",
                 "name": "{way_name}​ပေါ်တွင်နေရန်တည်တည့်ဆက်သွာပါ",
@@ -174,6 +186,18 @@
                 "destination": "{destination}ဆီသို့ {modifier}ကို လှည့်ပါ",
                 "junction_name": "{junction_name}​ပေါ်သို့ {modifier}ကိုလှည့်ပါ"
             },
+            "left": {
+                "default": "ဘယ်ဘက်သို့လှည့်ပါ",
+                "name": "{way_name}​ပေါ်သို့ ဘယ်ဘက်ကိုလှည့်ပါ",
+                "destination": "{destination}ဆီသို့ ဘယ်ဘက်ကို လှည့်ပါ",
+                "junction_name": "{junction_name}​ပေါ်သို့ ဘယ်ဘက်ကိုလှည့်ပါ"
+            },
+            "right": {
+                "default": "ညာဘက်သို့လှည့်ပါ",
+                "name": "{way_name}​ပေါ်သို့ ညာဘက်ကိုလှည့်ပါ",
+                "destination": "{destination}ဆီသို့ ညာဘက်ကို လှည့်ပါ",
+                "junction_name": "{junction_name}​ပေါ်သို့ ညာဘက်ကိုလှည့်ပါ"
+            },
             "straight": {
                 "default": "ဖြောင့်ဖြောင့်တန်းတန်း ဆက်သွားပါ",
                 "name": "{way_name}​ပေါ်သို့တည့်တည့်ဆက်သွားပါ",
@@ -192,6 +216,16 @@
                 "default": "လမ်းဆုံလမ်းခွတွင် {modifier}ကိုဆက်သွားပါ",
                 "name": "{way_name}​ပေါ်သို့ {modifier}ကိုဆက်သွားပါ",
                 "destination": "{destination}ဆီသို့ {modifier}ကို ဆက်သွားပါ"
+            },
+            "left": {
+                "default": "လမ်းဆုံလမ်းခွတွင် ဘယ်ဘက်ကိုဆက်သွားပါ",
+                "name": "{way_name}​ပေါ်သို့ ဘယ်ဘက်ကိုဆက်သွားပါ",
+                "destination": "{destination}ဆီသို့ ဘယ်ဘက်ကို ဆက်သွားပါ"
+            },
+            "right": {
+                "default": "လမ်းဆုံလမ်းခွတွင် ညာဘက်ကိုဆက်သွားပါ",
+                "name": "{way_name}​ပေါ်သို့ ညာဘက်ကိုဆက်သွားပါ",
+                "destination": "{destination}ဆီသို့ ညာဘက်ကို ဆက်သွားပါ"
             },
             "slight left": {
                 "default": "လမ်းဆုံလမ်းခွတွင်ဘယ်ဘက်ကိုဆက်သွားပါ",
@@ -224,6 +258,16 @@
                 "default": "{modifier}ကိုလာရောက်ပေါင်းဆုံပါ",
                 "name": "{way_name}​ပေါ်သို့ {modifier}ကိုလာရောက်ပေါင်းဆုံပါ",
                 "destination": "{destination}ဆီသို့ {modifier}ကို လာရောက်ပေါင်းဆုံပါ"
+            },
+            "left": {
+                "default": "ဘယ်ဘက်ကိုလာရောက်ပေါင်းဆုံပါ",
+                "name": "{way_name}​ပေါ်သို့ ဘယ်ဘက်ကိုလာရောက်ပေါင်းဆုံပါ",
+                "destination": "{destination}ဆီသို့ ဘယ်ဘက်ကို လာရောက်ပေါင်းဆုံပါ"
+            },
+            "right": {
+                "default": "ညာဘက်ကိုလာရောက်ပေါင်းဆုံပါ",
+                "name": "{way_name}​ပေါ်သို့ ညာဘက်ကိုလာရောက်ပေါင်းဆုံပါ",
+                "destination": "{destination}ဆီသို့ ညာဘက်ကို လာရောက်ပေါင်းဆုံပါ"
             },
             "straight": {
                 "default": "လာရောက်ပေါင်းဆုံပါ",
@@ -261,6 +305,16 @@
                 "default": "{modifier}ကိုဆက်သွားပါ",
                 "name": "{way_name}​ပေါ်သို့ {modifier}ကိုဆက်သွားပါ",
                 "destination": "{destination}ဆီသို့ {modifier}ကို ဆက်သွားပါ"
+            },
+            "left": {
+                "default": "ဘယ်ဘက်ကိုဆက်သွားပါ",
+                "name": "{way_name}​ပေါ်သို့ ဘယ်ဘက်ကိုဆက်သွားပါ",
+                "destination": "{destination}ဆီသို့ ဘယ်ဘက်ကို ဆက်သွားပါ"
+            },
+            "right": {
+                "default": "ညာဘက်ကိုဆက်သွားပါ",
+                "name": "{way_name}​ပေါ်သို့ ညာဘက်ကိုဆက်သွားပါ",
+                "destination": "{destination}ဆီသို့ ညာဘက်ကို ဆက်သွားပါ"
             },
             "straight": {
                 "default": "ဖြောင့်ဖြောင့်တန်းတန်း ဆက်သွားပါ",

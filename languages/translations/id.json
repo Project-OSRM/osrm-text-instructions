@@ -122,6 +122,18 @@
                 "destination": "Belok {modifier} menuju {destination}",
                 "exit": "Belok {modifier} ke {way_name}"
             },
+            "left": {
+                "default": "Belok kiri",
+                "name": "Terus kiri ke {way_name}",
+                "destination": "Belok kiri menuju {destination}",
+                "exit": "Belok kiri ke {way_name}"
+            },
+            "right": {
+                "default": "Belok kanan",
+                "name": "Terus kanan ke {way_name}",
+                "destination": "Belok kanan menuju {destination}",
+                "exit": "Belok kanan ke {way_name}"
+            },
             "straight": {
                 "default": "Lurus terus",
                 "name": "Terus ke {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Belok {modifier} menuju {destination}",
                 "junction_name": "Turn {modifier} at {junction_name}"
             },
+            "left": {
+                "default": "Belok kiri",
+                "name": "Belok kiri ke {way_name}",
+                "destination": "Belok kiri menuju {destination}",
+                "junction_name": "Turn kiri at {junction_name}"
+            },
+            "right": {
+                "default": "Belok kanan",
+                "name": "Belok kanan ke {way_name}",
+                "destination": "Belok kanan menuju {destination}",
+                "junction_name": "Turn kanan at {junction_name}"
+            },
             "straight": {
                 "default": "Lurus terus",
                 "name": "Tetap lurus ke {way_name} ",
@@ -192,6 +216,16 @@
                 "default": "Tetap {modifier} di pertigaan",
                 "name": "Tetap {modifier} di pertigaan ke {way_name}",
                 "destination": "Tetap {modifier} di pertigaan menuju {destination}"
+            },
+            "left": {
+                "default": "Tetap kiri di pertigaan",
+                "name": "Tetap kiri di pertigaan ke {way_name}",
+                "destination": "Tetap kiri di pertigaan menuju {destination}"
+            },
+            "right": {
+                "default": "Tetap kanan di pertigaan",
+                "name": "Tetap kanan di pertigaan ke {way_name}",
+                "destination": "Tetap kanan di pertigaan menuju {destination}"
             },
             "slight left": {
                 "default": "Tetap di kiri pada pertigaan",
@@ -224,6 +258,16 @@
                 "default": "Bergabung {modifier}",
                 "name": "Bergabung {modifier} ke arah {way_name}",
                 "destination": "Bergabung {modifier} menuju {destination}"
+            },
+            "left": {
+                "default": "Bergabung kiri",
+                "name": "Bergabung kiri ke arah {way_name}",
+                "destination": "Bergabung kiri menuju {destination}"
+            },
+            "right": {
+                "default": "Bergabung kanan",
+                "name": "Bergabung kanan ke arah {way_name}",
+                "destination": "Bergabung kanan menuju {destination}"
             },
             "straight": {
                 "default": "Bergabung lurus",
@@ -261,6 +305,16 @@
                 "default": "Lanjutkan {modifier}",
                 "name": "Lanjutkan {modifier} menuju {way_name}",
                 "destination": "Lanjutkan {modifier} menuju {destination}"
+            },
+            "left": {
+                "default": "Lanjutkan kiri",
+                "name": "Lanjutkan kiri menuju {way_name}",
+                "destination": "Lanjutkan kiri menuju {destination}"
+            },
+            "right": {
+                "default": "Lanjutkan kanan",
+                "name": "Lanjutkan kanan menuju {way_name}",
+                "destination": "Lanjutkan kanan menuju {destination}"
             },
             "straight": {
                 "default": "Lurus terus",

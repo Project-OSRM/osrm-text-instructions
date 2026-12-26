@@ -122,6 +122,18 @@
                 "destination": "{modifier} 회전하고 {destination}까지 가세요.",
                 "exit": "{way_name} 쪽으로 {modifier} 회전 하세요."
             },
+            "left": {
+                "default": "좌회전 회전",
+                "name": "좌회전 회전하고 {way_name}로 직진해 주세요.",
+                "destination": "좌회전 회전하고 {destination}까지 가세요.",
+                "exit": "{way_name} 쪽으로 좌회전 회전 하세요."
+            },
+            "right": {
+                "default": "우회전 회전",
+                "name": "우회전 회전하고 {way_name}로 직진해 주세요.",
+                "destination": "우회전 회전하고 {destination}까지 가세요.",
+                "exit": "{way_name} 쪽으로 우회전 회전 하세요."
+            },
             "straight": {
                 "default": "계속 직진해 주세요.",
                 "name": "{way_name} 로 계속 직진해 주세요.",
@@ -174,6 +186,18 @@
                 "destination": "{modifier}회전 하신 후 {destination}로 가세요.",
                 "junction_name": "{junction_name}에서 {modifier} 회전하세요."
             },
+            "left": {
+                "default": "좌회전 회전하세요.",
+                "name": "좌회전회전하고 {way_name}로 가세요.",
+                "destination": "좌회전회전 하신 후 {destination}로 가세요.",
+                "junction_name": "{junction_name}에서 좌회전 회전하세요."
+            },
+            "right": {
+                "default": "우회전 회전하세요.",
+                "name": "우회전회전하고 {way_name}로 가세요.",
+                "destination": "우회전회전 하신 후 {destination}로 가세요.",
+                "junction_name": "{junction_name}에서 우회전 회전하세요."
+            },
             "straight": {
                 "default": "계속 직진해 주세요.",
                 "name": "{way_name}로 계속 직진해 주세요.",
@@ -192,6 +216,16 @@
                 "default": "갈림길에서 {modifier} 으로 가세요.",
                 "name": "{modifier}하고 {way_name}로 가세요.",
                 "destination": "{modifier}하고 {destination}까지 가세요."
+            },
+            "left": {
+                "default": "갈림길에서 좌회전 으로 가세요.",
+                "name": "좌회전하고 {way_name}로 가세요.",
+                "destination": "좌회전하고 {destination}까지 가세요."
+            },
+            "right": {
+                "default": "갈림길에서 우회전 으로 가세요.",
+                "name": "우회전하고 {way_name}로 가세요.",
+                "destination": "우회전하고 {destination}까지 가세요."
             },
             "slight left": {
                 "default": "갈림길에서 좌회전 하세요.",
@@ -224,6 +258,16 @@
                 "default": "{modifier} 합류",
                 "name": "{modifier} 합류하여 {way_name}로 가세요.",
                 "destination": "{modifier} 합류하여 {destination}로 가세요."
+            },
+            "left": {
+                "default": "좌회전 합류",
+                "name": "좌회전 합류하여 {way_name}로 가세요.",
+                "destination": "좌회전 합류하여 {destination}로 가세요."
+            },
+            "right": {
+                "default": "우회전 합류",
+                "name": "우회전 합류하여 {way_name}로 가세요.",
+                "destination": "우회전 합류하여 {destination}로 가세요."
             },
             "straight": {
                 "default": "합류",
@@ -261,6 +305,16 @@
                 "default": "{modifier} 유지하세요.",
                 "name": "{modifier} 유지해서 {way_name}로 가세요.",
                 "destination": "{modifier} 유지해서 {destination}까지 가세요."
+            },
+            "left": {
+                "default": "좌회전 유지하세요.",
+                "name": "좌회전 유지해서 {way_name}로 가세요.",
+                "destination": "좌회전 유지해서 {destination}까지 가세요."
+            },
+            "right": {
+                "default": "우회전 유지하세요.",
+                "name": "우회전 유지해서 {way_name}로 가세요.",
+                "destination": "우회전 유지해서 {destination}까지 가세요."
             },
             "straight": {
                 "default": "직진해주세요.",

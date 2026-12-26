@@ -122,6 +122,18 @@
                 "destination": "Gira a {modifier} hacia {destination}",
                 "exit": "Gira a {modifier} en {way_name}"
             },
+            "left": {
+                "default": "Gira a izquierda",
+                "name": "Cruza a laizquierda  en {way_name}",
+                "destination": "Gira a izquierda hacia {destination}",
+                "exit": "Gira a izquierda en {way_name}"
+            },
+            "right": {
+                "default": "Gira a derecha",
+                "name": "Cruza a laderecha  en {way_name}",
+                "destination": "Gira a derecha hacia {destination}",
+                "exit": "Gira a derecha en {way_name}"
+            },
             "straight": {
                 "default": "Continúa recto",
                 "name": "Continúa en {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Gira a {modifier} hacia {destination}",
                 "junction_name": "Gira a {modifier} en {junction_name}"
             },
+            "left": {
+                "default": "Gira a izquierda",
+                "name": "Gira a izquierda en {way_name}",
+                "destination": "Gira a izquierda hacia {destination}",
+                "junction_name": "Gira a izquierda en {junction_name}"
+            },
+            "right": {
+                "default": "Gira a derecha",
+                "name": "Gira a derecha en {way_name}",
+                "destination": "Gira a derecha hacia {destination}",
+                "junction_name": "Gira a derecha en {junction_name}"
+            },
             "straight": {
                 "default": "Continúa recto",
                 "name": "Continúa recto en {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Mantente {modifier} en el cruza",
                 "name": "Mantente {modifier} en {way_name}",
                 "destination": "Mantente {modifier} hacia {destination}"
+            },
+            "left": {
+                "default": "Mantente izquierda en el cruza",
+                "name": "Mantente izquierda en {way_name}",
+                "destination": "Mantente izquierda hacia {destination}"
+            },
+            "right": {
+                "default": "Mantente derecha en el cruza",
+                "name": "Mantente derecha en {way_name}",
+                "destination": "Mantente derecha hacia {destination}"
             },
             "slight left": {
                 "default": "Mantente a la izquierda en el cruza",
@@ -224,6 +258,16 @@
                 "default": "Incorpórate a {modifier}",
                 "name": "Incorpórate a {modifier} en {way_name}",
                 "destination": "Incorpórate a {modifier} hacia {destination}"
+            },
+            "left": {
+                "default": "Incorpórate a izquierda",
+                "name": "Incorpórate a izquierda en {way_name}",
+                "destination": "Incorpórate a izquierda hacia {destination}"
+            },
+            "right": {
+                "default": "Incorpórate a derecha",
+                "name": "Incorpórate a derecha en {way_name}",
+                "destination": "Incorpórate a derecha hacia {destination}"
             },
             "straight": {
                 "default": "Incorpórate",
@@ -261,6 +305,16 @@
                 "default": "Continúa {modifier}",
                 "name": "Continúa {modifier} en {way_name}",
                 "destination": "Continúa {modifier} hacia {destination}"
+            },
+            "left": {
+                "default": "Continúa izquierda",
+                "name": "Continúa izquierda en {way_name}",
+                "destination": "Continúa izquierda hacia {destination}"
+            },
+            "right": {
+                "default": "Continúa derecha",
+                "name": "Continúa derecha en {way_name}",
+                "destination": "Continúa derecha hacia {destination}"
             },
             "straight": {
                 "default": "Continúa recto",

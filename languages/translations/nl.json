@@ -122,6 +122,18 @@
                 "destination": "Ga {modifier} richting {destination}",
                 "exit": "Ga {modifier} naar {way_name}"
             },
+            "left": {
+                "default": "Ga links",
+                "name": "Ga links om op {way_name} te blijven",
+                "destination": "Ga links richting {destination}",
+                "exit": "Ga links naar {way_name}"
+            },
+            "right": {
+                "default": "Ga rechts",
+                "name": "Ga rechts om op {way_name} te blijven",
+                "destination": "Ga rechts richting {destination}",
+                "exit": "Ga rechts naar {way_name}"
+            },
             "straight": {
                 "default": "Ga rechtdoor",
                 "name": "Ga rechtdoor om op {way_name} te blijven",
@@ -174,6 +186,18 @@
                 "destination": "Ga {modifier} richting {destination}",
                 "junction_name": "Ga {modifier} bij {junction_name}"
             },
+            "left": {
+                "default": "Ga links",
+                "name": "Ga links naar {way_name}",
+                "destination": "Ga links richting {destination}",
+                "junction_name": "Ga links bij {junction_name}"
+            },
+            "right": {
+                "default": "Ga rechts",
+                "name": "Ga rechts naar {way_name}",
+                "destination": "Ga rechts richting {destination}",
+                "junction_name": "Ga rechts bij {junction_name}"
+            },
             "straight": {
                 "default": "Ga rechtdoor",
                 "name": "Ga rechtdoor naar {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Houd {modifier} aan op de splitsing",
                 "name": "Houd {modifier} aan tot {way_name}",
                 "destination": "Houd {modifier} aan richting {destination}"
+            },
+            "left": {
+                "default": "Houd links aan op de splitsing",
+                "name": "Houd links aan tot {way_name}",
+                "destination": "Houd links aan richting {destination}"
+            },
+            "right": {
+                "default": "Houd rechts aan op de splitsing",
+                "name": "Houd rechts aan tot {way_name}",
+                "destination": "Houd rechts aan richting {destination}"
             },
             "slight left": {
                 "default": "Houd links aan op de splitsing",
@@ -224,6 +258,16 @@
                 "default": "Voeg {modifier} in",
                 "name": "Voeg {modifier} in naar {way_name}",
                 "destination": "Voeg {modifier} in richting {destination}"
+            },
+            "left": {
+                "default": "Voeg links in",
+                "name": "Voeg links in naar {way_name}",
+                "destination": "Voeg links in richting {destination}"
+            },
+            "right": {
+                "default": "Voeg rechts in",
+                "name": "Voeg rechts in naar {way_name}",
+                "destination": "Voeg rechts in richting {destination}"
             },
             "straight": {
                 "default": "Invoegen",
@@ -261,6 +305,16 @@
                 "default": "Ga {modifier}",
                 "name": "Ga {modifier} naar {way_name}",
                 "destination": "Ga {modifier} richting {destination}"
+            },
+            "left": {
+                "default": "Ga links",
+                "name": "Ga links naar {way_name}",
+                "destination": "Ga links richting {destination}"
+            },
+            "right": {
+                "default": "Ga rechts",
+                "name": "Ga rechts naar {way_name}",
+                "destination": "Ga rechts richting {destination}"
             },
             "straight": {
                 "default": "Ga rechtdoor",

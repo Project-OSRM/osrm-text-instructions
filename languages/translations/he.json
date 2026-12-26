@@ -122,6 +122,18 @@
                 "destination": "פנה {modifier} לכיוון {destination}",
                 "exit": "פנה {modifier} על {way_name}"
             },
+            "left": {
+                "default": "פנה שמאלה",
+                "name": "פנה שמאלה כדי להישאר ב{way_name}",
+                "destination": "פנה שמאלה לכיוון {destination}",
+                "exit": "פנה שמאלה על {way_name}"
+            },
+            "right": {
+                "default": "פנה ימינה",
+                "name": "פנה ימינה כדי להישאר ב{way_name}",
+                "destination": "פנה ימינה לכיוון {destination}",
+                "exit": "פנה ימינה על {way_name}"
+            },
             "straight": {
                 "default": "המשך ישר",
                 "name": "המשך ישר כדי להישאר על {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "פנה {modifier} לכיוון {destination}",
                 "junction_name": "פנה {modifier} על {junction_name}"
             },
+            "left": {
+                "default": "פנה שמאלה",
+                "name": "פנה שמאלה על {way_name}",
+                "destination": "פנה שמאלה לכיוון {destination}",
+                "junction_name": "פנה שמאלה על {junction_name}"
+            },
+            "right": {
+                "default": "פנה ימינה",
+                "name": "פנה ימינה על {way_name}",
+                "destination": "פנה ימינה לכיוון {destination}",
+                "junction_name": "פנה ימינה על {junction_name}"
+            },
             "straight": {
                 "default": "המשך ישר",
                 "name": "המשך ישר על {way_name}",
@@ -192,6 +216,16 @@
                 "default": "היצמד {modifier} בהתפצלות",
                 "name": "היצמד {modifier} על {way_name}",
                 "destination": "היצמד {modifier} לכיוון {destination}"
+            },
+            "left": {
+                "default": "היצמד שמאלה בהתפצלות",
+                "name": "היצמד שמאלה על {way_name}",
+                "destination": "היצמד שמאלה לכיוון {destination}"
+            },
+            "right": {
+                "default": "היצמד ימינה בהתפצלות",
+                "name": "היצמד ימינה על {way_name}",
+                "destination": "היצמד ימינה לכיוון {destination}"
             },
             "slight left": {
                 "default": "היצמד לשמאל בהתפצלות",
@@ -224,6 +258,16 @@
                 "default": "השתלב {modifier}",
                 "name": "השתלב {modifier} על {way_name}",
                 "destination": "השתלב {modifier} לכיוון {destination}"
+            },
+            "left": {
+                "default": "השתלב שמאלה",
+                "name": "השתלב שמאלה על {way_name}",
+                "destination": "השתלב שמאלה לכיוון {destination}"
+            },
+            "right": {
+                "default": "השתלב ימינה",
+                "name": "השתלב ימינה על {way_name}",
+                "destination": "השתלב ימינה לכיוון {destination}"
             },
             "straight": {
                 "default": "השתלב",
@@ -261,6 +305,16 @@
                 "default": "המשך {modifier}",
                 "name": "המשך {modifier} על {way_name}",
                 "destination": "המשך {modifier} לכיוון {destination}"
+            },
+            "left": {
+                "default": "המשך שמאלה",
+                "name": "המשך שמאלה על {way_name}",
+                "destination": "המשך שמאלה לכיוון {destination}"
+            },
+            "right": {
+                "default": "המשך ימינה",
+                "name": "המשך ימינה על {way_name}",
+                "destination": "המשך ימינה לכיוון {destination}"
             },
             "straight": {
                 "default": "המשך ישר",

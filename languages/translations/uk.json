@@ -122,6 +122,18 @@
                 "destination": "Поверніть {modifier} у напрямку {destination}",
                 "exit": "Поверніть {modifier} на {way_name}"
             },
+            "left": {
+                "default": "Поверніть ліворуч",
+                "name": "Повернітьліворуч залишаючись на {way_name}",
+                "destination": "Поверніть ліворуч у напрямку {destination}",
+                "exit": "Поверніть ліворуч на {way_name}"
+            },
+            "right": {
+                "default": "Поверніть праворуч",
+                "name": "Повернітьправоруч залишаючись на {way_name}",
+                "destination": "Поверніть праворуч у напрямку {destination}",
+                "exit": "Поверніть праворуч на {way_name}"
+            },
             "straight": {
                 "default": "Продовжуйте рух прямо",
                 "name": "Продовжуйте рух прямо залишаючись на {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Поверніть {modifier} у напрямку {destination}",
                 "junction_name": "Поверніть {modifier} на {junction_name}"
             },
+            "left": {
+                "default": "Поверніть ліворуч",
+                "name": "Поверніть ліворуч на {way_name}",
+                "destination": "Поверніть ліворуч у напрямку {destination}",
+                "junction_name": "Поверніть ліворуч на {junction_name}"
+            },
+            "right": {
+                "default": "Поверніть праворуч",
+                "name": "Поверніть праворуч на {way_name}",
+                "destination": "Поверніть праворуч у напрямку {destination}",
+                "junction_name": "Поверніть праворуч на {junction_name}"
+            },
             "straight": {
                 "default": "Продовжуйте рух прямо",
                 "name": "Продовжуйте рух прямо до {way_name}",
@@ -192,6 +216,16 @@
                 "default": "На роздоріжжі тримайтеся {modifier}",
                 "name": "Тримайтеся {modifier} і рухайтесь на {way_name}",
                 "destination": "Тримайтеся {modifier} в напрямку {destination}"
+            },
+            "left": {
+                "default": "На роздоріжжі тримайтеся ліворуч",
+                "name": "Тримайтеся ліворуч і рухайтесь на {way_name}",
+                "destination": "Тримайтеся ліворуч в напрямку {destination}"
+            },
+            "right": {
+                "default": "На роздоріжжі тримайтеся праворуч",
+                "name": "Тримайтеся праворуч і рухайтесь на {way_name}",
+                "destination": "Тримайтеся праворуч в напрямку {destination}"
             },
             "slight left": {
                 "default": "На роздоріжжі тримайтеся ліворуч",
@@ -224,6 +258,16 @@
                 "default": "Приєднайтеся до потоку {modifier}",
                 "name": "Приєднайтеся до потоку {modifier} на {way_name}",
                 "destination": "Приєднайтеся до потоку {modifier} у напрямку {destination}"
+            },
+            "left": {
+                "default": "Приєднайтеся до потоку ліворуч",
+                "name": "Приєднайтеся до потоку ліворуч на {way_name}",
+                "destination": "Приєднайтеся до потоку ліворуч у напрямку {destination}"
+            },
+            "right": {
+                "default": "Приєднайтеся до потоку праворуч",
+                "name": "Приєднайтеся до потоку праворуч на {way_name}",
+                "destination": "Приєднайтеся до потоку праворуч у напрямку {destination}"
             },
             "straight": {
                 "default": "Приєднайтеся до потоку",
@@ -261,6 +305,16 @@
                 "default": "Рухайтесь {modifier}",
                 "name": "Рухайтесь {modifier} на {way_name}",
                 "destination": "Рухайтесь {modifier} у напрямку {destination}"
+            },
+            "left": {
+                "default": "Рухайтесь ліворуч",
+                "name": "Рухайтесь ліворуч на {way_name}",
+                "destination": "Рухайтесь ліворуч у напрямку {destination}"
+            },
+            "right": {
+                "default": "Рухайтесь праворуч",
+                "name": "Рухайтесь праворуч на {way_name}",
+                "destination": "Рухайтесь праворуч у напрямку {destination}"
             },
             "straight": {
                 "default": "Рухайтесь прямо",

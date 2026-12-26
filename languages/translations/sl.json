@@ -122,6 +122,18 @@
                 "destination": "Zavijte {modifier} v smeri proti {destination}",
                 "exit": "Zavijte {modifier} na {way_name}"
             },
+            "left": {
+                "default": "Zavijte levo",
+                "name": "Zavijte levo na {way_name}",
+                "destination": "Zavijte levo v smeri proti {destination}",
+                "exit": "Zavijte levo na {way_name}"
+            },
+            "right": {
+                "default": "Zavijte desno",
+                "name": "Zavijte desno na {way_name}",
+                "destination": "Zavijte desno v smeri proti {destination}",
+                "exit": "Zavijte desno na {way_name}"
+            },
             "straight": {
                 "default": "Nadaljujte naravnost",
                 "name": "Nadaljujte naravnost, da ostanete na {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Zavijte {modifier} v smeri proti {destination}",
                 "junction_name": "Zavijte {modifier} na {junction_name}"
             },
+            "left": {
+                "default": "Zavijte levo",
+                "name": "Zavijte levo na {way_name}",
+                "destination": "Zavijte levo v smeri proti {destination}",
+                "junction_name": "Zavijte levo na {junction_name}"
+            },
+            "right": {
+                "default": "Zavijte desno",
+                "name": "Zavijte desno na {way_name}",
+                "destination": "Zavijte desno v smeri proti {destination}",
+                "junction_name": "Zavijte desno na {junction_name}"
+            },
             "straight": {
                 "default": "Nadaljujte naravnost",
                 "name": "Nadaljujte naravnost na {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Na razcepu se držite {modifier}",
                 "name": "Držite se {modifier}na {way_name} ",
                 "destination": "Držite se {modifier}v smeri proti {destination}"
+            },
+            "left": {
+                "default": "Na razcepu se držite levo",
+                "name": "Držite se levona {way_name} ",
+                "destination": "Držite se levov smeri proti {destination}"
+            },
+            "right": {
+                "default": "Na razcepu se držite desno",
+                "name": "Držite se desnona {way_name} ",
+                "destination": "Držite se desnov smeri proti {destination}"
             },
             "slight left": {
                 "default": "Na razcepu se držite levo",
@@ -224,6 +258,16 @@
                 "default": "Vključite se v promet {modifier}",
                 "name": "Vključite se v promet {modifier} na {way_name}",
                 "destination": "Vključite se v promet {modifier} v smeri proti {destination}"
+            },
+            "left": {
+                "default": "Vključite se v promet levo",
+                "name": "Vključite se v promet levo na {way_name}",
+                "destination": "Vključite se v promet levo v smeri proti {destination}"
+            },
+            "right": {
+                "default": "Vključite se v promet desno",
+                "name": "Vključite se v promet desno na {way_name}",
+                "destination": "Vključite se v promet desno v smeri proti {destination}"
             },
             "straight": {
                 "default": "Vključite se v promet",
@@ -261,6 +305,16 @@
                 "default": "Nadaljujte {modifier}",
                 "name": "Nadaljujte {modifier} na {way_name}",
                 "destination": "Nadaljujte {modifier} v smeri proti {destination}"
+            },
+            "left": {
+                "default": "Nadaljujte levo",
+                "name": "Nadaljujte levo na {way_name}",
+                "destination": "Nadaljujte levo v smeri proti {destination}"
+            },
+            "right": {
+                "default": "Nadaljujte desno",
+                "name": "Nadaljujte desno na {way_name}",
+                "destination": "Nadaljujte desno v smeri proti {destination}"
             },
             "straight": {
                 "default": "Nadaljujte naravnost",

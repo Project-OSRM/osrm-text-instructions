@@ -122,6 +122,18 @@
                 "destination": "Veturu {modifier} direkte al {destination}",
                 "exit": "Veturu {modifier} direkte al {way_name}"
             },
+            "left": {
+                "default": "Veturu maldekstren",
+                "name": "Veturu maldekstren al {way_name}",
+                "destination": "Veturu maldekstren direkte al {destination}",
+                "exit": "Veturu maldekstren direkte al {way_name}"
+            },
+            "right": {
+                "default": "Veturu dekstren",
+                "name": "Veturu dekstren al {way_name}",
+                "destination": "Veturu dekstren direkte al {destination}",
+                "exit": "Veturu dekstren direkte al {way_name}"
+            },
             "straight": {
                 "default": "Veturu rekten",
                 "name": "Veturu rekten al {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Veturu {modifier} direkte al {destination}",
                 "junction_name": "Veturu {modifier} al {junction_name}"
             },
+            "left": {
+                "default": "Veturu maldekstren",
+                "name": "Veturu maldekstren direkte al {way_name}",
+                "destination": "Veturu maldekstren direkte al {destination}",
+                "junction_name": "Veturu maldekstren al {junction_name}"
+            },
+            "right": {
+                "default": "Veturu dekstren",
+                "name": "Veturu dekstren direkte al {way_name}",
+                "destination": "Veturu dekstren direkte al {destination}",
+                "junction_name": "Veturu dekstren al {junction_name}"
+            },
             "straight": {
                 "default": "Veturu rekten",
                 "name": "Veturu rekten al {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Daŭru {modifier} ĉe la vojforko",
                 "name": "Pluu {modifier} al {way_name}",
                 "destination": "Pluu {modifier} direkte al {destination}"
+            },
+            "left": {
+                "default": "Daŭru maldekstren ĉe la vojforko",
+                "name": "Pluu maldekstren al {way_name}",
+                "destination": "Pluu maldekstren direkte al {destination}"
+            },
+            "right": {
+                "default": "Daŭru dekstren ĉe la vojforko",
+                "name": "Pluu dekstren al {way_name}",
+                "destination": "Pluu dekstren direkte al {destination}"
             },
             "slight left": {
                 "default": "Maldekstren ĉe la vojforko",
@@ -224,6 +258,16 @@
                 "default": "Enveturu {modifier}",
                 "name": "Enveturu {modifier} al {way_name}",
                 "destination": "Enveturu {modifier} direkte al {destination}"
+            },
+            "left": {
+                "default": "Enveturu maldekstren",
+                "name": "Enveturu maldekstren al {way_name}",
+                "destination": "Enveturu maldekstren direkte al {destination}"
+            },
+            "right": {
+                "default": "Enveturu dekstren",
+                "name": "Enveturu dekstren al {way_name}",
+                "destination": "Enveturu dekstren direkte al {destination}"
             },
             "straight": {
                 "default": "Enveturu",
@@ -261,6 +305,16 @@
                 "default": "Pluu {modifier}",
                 "name": "Pluu {modifier} al {way_name}",
                 "destination": "Pluu {modifier} direkte al {destination}"
+            },
+            "left": {
+                "default": "Pluu maldekstren",
+                "name": "Pluu maldekstren al {way_name}",
+                "destination": "Pluu maldekstren direkte al {destination}"
+            },
+            "right": {
+                "default": "Pluu dekstren",
+                "name": "Pluu dekstren al {way_name}",
+                "destination": "Pluu dekstren direkte al {destination}"
             },
             "straight": {
                 "default": "Veturu rekten",

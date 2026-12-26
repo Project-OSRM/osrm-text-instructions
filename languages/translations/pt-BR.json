@@ -122,6 +122,18 @@
                 "destination": "Vire {modifier} sentido {destination}",
                 "exit": "Vire {modifier} em {way_name}"
             },
+            "left": {
+                "default": "Vire à esquerda",
+                "name": "Vire à esquerda para manter-se na {way_name}",
+                "destination": "Vire à esquerda sentido {destination}",
+                "exit": "Vire à esquerda em {way_name}"
+            },
+            "right": {
+                "default": "Vire à direita",
+                "name": "Vire à direita para manter-se na {way_name}",
+                "destination": "Vire à direita sentido {destination}",
+                "exit": "Vire à direita em {way_name}"
+            },
             "straight": {
                 "default": "Continue em frente",
                 "name": "Continue em frente para manter-se na {way_name}",
@@ -174,6 +186,18 @@
                 "destination": "Vire {modifier} sentido {destination}",
                 "junction_name": "Vire {modifier} em {junction_name}"
             },
+            "left": {
+                "default": "Vire à esquerda",
+                "name": "Vire à esquerda em {way_name}",
+                "destination": "Vire à esquerda sentido {destination}",
+                "junction_name": "Vire à esquerda em {junction_name}"
+            },
+            "right": {
+                "default": "Vire à direita",
+                "name": "Vire à direita em {way_name}",
+                "destination": "Vire à direita sentido {destination}",
+                "junction_name": "Vire à direita em {junction_name}"
+            },
             "straight": {
                 "default": "Continue em frente",
                 "name": "Continue em frente em {way_name}",
@@ -192,6 +216,16 @@
                 "default": "Mantenha-se {modifier} na bifurcação",
                 "name": "Permaneça {modifier} para {way_name}",
                 "destination": "Permaneça {modifier} em direção à {destination}"
+            },
+            "left": {
+                "default": "Mantenha-se à esquerda na bifurcação",
+                "name": "Permaneça à esquerda para {way_name}",
+                "destination": "Permaneça à esquerda em direção à {destination}"
+            },
+            "right": {
+                "default": "Mantenha-se à direita na bifurcação",
+                "name": "Permaneça à direita para {way_name}",
+                "destination": "Permaneça à direita em direção à {destination}"
             },
             "slight left": {
                 "default": "Mantenha-se à esquerda na bifurcação",
@@ -224,6 +258,16 @@
                 "default": "Entre {modifier}",
                 "name": "Entre {modifier} na {way_name}",
                 "destination": "Entre {modifier} em direção à {destination}"
+            },
+            "left": {
+                "default": "Entre à esquerda",
+                "name": "Entre à esquerda na {way_name}",
+                "destination": "Entre à esquerda em direção à {destination}"
+            },
+            "right": {
+                "default": "Entre à direita",
+                "name": "Entre à direita na {way_name}",
+                "destination": "Entre à direita em direção à {destination}"
             },
             "straight": {
                 "default": "Mesclar",
@@ -261,6 +305,16 @@
                 "default": "Continue {modifier}",
                 "name": "Continue {modifier} em {way_name}",
                 "destination": "Continue {modifier} sentido {destination}"
+            },
+            "left": {
+                "default": "Continue à esquerda",
+                "name": "Continue à esquerda em {way_name}",
+                "destination": "Continue à esquerda sentido {destination}"
+            },
+            "right": {
+                "default": "Continue à direita",
+                "name": "Continue à direita em {way_name}",
+                "destination": "Continue à direita sentido {destination}"
             },
             "straight": {
                 "default": "Continue em frente",

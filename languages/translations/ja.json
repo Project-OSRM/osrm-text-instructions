@@ -122,6 +122,18 @@
                 "destination": "{modifier}に曲がり、{destination}へ向かう",
                 "exit": "{modifier}に曲がり、{way_name}を進む"
             },
+            "left": {
+                "default": "左に曲がる",
+                "name": "左に曲がり、{way_name}を進む",
+                "destination": "左に曲がり、{destination}へ向かう",
+                "exit": "左に曲がり、{way_name}を進む"
+            },
+            "right": {
+                "default": "右に曲がる",
+                "name": "右に曲がり、{way_name}を進む",
+                "destination": "右に曲がり、{destination}へ向かう",
+                "exit": "右に曲がり、{way_name}を進む"
+            },
             "straight": {
                 "default": "直進です",
                 "name": "{way_name}を直進です",
@@ -174,6 +186,18 @@
                 "destination": "{modifier}に曲がり、{destination}へ向かう",
                 "junction_name": "{junction_name}を{modifier}です"
             },
+            "left": {
+                "default": "左に曲がる",
+                "name": "左に曲がり、{way_name}を進む",
+                "destination": "左に曲がり、{destination}へ向かう",
+                "junction_name": "{junction_name}を左です"
+            },
+            "right": {
+                "default": "右に曲がる",
+                "name": "右に曲がり、{way_name}を進む",
+                "destination": "右に曲がり、{destination}へ向かう",
+                "junction_name": "{junction_name}を右です"
+            },
             "straight": {
                 "default": "直進です",
                 "name": "{way_name}を直進です",
@@ -192,6 +216,16 @@
                 "default": "分岐を{modifier}に進む",
                 "name": "{way_name}の{modifier}車線を進む",
                 "destination": "{modifier}車線を進み、{destination}へ向かう"
+            },
+            "left": {
+                "default": "分岐を左に進む",
+                "name": "{way_name}の左車線を進む",
+                "destination": "左車線を進み、{destination}へ向かう"
+            },
+            "right": {
+                "default": "分岐を右に進む",
+                "name": "{way_name}の右車線を進む",
+                "destination": "右車線を進み、{destination}へ向かう"
             },
             "slight left": {
                 "default": "分岐を左方向に進む",
@@ -224,6 +258,16 @@
                 "default": "{modifier}に合流です",
                 "name": "{modifier}に合流し、{way_name}を進む",
                 "destination": "{modifier}に合流し、{destination}へ向かう"
+            },
+            "left": {
+                "default": "左に合流です",
+                "name": "左に合流し、{way_name}を進む",
+                "destination": "左に合流し、{destination}へ向かう"
+            },
+            "right": {
+                "default": "右に合流です",
+                "name": "右に合流し、{way_name}を進む",
+                "destination": "右に合流し、{destination}へ向かう"
             },
             "straight": {
                 "default": "合流です",
@@ -261,6 +305,16 @@
                 "default": "{modifier}に進む",
                 "name": "{way_name}を{modifier}に進む",
                 "destination": "{destination}に向けて{modifier}に進む"
+            },
+            "left": {
+                "default": "左に進む",
+                "name": "{way_name}を左に進む",
+                "destination": "{destination}に向けて左に進む"
+            },
+            "right": {
+                "default": "右に進む",
+                "name": "{way_name}を右に進む",
+                "destination": "{destination}に向けて右に進む"
             },
             "straight": {
                 "default": "直進です",

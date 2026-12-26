@@ -122,6 +122,18 @@
                 "destination": "Forduljon {modifier} {destination:sublative_toward}",
                 "exit": "Forduljon be {modifier} {way_name:sublative_toward}"
             },
+            "left": {
+                "default": "Forduljon balra",
+                "name": "Forduljon balra és maradjon {way_name:superessive}",
+                "destination": "Forduljon balra {destination:sublative_toward}",
+                "exit": "Forduljon be balra {way_name:sublative_toward}"
+            },
+            "right": {
+                "default": "Forduljon jobbra",
+                "name": "Forduljon jobbra és maradjon {way_name:superessive}",
+                "destination": "Forduljon jobbra {destination:sublative_toward}",
+                "exit": "Forduljon be jobbra {way_name:sublative_toward}"
+            },
             "straight": {
                 "default": "Hajtson tovább egyenesen",
                 "name": "Hajtson tovább egyenesen {way_name:superessive}",
@@ -174,6 +186,18 @@
                 "destination": "Forduljon {modifier} {destination:sublative_to}",
                 "junction_name": "Forduljon {modifier} itt: {junction_name}"
             },
+            "left": {
+                "default": "Forduljon balra",
+                "name": "Forduljon be balra {way_name:sublative_toward}",
+                "destination": "Forduljon balra {destination:sublative_to}",
+                "junction_name": "Forduljon balra itt: {junction_name}"
+            },
+            "right": {
+                "default": "Forduljon jobbra",
+                "name": "Forduljon be jobbra {way_name:sublative_toward}",
+                "destination": "Forduljon jobbra {destination:sublative_to}",
+                "junction_name": "Forduljon jobbra itt: {junction_name}"
+            },
             "straight": {
                 "default": "Hajtson tovább egyenesen",
                 "name": "Hajtson tovább egyenesen {way_name:sublative_to}",
@@ -192,6 +216,16 @@
                 "default": "Tartson {modifier} az útválasznál",
                 "name": "Tartson {modifier} {way_name:superessive}",
                 "destination": "Tartson {modifier} {destination:sublative_toward}"
+            },
+            "left": {
+                "default": "Tartson balra az útválasznál",
+                "name": "Tartson balra {way_name:superessive}",
+                "destination": "Tartson balra {destination:sublative_toward}"
+            },
+            "right": {
+                "default": "Tartson jobbra az útválasznál",
+                "name": "Tartson jobbra {way_name:superessive}",
+                "destination": "Tartson jobbra {destination:sublative_toward}"
             },
             "slight left": {
                 "default": "Tartson balra az útválasznál",
@@ -224,6 +258,16 @@
                 "default": "Soroljon be {modifier}",
                 "name": "Soroljon be {modifier} {way_name:sublative_to}",
                 "destination": "Soroljon be {modifier} {destination:sublative_toward}"
+            },
+            "left": {
+                "default": "Soroljon be balra",
+                "name": "Soroljon be balra {way_name:sublative_to}",
+                "destination": "Soroljon be balra {destination:sublative_toward}"
+            },
+            "right": {
+                "default": "Soroljon be jobbra",
+                "name": "Soroljon be jobbra {way_name:sublative_to}",
+                "destination": "Soroljon be jobbra {destination:sublative_toward}"
             },
             "straight": {
                 "default": "Soroljon be",
@@ -261,6 +305,16 @@
                 "default": "Hajtson tovább {modifier}",
                 "name": "Hajtsontovább {modifier} {way_name:sublative_to}",
                 "destination": "Hajtson tovább {modifier} {destination:sublative_toward}"
+            },
+            "left": {
+                "default": "Hajtson tovább balra",
+                "name": "Hajtsontovább balra {way_name:sublative_to}",
+                "destination": "Hajtson tovább balra {destination:sublative_toward}"
+            },
+            "right": {
+                "default": "Hajtson tovább jobbra",
+                "name": "Hajtsontovább jobbra {way_name:sublative_to}",
+                "destination": "Hajtson tovább jobbra {destination:sublative_toward}"
             },
             "straight": {
                 "default": "Hajtson tovább egyenesen",
