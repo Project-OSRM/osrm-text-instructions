@@ -37,16 +37,24 @@ tape.test('v5 compiles a bare left or right from the explicit instruction', func
             MODIFIERS.forEach(function(modifier) {
                 var step = {maneuver: {type: maneuver,
                     modifier: modifier}};
-                var expected = instructions[code].v5[maneuver][modifier].default;
-                // A phrase with a token is filled in by the compiler, so only
-                // the plain ones can be compared as written.
-                if (expected.indexOf('{') !== -1) return;
-                var actual = v5.compile(code, step, {});
-                assert.equal(
-                    actual.toLocaleLowerCase(code),
-                    expected.toLocaleLowerCase(code),
-                    code + ': ' + maneuver + ' ' + modifier + ' uses its own instruction'
-                );
+                var entry = instructions[code].v5[maneuver][modifier];
+                var original = entry.default;
+                // Most phrases carry a token the compiler fills in, so comparing
+                // the text as written would skip them all. Put a distinct marker
+                // in the explicit instruction instead: the compiler has to
+                // return that marker, which fails if it falls back to `default`.
+                var marker = 'marker ' + code + ' ' + maneuver + ' ' + modifier;
+                try {
+                    entry.default = marker;
+                    var actual = v5.compile(code, step, {});
+                    assert.equal(
+                        actual.toLocaleLowerCase(code),
+                        marker.toLocaleLowerCase(code),
+                        code + ': ' + maneuver + ' ' + modifier + ' uses its own instruction'
+                    );
+                } finally {
+                    entry.default = original;
+                }
             });
         });
     });
