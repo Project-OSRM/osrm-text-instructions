@@ -122,18 +122,6 @@
                 "destination": "Ta til {modifier} mot {destination}",
                 "exit": "Ta til {modifier} inn på {way_name}"
             },
-            "left": {
-                "default": "Ta til {modifier}",
-                "name": "Ta til {modifier} for å bli værende på {way_name}",
-                "destination": "Ta til {modifier} mot {destination}",
-                "exit": "Ta til {modifier} inn på {way_name}"
-            },
-            "right": {
-                "default": "Ta til {modifier}",
-                "name": "Ta til {modifier} for å bli værende på {way_name}",
-                "destination": "Ta til {modifier} mot {destination}",
-                "exit": "Ta til {modifier} inn på {way_name}"
-            },
             "straight": {
                 "default": "Fortsett rett frem",
                 "name": "Fortsett rett frem for å bli værende på {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Sving {modifier} mot {destination}",
                 "junction_name": "Sving {modifier} i {junction_name}"
             },
-            "left": {
-                "default": "Sving {modifier}",
-                "name": "Ta til {modifier} inn på {way_name}",
-                "destination": "Sving {modifier} mot {destination}",
-                "junction_name": "Sving {modifier} i {junction_name}"
-            },
-            "right": {
-                "default": "Sving {modifier}",
-                "name": "Ta til {modifier} inn på {way_name}",
-                "destination": "Sving {modifier} mot {destination}",
-                "junction_name": "Sving {modifier} i {junction_name}"
-            },
             "straight": {
                 "default": "Fortsett rett frem",
                 "name": "Fortsett rett frem til {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Hold til {modifier} i veikrysset",
-                "name": "Hold til {modifier} inn på {way_name}",
-                "destination": "Hold til {modifier} mot {destination}"
-            },
-            "left": {
-                "default": "Hold til {modifier} i veikrysset",
-                "name": "Hold til {modifier} inn på {way_name}",
-                "destination": "Hold til {modifier} mot {destination}"
-            },
-            "right": {
                 "default": "Hold til {modifier} i veikrysset",
                 "name": "Hold til {modifier} inn på {way_name}",
                 "destination": "Hold til {modifier} mot {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Hold {modifier} kjørefelt",
-                "name": "Hold {modifier} kjørefelt inn på {way_name}",
-                "destination": "Hold {modifier} kjørefelt mot {destination}"
-            },
-            "left": {
-                "default": "Hold {modifier} kjørefelt",
-                "name": "Hold {modifier} kjørefelt inn på {way_name}",
-                "destination": "Hold {modifier} kjørefelt mot {destination}"
-            },
-            "right": {
                 "default": "Hold {modifier} kjørefelt",
                 "name": "Hold {modifier} kjørefelt inn på {way_name}",
                 "destination": "Hold {modifier} kjørefelt mot {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Fortsett {modifier}",
-                "name": "Fortsett {modifier} til {way_name}",
-                "destination": "Fortsett {modifier} mot {destination}"
-            },
-            "left": {
-                "default": "Fortsett {modifier}",
-                "name": "Fortsett {modifier} til {way_name}",
-                "destination": "Fortsett {modifier} mot {destination}"
-            },
-            "right": {
                 "default": "Fortsett {modifier}",
                 "name": "Fortsett {modifier} til {way_name}",
                 "destination": "Fortsett {modifier} mot {destination}"

@@ -122,18 +122,6 @@
                 "destination": "Zavijte {modifier} v smeri proti {destination}",
                 "exit": "Zavijte {modifier} na {way_name}"
             },
-            "left": {
-                "default": "Zavijte {modifier}",
-                "name": "Zavijte {modifier} na {way_name}",
-                "destination": "Zavijte {modifier} v smeri proti {destination}",
-                "exit": "Zavijte {modifier} na {way_name}"
-            },
-            "right": {
-                "default": "Zavijte {modifier}",
-                "name": "Zavijte {modifier} na {way_name}",
-                "destination": "Zavijte {modifier} v smeri proti {destination}",
-                "exit": "Zavijte {modifier} na {way_name}"
-            },
             "straight": {
                 "default": "Nadaljujte naravnost",
                 "name": "Nadaljujte naravnost, da ostanete na {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Zavijte {modifier} v smeri proti {destination}",
                 "junction_name": "Zavijte {modifier} na {junction_name}"
             },
-            "left": {
-                "default": "Zavijte {modifier}",
-                "name": "Zavijte {modifier} na {way_name}",
-                "destination": "Zavijte {modifier} v smeri proti {destination}",
-                "junction_name": "Zavijte {modifier} na {junction_name}"
-            },
-            "right": {
-                "default": "Zavijte {modifier}",
-                "name": "Zavijte {modifier} na {way_name}",
-                "destination": "Zavijte {modifier} v smeri proti {destination}",
-                "junction_name": "Zavijte {modifier} na {junction_name}"
-            },
             "straight": {
                 "default": "Nadaljujte naravnost",
                 "name": "Nadaljujte naravnost na {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Na razcepu se držite {modifier}",
-                "name": "Držite se {modifier}na {way_name} ",
-                "destination": "Držite se {modifier}v smeri proti {destination}"
-            },
-            "left": {
-                "default": "Na razcepu se držite {modifier}",
-                "name": "Držite se {modifier}na {way_name} ",
-                "destination": "Držite se {modifier}v smeri proti {destination}"
-            },
-            "right": {
                 "default": "Na razcepu se držite {modifier}",
                 "name": "Držite se {modifier}na {way_name} ",
                 "destination": "Držite se {modifier}v smeri proti {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Vključite se v promet {modifier}",
-                "name": "Vključite se v promet {modifier} na {way_name}",
-                "destination": "Vključite se v promet {modifier} v smeri proti {destination}"
-            },
-            "left": {
-                "default": "Vključite se v promet {modifier}",
-                "name": "Vključite se v promet {modifier} na {way_name}",
-                "destination": "Vključite se v promet {modifier} v smeri proti {destination}"
-            },
-            "right": {
                 "default": "Vključite se v promet {modifier}",
                 "name": "Vključite se v promet {modifier} na {way_name}",
                 "destination": "Vključite se v promet {modifier} v smeri proti {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Nadaljujte {modifier}",
-                "name": "Nadaljujte {modifier} na {way_name}",
-                "destination": "Nadaljujte {modifier} v smeri proti {destination}"
-            },
-            "left": {
-                "default": "Nadaljujte {modifier}",
-                "name": "Nadaljujte {modifier} na {way_name}",
-                "destination": "Nadaljujte {modifier} v smeri proti {destination}"
-            },
-            "right": {
                 "default": "Nadaljujte {modifier}",
                 "name": "Nadaljujte {modifier} na {way_name}",
                 "destination": "Nadaljujte {modifier} v smeri proti {destination}"

@@ -122,18 +122,6 @@
                 "destination": "Virați {modifier} spre {destination}",
                 "exit": "Virați {modifier} pe {way_name}"
             },
-            "left": {
-                "default": "Virați {modifier}",
-                "name": "Virați {modifier} pe {way_name}",
-                "destination": "Virați {modifier} spre {destination}",
-                "exit": "Virați {modifier} pe {way_name}"
-            },
-            "right": {
-                "default": "Virați {modifier}",
-                "name": "Virați {modifier} pe {way_name}",
-                "destination": "Virați {modifier} spre {destination}",
-                "exit": "Virați {modifier} pe {way_name}"
-            },
             "straight": {
                 "default": "Mergeți înainte",
                 "name": "Mergeți înainte pe {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Virați {modifier} spre {destination}",
                 "junction_name": "Virați {modifier} la {junction_name}"
             },
-            "left": {
-                "default": "Virați {modifier}",
-                "name": "Virați {modifier} pe {way_name}",
-                "destination": "Virați {modifier} spre {destination}",
-                "junction_name": "Virați {modifier} la {junction_name}"
-            },
-            "right": {
-                "default": "Virați {modifier}",
-                "name": "Virați {modifier} pe {way_name}",
-                "destination": "Virați {modifier} spre {destination}",
-                "junction_name": "Virați {modifier} la {junction_name}"
-            },
             "straight": {
                 "default": "Continuați înainte",
                 "name": "Continuați înainte pe {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Țineți {modifier} la bifurcație",
-                "name": "Țineți {modifier} la bifurcație pe {way_name}",
-                "destination": "Țineți {modifier} la bifurcație spre {destination}"
-            },
-            "left": {
-                "default": "Țineți {modifier} la bifurcație",
-                "name": "Țineți {modifier} la bifurcație pe {way_name}",
-                "destination": "Țineți {modifier} la bifurcație spre {destination}"
-            },
-            "right": {
                 "default": "Țineți {modifier} la bifurcație",
                 "name": "Țineți {modifier} la bifurcație pe {way_name}",
                 "destination": "Țineți {modifier} la bifurcație spre {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Intrați în {modifier}",
-                "name": "Intrați în {modifier} pe {way_name}",
-                "destination": "Intrați în {modifier} spre {destination}"
-            },
-            "left": {
-                "default": "Intrați în {modifier}",
-                "name": "Intrați în {modifier} pe {way_name}",
-                "destination": "Intrați în {modifier} spre {destination}"
-            },
-            "right": {
                 "default": "Intrați în {modifier}",
                 "name": "Intrați în {modifier} pe {way_name}",
                 "destination": "Intrați în {modifier} spre {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Continuați {modifier}",
-                "name": "Continuați {modifier} pe {way_name}",
-                "destination": "Continuați {modifier} spre {destination}"
-            },
-            "left": {
-                "default": "Continuați {modifier}",
-                "name": "Continuați {modifier} pe {way_name}",
-                "destination": "Continuați {modifier} spre {destination}"
-            },
-            "right": {
                 "default": "Continuați {modifier}",
                 "name": "Continuați {modifier} pe {way_name}",
                 "destination": "Continuați {modifier} spre {destination}"

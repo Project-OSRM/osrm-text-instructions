@@ -122,18 +122,6 @@
                 "destination": "{modifier} abbiegen Richtung {destination}",
                 "exit": "{modifier} abbiegen auf {way_name}"
             },
-            "left": {
-                "default": "{modifier} abbiegen",
-                "name": "{modifier} weiterfahren auf {way_name}",
-                "destination": "{modifier} abbiegen Richtung {destination}",
-                "exit": "{modifier} abbiegen auf {way_name}"
-            },
-            "right": {
-                "default": "{modifier} abbiegen",
-                "name": "{modifier} weiterfahren auf {way_name}",
-                "destination": "{modifier} abbiegen Richtung {destination}",
-                "exit": "{modifier} abbiegen auf {way_name}"
-            },
             "straight": {
                 "default": "Geradeaus weiterfahren",
                 "name": "Geradeaus weiterfahren auf {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "{modifier} abbiegen Richtung {destination}",
                 "junction_name": "{modifier} abbiegen an {junction_name}"
             },
-            "left": {
-                "default": "{modifier} abbiegen",
-                "name": "{modifier} abbiegen auf {way_name}",
-                "destination": "{modifier} abbiegen Richtung {destination}",
-                "junction_name": "{modifier} abbiegen an {junction_name}"
-            },
-            "right": {
-                "default": "{modifier} abbiegen",
-                "name": "{modifier} abbiegen auf {way_name}",
-                "destination": "{modifier} abbiegen Richtung {destination}",
-                "junction_name": "{modifier} abbiegen an {junction_name}"
-            },
             "straight": {
                 "default": "Geradeaus weiterfahren",
                 "name": "Geradeaus weiterfahren auf {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "{modifier} halten an der Gabelung",
-                "name": "{modifier} halten an der Gabelung auf {way_name}",
-                "destination": "{modifier} halten an der Gabelung Richtung {destination}"
-            },
-            "left": {
-                "default": "{modifier} halten an der Gabelung",
-                "name": "{modifier} halten an der Gabelung auf {way_name}",
-                "destination": "{modifier} halten an der Gabelung Richtung {destination}"
-            },
-            "right": {
                 "default": "{modifier} halten an der Gabelung",
                 "name": "{modifier} halten an der Gabelung auf {way_name}",
                 "destination": "{modifier} halten an der Gabelung Richtung {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "{modifier} auffahren",
-                "name": "{modifier} auffahren auf {way_name}",
-                "destination": "{modifier} auffahren Richtung {destination}"
-            },
-            "left": {
-                "default": "{modifier} auffahren",
-                "name": "{modifier} auffahren auf {way_name}",
-                "destination": "{modifier} auffahren Richtung {destination}"
-            },
-            "right": {
                 "default": "{modifier} auffahren",
                 "name": "{modifier} auffahren auf {way_name}",
                 "destination": "{modifier} auffahren Richtung {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "{modifier} weiterfahren",
-                "name": "{modifier} weiterfahren auf {way_name}",
-                "destination": "{modifier} weiterfahren Richtung {destination}"
-            },
-            "left": {
-                "default": "{modifier} weiterfahren",
-                "name": "{modifier} weiterfahren auf {way_name}",
-                "destination": "{modifier} weiterfahren Richtung {destination}"
-            },
-            "right": {
                 "default": "{modifier} weiterfahren",
                 "name": "{modifier} weiterfahren auf {way_name}",
                 "destination": "{modifier} weiterfahren Richtung {destination}"

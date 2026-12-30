@@ -122,18 +122,6 @@
                 "destination": "Skręć {modifier} w kierunku {destination}",
                 "exit": "Skręć {modifier} na {way_name}"
             },
-            "left": {
-                "default": "Skręć {modifier}",
-                "name": "Skręć w {modifier}, aby pozostać na {way_name}",
-                "destination": "Skręć {modifier} w kierunku {destination}",
-                "exit": "Skręć {modifier} na {way_name}"
-            },
-            "right": {
-                "default": "Skręć {modifier}",
-                "name": "Skręć w {modifier}, aby pozostać na {way_name}",
-                "destination": "Skręć {modifier} w kierunku {destination}",
-                "exit": "Skręć {modifier} na {way_name}"
-            },
             "straight": {
                 "default": "Kontynuuj prosto",
                 "name": "Jedź dalej prosto, aby pozostać na {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Skręć {modifier} w kierunku {destination}",
                 "junction_name": "Skręć {modifier} na {junction_name}"
             },
-            "left": {
-                "default": "Skręć {modifier}",
-                "name": "Skręć {modifier} na {way_name}",
-                "destination": "Skręć {modifier} w kierunku {destination}",
-                "junction_name": "Skręć {modifier} na {junction_name}"
-            },
-            "right": {
-                "default": "Skręć {modifier}",
-                "name": "Skręć {modifier} na {way_name}",
-                "destination": "Skręć {modifier} w kierunku {destination}",
-                "junction_name": "Skręć {modifier} na {junction_name}"
-            },
             "straight": {
                 "default": "Kontynuuj prosto",
                 "name": "Kontynuuj prosto na {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Na rozwidleniu trzymaj się {modifier}",
-                "name": "Na rozwidleniu trzymaj się {modifier} na {way_name}",
-                "destination": "Na rozwidleniu trzymaj się {modifier} w kierunku {destination}"
-            },
-            "left": {
-                "default": "Na rozwidleniu trzymaj się {modifier}",
-                "name": "Na rozwidleniu trzymaj się {modifier} na {way_name}",
-                "destination": "Na rozwidleniu trzymaj się {modifier} w kierunku {destination}"
-            },
-            "right": {
                 "default": "Na rozwidleniu trzymaj się {modifier}",
                 "name": "Na rozwidleniu trzymaj się {modifier} na {way_name}",
                 "destination": "Na rozwidleniu trzymaj się {modifier} w kierunku {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Włącz się {modifier}",
-                "name": "Włącz się {modifier} na {way_name}",
-                "destination": "Włącz się {modifier} w kierunku {destination}"
-            },
-            "left": {
-                "default": "Włącz się {modifier}",
-                "name": "Włącz się {modifier} na {way_name}",
-                "destination": "Włącz się {modifier} w kierunku {destination}"
-            },
-            "right": {
                 "default": "Włącz się {modifier}",
                 "name": "Włącz się {modifier} na {way_name}",
                 "destination": "Włącz się {modifier} w kierunku {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Kontynuuj {modifier}",
-                "name": "Kontynuuj {modifier} na {way_name}",
-                "destination": "Kontynuuj {modifier} w kierunku {destination}"
-            },
-            "left": {
-                "default": "Kontynuuj {modifier}",
-                "name": "Kontynuuj {modifier} na {way_name}",
-                "destination": "Kontynuuj {modifier} w kierunku {destination}"
-            },
-            "right": {
                 "default": "Kontynuuj {modifier}",
                 "name": "Kontynuuj {modifier} na {way_name}",
                 "destination": "Kontynuuj {modifier} w kierunku {destination}"

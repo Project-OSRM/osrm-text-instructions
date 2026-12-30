@@ -122,18 +122,6 @@
                 "destination": "Quẹo {modifier} về {destination}",
                 "exit": "Quẹo {modifier} vào {way_name}"
             },
-            "left": {
-                "default": "Quẹo {modifier}",
-                "name": "Quẹo {modifier} để chạy tiếp trên {way_name}",
-                "destination": "Quẹo {modifier} về {destination}",
-                "exit": "Quẹo {modifier} vào {way_name}"
-            },
-            "right": {
-                "default": "Quẹo {modifier}",
-                "name": "Quẹo {modifier} để chạy tiếp trên {way_name}",
-                "destination": "Quẹo {modifier} về {destination}",
-                "exit": "Quẹo {modifier} vào {way_name}"
-            },
             "straight": {
                 "default": "Chạy thẳng",
                 "name": "Chạy tiếp trên {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Quẹo {modifier} về {destination}",
                 "junction_name": "Quẹo {modifier} ở {junction_name}"
             },
-            "left": {
-                "default": "Quẹo {modifier}",
-                "name": "Quẹo {modifier} vào {way_name}",
-                "destination": "Quẹo {modifier} về {destination}",
-                "junction_name": "Quẹo {modifier} ở {junction_name}"
-            },
-            "right": {
-                "default": "Quẹo {modifier}",
-                "name": "Quẹo {modifier} vào {way_name}",
-                "destination": "Quẹo {modifier} về {destination}",
-                "junction_name": "Quẹo {modifier} ở {junction_name}"
-            },
             "straight": {
                 "default": "Chạy thẳng",
                 "name": "Chạy tiếp trên {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Đi bên {modifier} ở ngã ba",
-                "name": "Giữ bên {modifier} vào {way_name}",
-                "destination": "Giữ bên {modifier} về {destination}"
-            },
-            "left": {
-                "default": "Đi bên {modifier} ở ngã ba",
-                "name": "Giữ bên {modifier} vào {way_name}",
-                "destination": "Giữ bên {modifier} về {destination}"
-            },
-            "right": {
                 "default": "Đi bên {modifier} ở ngã ba",
                 "name": "Giữ bên {modifier} vào {way_name}",
                 "destination": "Giữ bên {modifier} về {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Nhập sang {modifier}",
-                "name": "Nhập sang {modifier} vào {way_name}",
-                "destination": "Nhập sang {modifier} về {destination}"
-            },
-            "left": {
-                "default": "Nhập sang {modifier}",
-                "name": "Nhập sang {modifier} vào {way_name}",
-                "destination": "Nhập sang {modifier} về {destination}"
-            },
-            "right": {
                 "default": "Nhập sang {modifier}",
                 "name": "Nhập sang {modifier} vào {way_name}",
                 "destination": "Nhập sang {modifier} về {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Chạy tiếp bên {modifier}",
-                "name": "Chạy tiếp bên {modifier} trên {way_name}",
-                "destination": "Chạy tiếp bên {modifier} về {destination}"
-            },
-            "left": {
-                "default": "Chạy tiếp bên {modifier}",
-                "name": "Chạy tiếp bên {modifier} trên {way_name}",
-                "destination": "Chạy tiếp bên {modifier} về {destination}"
-            },
-            "right": {
                 "default": "Chạy tiếp bên {modifier}",
                 "name": "Chạy tiếp bên {modifier} trên {way_name}",
                 "destination": "Chạy tiếp bên {modifier} về {destination}"

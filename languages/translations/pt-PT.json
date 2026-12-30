@@ -122,18 +122,6 @@
                 "destination": "Vire {modifier} em direção a {destination}",
                 "exit": "Vire {modifier} para {way_name}"
             },
-            "left": {
-                "default": "Vire {modifier}",
-                "name": "Vire {modifier} para se manter em {way_name}",
-                "destination": "Vire {modifier} em direção a {destination}",
-                "exit": "Vire {modifier} para {way_name}"
-            },
-            "right": {
-                "default": "Vire {modifier}",
-                "name": "Vire {modifier} para se manter em {way_name}",
-                "destination": "Vire {modifier} em direção a {destination}",
-                "exit": "Vire {modifier} para {way_name}"
-            },
             "straight": {
                 "default": "Continue em frente",
                 "name": "Continue em frente para se manter em {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Vire {modifier} em direção a {destination}",
                 "junction_name": "Vire {modifier} em {junction_name}"
             },
-            "left": {
-                "default": "Vire {modifier}",
-                "name": "Vire {modifier} para {way_name}",
-                "destination": "Vire {modifier} em direção a {destination}",
-                "junction_name": "Vire {modifier} em {junction_name}"
-            },
-            "right": {
-                "default": "Vire {modifier}",
-                "name": "Vire {modifier} para {way_name}",
-                "destination": "Vire {modifier} em direção a {destination}",
-                "junction_name": "Vire {modifier} em {junction_name}"
-            },
             "straight": {
                 "default": "Continue em frente",
                 "name": "Continue em frente para {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Na bifurcação mantenha-se {modifier}",
-                "name": "Mantenha-se {modifier} para {way_name}",
-                "destination": "Mantenha-se {modifier} em direção a {destination}"
-            },
-            "left": {
-                "default": "Na bifurcação mantenha-se {modifier}",
-                "name": "Mantenha-se {modifier} para {way_name}",
-                "destination": "Mantenha-se {modifier} em direção a {destination}"
-            },
-            "right": {
                 "default": "Na bifurcação mantenha-se {modifier}",
                 "name": "Mantenha-se {modifier} para {way_name}",
                 "destination": "Mantenha-se {modifier} em direção a {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Una-se ao tráfego {modifier}",
-                "name": "Una-se ao tráfego {modifier} para {way_name}",
-                "destination": "Una-se ao tráfego {modifier} em direção a {destination}"
-            },
-            "left": {
-                "default": "Una-se ao tráfego {modifier}",
-                "name": "Una-se ao tráfego {modifier} para {way_name}",
-                "destination": "Una-se ao tráfego {modifier} em direção a {destination}"
-            },
-            "right": {
                 "default": "Una-se ao tráfego {modifier}",
                 "name": "Una-se ao tráfego {modifier} para {way_name}",
                 "destination": "Una-se ao tráfego {modifier} em direção a {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Continue {modifier}",
-                "name": "Continue {modifier} para {way_name}",
-                "destination": "Continue {modifier} em direção a {destination}"
-            },
-            "left": {
-                "default": "Continue {modifier}",
-                "name": "Continue {modifier} para {way_name}",
-                "destination": "Continue {modifier} em direção a {destination}"
-            },
-            "right": {
                 "default": "Continue {modifier}",
                 "name": "Continue {modifier} para {way_name}",
                 "destination": "Continue {modifier} em direção a {destination}"

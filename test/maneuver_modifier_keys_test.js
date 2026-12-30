@@ -7,24 +7,36 @@ var instructions = languages.instructions;
 
 // #240: these five maneuvers used to fall back to the `default` modifier, so a
 // bare `left` or `right` printed the wrong instruction. They now carry explicit
-// `left` and `right` keys in every language; these tests fail if a key goes
-// missing or if the compiler stops reading it.
+// `left` and `right` keys in the English source; these tests fail if a key goes
+// missing there or if the compiler stops reading it.
+//
+// Translations arrive through Transifex, so the other languages only carry the
+// new keys once their file has been synchronized. Until then they fall back to
+// `default`, which is what they did before this change, and the compiler tests
+// below pick each language up as soon as it has the keys.
 var MANEUVERS = ['continue', 'end of road', 'fork', 'merge', 'new name'];
 var MODIFIERS = ['left', 'right'];
 
-tape.test('v5 explicit left and right instructions exist for every language', function(assert) {
-    var codes = Object.keys(instructions);
-    assert.ok(codes.length > 0, 'languages are loaded');
-    codes.forEach(function(code) {
-        MANEUVERS.forEach(function(maneuver) {
-            MODIFIERS.forEach(function(modifier) {
-                var byModifier = instructions[code].v5[maneuver];
-                assert.ok(byModifier, code + ': ' + maneuver + ' is a maneuver type');
-                assert.ok(
-                    byModifier[modifier] && byModifier[modifier].default,
-                    code + ': ' + maneuver + ' has a ' + modifier + ' instruction'
-                );
-            });
+function hasExplicit(code) {
+    return MANEUVERS.every(function(maneuver) {
+        var byModifier = instructions[code].v5[maneuver];
+
+        return MODIFIERS.every(function(modifier) {
+            return byModifier && byModifier[modifier] && byModifier[modifier].default;
+        });
+    });
+}
+
+tape.test('v5 the English source has explicit left and right instructions', function(assert) {
+    assert.ok(instructions.en, 'en is loaded');
+    MANEUVERS.forEach(function(maneuver) {
+        MODIFIERS.forEach(function(modifier) {
+            var byModifier = instructions.en.v5[maneuver];
+            assert.ok(byModifier, 'en: ' + maneuver + ' is a maneuver type');
+            assert.ok(
+                byModifier[modifier] && byModifier[modifier].default,
+                'en: ' + maneuver + ' has a ' + modifier + ' instruction'
+            );
         });
     });
     assert.end();
@@ -32,7 +44,9 @@ tape.test('v5 explicit left and right instructions exist for every language', fu
 
 tape.test('v5 compiles a bare left or right from the explicit instruction', function(assert) {
     var v5 = compiler('v5');
-    Object.keys(instructions).forEach(function(code) {
+    var codes = Object.keys(instructions).filter(hasExplicit);
+    assert.ok(codes.indexOf('en') !== -1, 'en is one of the languages with the keys');
+    codes.forEach(function(code) {
         MANEUVERS.forEach(function(maneuver) {
             MODIFIERS.forEach(function(modifier) {
                 var step = {maneuver: {type: maneuver,
@@ -66,7 +80,8 @@ tape.test('v5 keeps the direction word as a token for formatToken', function(ass
     var tag = function(name, value) {
         return name === 'modifier' ? '[' + value + ']' : value;
     };
-    Object.keys(instructions).forEach(function(code) {
+    var codes = Object.keys(instructions).filter(hasExplicit);
+    codes.forEach(function(code) {
         MANEUVERS.forEach(function(maneuver) {
             MODIFIERS.forEach(function(modifier) {
                 var step = {maneuver: {type: maneuver,

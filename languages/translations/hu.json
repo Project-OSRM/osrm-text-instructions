@@ -122,18 +122,6 @@
                 "destination": "Forduljon {modifier} {destination:sublative_toward}",
                 "exit": "Forduljon be {modifier} {way_name:sublative_toward}"
             },
-            "left": {
-                "default": "Forduljon {modifier}",
-                "name": "Forduljon {modifier} és maradjon {way_name:superessive}",
-                "destination": "Forduljon {modifier} {destination:sublative_toward}",
-                "exit": "Forduljon be {modifier} {way_name:sublative_toward}"
-            },
-            "right": {
-                "default": "Forduljon {modifier}",
-                "name": "Forduljon {modifier} és maradjon {way_name:superessive}",
-                "destination": "Forduljon {modifier} {destination:sublative_toward}",
-                "exit": "Forduljon be {modifier} {way_name:sublative_toward}"
-            },
             "straight": {
                 "default": "Hajtson tovább egyenesen",
                 "name": "Hajtson tovább egyenesen {way_name:superessive}",
@@ -186,18 +174,6 @@
                 "destination": "Forduljon {modifier} {destination:sublative_to}",
                 "junction_name": "Forduljon {modifier} itt: {junction_name}"
             },
-            "left": {
-                "default": "Forduljon {modifier}",
-                "name": "Forduljon be {modifier} {way_name:sublative_toward}",
-                "destination": "Forduljon {modifier} {destination:sublative_to}",
-                "junction_name": "Forduljon {modifier} itt: {junction_name}"
-            },
-            "right": {
-                "default": "Forduljon {modifier}",
-                "name": "Forduljon be {modifier} {way_name:sublative_toward}",
-                "destination": "Forduljon {modifier} {destination:sublative_to}",
-                "junction_name": "Forduljon {modifier} itt: {junction_name}"
-            },
             "straight": {
                 "default": "Hajtson tovább egyenesen",
                 "name": "Hajtson tovább egyenesen {way_name:sublative_to}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Tartson {modifier} az útválasznál",
-                "name": "Tartson {modifier} {way_name:superessive}",
-                "destination": "Tartson {modifier} {destination:sublative_toward}"
-            },
-            "left": {
-                "default": "Tartson {modifier} az útválasznál",
-                "name": "Tartson {modifier} {way_name:superessive}",
-                "destination": "Tartson {modifier} {destination:sublative_toward}"
-            },
-            "right": {
                 "default": "Tartson {modifier} az útválasznál",
                 "name": "Tartson {modifier} {way_name:superessive}",
                 "destination": "Tartson {modifier} {destination:sublative_toward}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Soroljon be {modifier}",
-                "name": "Soroljon be {modifier} {way_name:sublative_to}",
-                "destination": "Soroljon be {modifier} {destination:sublative_toward}"
-            },
-            "left": {
-                "default": "Soroljon be {modifier}",
-                "name": "Soroljon be {modifier} {way_name:sublative_to}",
-                "destination": "Soroljon be {modifier} {destination:sublative_toward}"
-            },
-            "right": {
                 "default": "Soroljon be {modifier}",
                 "name": "Soroljon be {modifier} {way_name:sublative_to}",
                 "destination": "Soroljon be {modifier} {destination:sublative_toward}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Hajtson tovább {modifier}",
-                "name": "Hajtsontovább {modifier} {way_name:sublative_to}",
-                "destination": "Hajtson tovább {modifier} {destination:sublative_toward}"
-            },
-            "left": {
-                "default": "Hajtson tovább {modifier}",
-                "name": "Hajtsontovább {modifier} {way_name:sublative_to}",
-                "destination": "Hajtson tovább {modifier} {destination:sublative_toward}"
-            },
-            "right": {
                 "default": "Hajtson tovább {modifier}",
                 "name": "Hajtsontovább {modifier} {way_name:sublative_to}",
                 "destination": "Hajtson tovább {modifier} {destination:sublative_toward}"

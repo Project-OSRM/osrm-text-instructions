@@ -122,18 +122,6 @@
                 "destination": "Vire {modifier} sentido {destination}",
                 "exit": "Vire {modifier} em {way_name}"
             },
-            "left": {
-                "default": "Vire {modifier}",
-                "name": "Vire {modifier} para manter-se na {way_name}",
-                "destination": "Vire {modifier} sentido {destination}",
-                "exit": "Vire {modifier} em {way_name}"
-            },
-            "right": {
-                "default": "Vire {modifier}",
-                "name": "Vire {modifier} para manter-se na {way_name}",
-                "destination": "Vire {modifier} sentido {destination}",
-                "exit": "Vire {modifier} em {way_name}"
-            },
             "straight": {
                 "default": "Continue em frente",
                 "name": "Continue em frente para manter-se na {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Vire {modifier} sentido {destination}",
                 "junction_name": "Vire {modifier} em {junction_name}"
             },
-            "left": {
-                "default": "Vire {modifier}",
-                "name": "Vire {modifier} em {way_name}",
-                "destination": "Vire {modifier} sentido {destination}",
-                "junction_name": "Vire {modifier} em {junction_name}"
-            },
-            "right": {
-                "default": "Vire {modifier}",
-                "name": "Vire {modifier} em {way_name}",
-                "destination": "Vire {modifier} sentido {destination}",
-                "junction_name": "Vire {modifier} em {junction_name}"
-            },
             "straight": {
                 "default": "Continue em frente",
                 "name": "Continue em frente em {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Mantenha-se {modifier} na bifurcação",
-                "name": "Permaneça {modifier} para {way_name}",
-                "destination": "Permaneça {modifier} em direção à {destination}"
-            },
-            "left": {
-                "default": "Mantenha-se {modifier} na bifurcação",
-                "name": "Permaneça {modifier} para {way_name}",
-                "destination": "Permaneça {modifier} em direção à {destination}"
-            },
-            "right": {
                 "default": "Mantenha-se {modifier} na bifurcação",
                 "name": "Permaneça {modifier} para {way_name}",
                 "destination": "Permaneça {modifier} em direção à {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Entre {modifier}",
-                "name": "Entre {modifier} na {way_name}",
-                "destination": "Entre {modifier} em direção à {destination}"
-            },
-            "left": {
-                "default": "Entre {modifier}",
-                "name": "Entre {modifier} na {way_name}",
-                "destination": "Entre {modifier} em direção à {destination}"
-            },
-            "right": {
                 "default": "Entre {modifier}",
                 "name": "Entre {modifier} na {way_name}",
                 "destination": "Entre {modifier} em direção à {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Continue {modifier}",
-                "name": "Continue {modifier} em {way_name}",
-                "destination": "Continue {modifier} sentido {destination}"
-            },
-            "left": {
-                "default": "Continue {modifier}",
-                "name": "Continue {modifier} em {way_name}",
-                "destination": "Continue {modifier} sentido {destination}"
-            },
-            "right": {
                 "default": "Continue {modifier}",
                 "name": "Continue {modifier} em {way_name}",
                 "destination": "Continue {modifier} sentido {destination}"

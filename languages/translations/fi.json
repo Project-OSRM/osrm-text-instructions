@@ -122,18 +122,6 @@
                 "destination": "Käänny {modifier} suuntana {destination}",
                 "exit": "Käänny {modifier} tielle {way_name}"
             },
-            "left": {
-                "default": "Käänny {modifier}",
-                "name": "Käänny {modifier} pysyäksesi tiellä {way_name}",
-                "destination": "Käänny {modifier} suuntana {destination}",
-                "exit": "Käänny {modifier} tielle {way_name}"
-            },
-            "right": {
-                "default": "Käänny {modifier}",
-                "name": "Käänny {modifier} pysyäksesi tiellä {way_name}",
-                "destination": "Käänny {modifier} suuntana {destination}",
-                "exit": "Käänny {modifier} tielle {way_name}"
-            },
             "straight": {
                 "default": "Jatka suoraan eteenpäin",
                 "name": "Jatka suoraan pysyäksesi tiellä {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Käänny {modifier} suuntana {destination}",
                 "junction_name": "Käänny {modifier} tielle {junction_name}"
             },
-            "left": {
-                "default": "Käänny {modifier}",
-                "name": "Käänny {modifier} tielle {way_name}",
-                "destination": "Käänny {modifier} suuntana {destination}",
-                "junction_name": "Käänny {modifier} tielle {junction_name}"
-            },
-            "right": {
-                "default": "Käänny {modifier}",
-                "name": "Käänny {modifier} tielle {way_name}",
-                "destination": "Käänny {modifier} suuntana {destination}",
-                "junction_name": "Käänny {modifier} tielle {junction_name}"
-            },
             "straight": {
                 "default": "Jatka suoraan eteenpäin",
                 "name": "Jatka suoraan eteenpäin tielle {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Jatka tienhaarassa {modifier}",
-                "name": "Jatka {modifier} tielle {way_name}",
-                "destination": "Jatka {modifier} suuntana {destination}"
-            },
-            "left": {
-                "default": "Jatka tienhaarassa {modifier}",
-                "name": "Jatka {modifier} tielle {way_name}",
-                "destination": "Jatka {modifier} suuntana {destination}"
-            },
-            "right": {
                 "default": "Jatka tienhaarassa {modifier}",
                 "name": "Jatka {modifier} tielle {way_name}",
                 "destination": "Jatka {modifier} suuntana {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Liity {modifier}",
-                "name": "Liity {modifier}, tielle {way_name}",
-                "destination": "Liity {modifier}, suuntana {destination}"
-            },
-            "left": {
-                "default": "Liity {modifier}",
-                "name": "Liity {modifier}, tielle {way_name}",
-                "destination": "Liity {modifier}, suuntana {destination}"
-            },
-            "right": {
                 "default": "Liity {modifier}",
                 "name": "Liity {modifier}, tielle {way_name}",
                 "destination": "Liity {modifier}, suuntana {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Jatka {modifier}",
-                "name": "Jatka {modifier} tielle {way_name}",
-                "destination": "Jatka {modifier} suuntana {destination}"
-            },
-            "left": {
-                "default": "Jatka {modifier}",
-                "name": "Jatka {modifier} tielle {way_name}",
-                "destination": "Jatka {modifier} suuntana {destination}"
-            },
-            "right": {
                 "default": "Jatka {modifier}",
                 "name": "Jatka {modifier} tielle {way_name}",
                 "destination": "Jatka {modifier} suuntana {destination}"

@@ -122,18 +122,6 @@
                 "destination": "Belok {modifier} menuju {destination}",
                 "exit": "Belok {modifier} ke {way_name}"
             },
-            "left": {
-                "default": "Belok {modifier}",
-                "name": "Terus {modifier} ke {way_name}",
-                "destination": "Belok {modifier} menuju {destination}",
-                "exit": "Belok {modifier} ke {way_name}"
-            },
-            "right": {
-                "default": "Belok {modifier}",
-                "name": "Terus {modifier} ke {way_name}",
-                "destination": "Belok {modifier} menuju {destination}",
-                "exit": "Belok {modifier} ke {way_name}"
-            },
             "straight": {
                 "default": "Lurus terus",
                 "name": "Terus ke {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Belok {modifier} menuju {destination}",
                 "junction_name": "Turn {modifier} at {junction_name}"
             },
-            "left": {
-                "default": "Belok {modifier}",
-                "name": "Belok {modifier} ke {way_name}",
-                "destination": "Belok {modifier} menuju {destination}",
-                "junction_name": "Turn {modifier} at {junction_name}"
-            },
-            "right": {
-                "default": "Belok {modifier}",
-                "name": "Belok {modifier} ke {way_name}",
-                "destination": "Belok {modifier} menuju {destination}",
-                "junction_name": "Turn {modifier} at {junction_name}"
-            },
             "straight": {
                 "default": "Lurus terus",
                 "name": "Tetap lurus ke {way_name} ",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Tetap {modifier} di pertigaan",
-                "name": "Tetap {modifier} di pertigaan ke {way_name}",
-                "destination": "Tetap {modifier} di pertigaan menuju {destination}"
-            },
-            "left": {
-                "default": "Tetap {modifier} di pertigaan",
-                "name": "Tetap {modifier} di pertigaan ke {way_name}",
-                "destination": "Tetap {modifier} di pertigaan menuju {destination}"
-            },
-            "right": {
                 "default": "Tetap {modifier} di pertigaan",
                 "name": "Tetap {modifier} di pertigaan ke {way_name}",
                 "destination": "Tetap {modifier} di pertigaan menuju {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Bergabung {modifier}",
-                "name": "Bergabung {modifier} ke arah {way_name}",
-                "destination": "Bergabung {modifier} menuju {destination}"
-            },
-            "left": {
-                "default": "Bergabung {modifier}",
-                "name": "Bergabung {modifier} ke arah {way_name}",
-                "destination": "Bergabung {modifier} menuju {destination}"
-            },
-            "right": {
                 "default": "Bergabung {modifier}",
                 "name": "Bergabung {modifier} ke arah {way_name}",
                 "destination": "Bergabung {modifier} menuju {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Lanjutkan {modifier}",
-                "name": "Lanjutkan {modifier} menuju {way_name}",
-                "destination": "Lanjutkan {modifier} menuju {destination}"
-            },
-            "left": {
-                "default": "Lanjutkan {modifier}",
-                "name": "Lanjutkan {modifier} menuju {way_name}",
-                "destination": "Lanjutkan {modifier} menuju {destination}"
-            },
-            "right": {
                 "default": "Lanjutkan {modifier}",
                 "name": "Lanjutkan {modifier} menuju {way_name}",
                 "destination": "Lanjutkan {modifier} menuju {destination}"

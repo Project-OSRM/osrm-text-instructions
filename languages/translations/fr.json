@@ -122,18 +122,6 @@
                 "destination": "Tourner {modifier} en direction {destination:preposition}",
                 "exit": "Tourner {modifier} sur {way_name:article}"
             },
-            "left": {
-                "default": "Tourner {modifier}",
-                "name": "Tourner {modifier} pour rester sur {way_name:article}",
-                "destination": "Tourner {modifier} en direction {destination:preposition}",
-                "exit": "Tourner {modifier} sur {way_name:article}"
-            },
-            "right": {
-                "default": "Tourner {modifier}",
-                "name": "Tourner {modifier} pour rester sur {way_name:article}",
-                "destination": "Tourner {modifier} en direction {destination:preposition}",
-                "exit": "Tourner {modifier} sur {way_name:article}"
-            },
             "straight": {
                 "default": "Continuer tout droit",
                 "name": "Continuer tout droit pour rester sur {way_name:article}",
@@ -186,18 +174,6 @@
                 "destination": "Tourner {modifier} en direction {destination:preposition}",
                 "junction_name": "Tourner {modifier} à {junction_name}"
             },
-            "left": {
-                "default": "Tourner {modifier}",
-                "name": "Tourner {modifier} sur {way_name:article}",
-                "destination": "Tourner {modifier} en direction {destination:preposition}",
-                "junction_name": "Tourner {modifier} à {junction_name}"
-            },
-            "right": {
-                "default": "Tourner {modifier}",
-                "name": "Tourner {modifier} sur {way_name:article}",
-                "destination": "Tourner {modifier} en direction {destination:preposition}",
-                "junction_name": "Tourner {modifier} à {junction_name}"
-            },
             "straight": {
                 "default": "Continuer tout droit",
                 "name": "Continuer tout droit sur {way_name:article}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Tenir {modifier} à l’embranchement",
-                "name": "Tenir {modifier} sur {way_name:article}",
-                "destination": "Tenir {modifier} en direction {destination:preposition}"
-            },
-            "left": {
-                "default": "Tenir {modifier} à l’embranchement",
-                "name": "Tenir {modifier} sur {way_name:article}",
-                "destination": "Tenir {modifier} en direction {destination:preposition}"
-            },
-            "right": {
                 "default": "Tenir {modifier} à l’embranchement",
                 "name": "Tenir {modifier} sur {way_name:article}",
                 "destination": "Tenir {modifier} en direction {destination:preposition}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "S’insérer {modifier}",
-                "name": "S’insérer {modifier} sur {way_name:article}",
-                "destination": "S’insérer {modifier} en direction {destination:preposition}"
-            },
-            "left": {
-                "default": "S’insérer {modifier}",
-                "name": "S’insérer {modifier} sur {way_name:article}",
-                "destination": "S’insérer {modifier} en direction {destination:preposition}"
-            },
-            "right": {
                 "default": "S’insérer {modifier}",
                 "name": "S’insérer {modifier} sur {way_name:article}",
                 "destination": "S’insérer {modifier} en direction {destination:preposition}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Continuer {modifier}",
-                "name": "Continuer {modifier} sur {way_name:article}",
-                "destination": "Continuer {modifier} en direction {destination:preposition}"
-            },
-            "left": {
-                "default": "Continuer {modifier}",
-                "name": "Continuer {modifier} sur {way_name:article}",
-                "destination": "Continuer {modifier} en direction {destination:preposition}"
-            },
-            "right": {
                 "default": "Continuer {modifier}",
                 "name": "Continuer {modifier} sur {way_name:article}",
                 "destination": "Continuer {modifier} en direction {destination:preposition}"

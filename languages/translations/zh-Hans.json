@@ -122,18 +122,6 @@
                 "destination": "{modifier}行驶，{destination}方向",
                 "exit": "{modifier}行驶，驶入{way_name}"
             },
-            "left": {
-                "default": "{modifier}行驶",
-                "name": "在{way_name}上继续{modifier}行驶",
-                "destination": "{modifier}行驶，{destination}方向",
-                "exit": "{modifier}行驶，驶入{way_name}"
-            },
-            "right": {
-                "default": "{modifier}行驶",
-                "name": "在{way_name}上继续{modifier}行驶",
-                "destination": "{modifier}行驶，{destination}方向",
-                "exit": "{modifier}行驶，驶入{way_name}"
-            },
             "straight": {
                 "default": "继续直行",
                 "name": "在{way_name}上继续直行",
@@ -186,18 +174,6 @@
                 "destination": "{modifier}行驶，前往{destination}",
                 "junction_name": "Turn {modifier} at {junction_name}"
             },
-            "left": {
-                "default": "{modifier}行驶",
-                "name": "{modifier}行驶，驶入{way_name}",
-                "destination": "{modifier}行驶，前往{destination}",
-                "junction_name": "Turn {modifier} at {junction_name}"
-            },
-            "right": {
-                "default": "{modifier}行驶",
-                "name": "{modifier}行驶，驶入{way_name}",
-                "destination": "{modifier}行驶，前往{destination}",
-                "junction_name": "Turn {modifier} at {junction_name}"
-            },
             "straight": {
                 "default": "继续直行",
                 "name": "继续直行，驶入{way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "在岔道保持{modifier}",
-                "name": "在岔道口保持{modifier}，驶入{way_name}",
-                "destination": "在岔道口保持{modifier}，前往{destination}"
-            },
-            "left": {
-                "default": "在岔道保持{modifier}",
-                "name": "在岔道口保持{modifier}，驶入{way_name}",
-                "destination": "在岔道口保持{modifier}，前往{destination}"
-            },
-            "right": {
                 "default": "在岔道保持{modifier}",
                 "name": "在岔道口保持{modifier}，驶入{way_name}",
                 "destination": "在岔道口保持{modifier}，前往{destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "{modifier}并道",
-                "name": "{modifier}并道，驶入{way_name}",
-                "destination": "{modifier}并道，前往{destination}"
-            },
-            "left": {
-                "default": "{modifier}并道",
-                "name": "{modifier}并道，驶入{way_name}",
-                "destination": "{modifier}并道，前往{destination}"
-            },
-            "right": {
                 "default": "{modifier}并道",
                 "name": "{modifier}并道，驶入{way_name}",
                 "destination": "{modifier}并道，前往{destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "继续{modifier}",
-                "name": "继续{modifier}，驶入{way_name}",
-                "destination": "继续{modifier}，前往{destination}"
-            },
-            "left": {
-                "default": "继续{modifier}",
-                "name": "继续{modifier}，驶入{way_name}",
-                "destination": "继续{modifier}，前往{destination}"
-            },
-            "right": {
                 "default": "继续{modifier}",
                 "name": "继续{modifier}，驶入{way_name}",
                 "destination": "继续{modifier}，前往{destination}"

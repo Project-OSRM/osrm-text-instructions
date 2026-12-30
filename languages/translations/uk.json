@@ -122,18 +122,6 @@
                 "destination": "Поверніть {modifier} у напрямку {destination}",
                 "exit": "Поверніть {modifier} на {way_name}"
             },
-            "left": {
-                "default": "Поверніть {modifier}",
-                "name": "Поверніть{modifier} залишаючись на {way_name}",
-                "destination": "Поверніть {modifier} у напрямку {destination}",
-                "exit": "Поверніть {modifier} на {way_name}"
-            },
-            "right": {
-                "default": "Поверніть {modifier}",
-                "name": "Поверніть{modifier} залишаючись на {way_name}",
-                "destination": "Поверніть {modifier} у напрямку {destination}",
-                "exit": "Поверніть {modifier} на {way_name}"
-            },
             "straight": {
                 "default": "Продовжуйте рух прямо",
                 "name": "Продовжуйте рух прямо залишаючись на {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Поверніть {modifier} у напрямку {destination}",
                 "junction_name": "Поверніть {modifier} на {junction_name}"
             },
-            "left": {
-                "default": "Поверніть {modifier}",
-                "name": "Поверніть {modifier} на {way_name}",
-                "destination": "Поверніть {modifier} у напрямку {destination}",
-                "junction_name": "Поверніть {modifier} на {junction_name}"
-            },
-            "right": {
-                "default": "Поверніть {modifier}",
-                "name": "Поверніть {modifier} на {way_name}",
-                "destination": "Поверніть {modifier} у напрямку {destination}",
-                "junction_name": "Поверніть {modifier} на {junction_name}"
-            },
             "straight": {
                 "default": "Продовжуйте рух прямо",
                 "name": "Продовжуйте рух прямо до {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "На роздоріжжі тримайтеся {modifier}",
-                "name": "Тримайтеся {modifier} і рухайтесь на {way_name}",
-                "destination": "Тримайтеся {modifier} в напрямку {destination}"
-            },
-            "left": {
-                "default": "На роздоріжжі тримайтеся {modifier}",
-                "name": "Тримайтеся {modifier} і рухайтесь на {way_name}",
-                "destination": "Тримайтеся {modifier} в напрямку {destination}"
-            },
-            "right": {
                 "default": "На роздоріжжі тримайтеся {modifier}",
                 "name": "Тримайтеся {modifier} і рухайтесь на {way_name}",
                 "destination": "Тримайтеся {modifier} в напрямку {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Приєднайтеся до потоку {modifier}",
-                "name": "Приєднайтеся до потоку {modifier} на {way_name}",
-                "destination": "Приєднайтеся до потоку {modifier} у напрямку {destination}"
-            },
-            "left": {
-                "default": "Приєднайтеся до потоку {modifier}",
-                "name": "Приєднайтеся до потоку {modifier} на {way_name}",
-                "destination": "Приєднайтеся до потоку {modifier} у напрямку {destination}"
-            },
-            "right": {
                 "default": "Приєднайтеся до потоку {modifier}",
                 "name": "Приєднайтеся до потоку {modifier} на {way_name}",
                 "destination": "Приєднайтеся до потоку {modifier} у напрямку {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Рухайтесь {modifier}",
-                "name": "Рухайтесь {modifier} на {way_name}",
-                "destination": "Рухайтесь {modifier} у напрямку {destination}"
-            },
-            "left": {
-                "default": "Рухайтесь {modifier}",
-                "name": "Рухайтесь {modifier} на {way_name}",
-                "destination": "Рухайтесь {modifier} у напрямку {destination}"
-            },
-            "right": {
                 "default": "Рухайтесь {modifier}",
                 "name": "Рухайтесь {modifier} на {way_name}",
                 "destination": "Рухайтесь {modifier} у напрямку {destination}"

@@ -122,18 +122,6 @@
                 "destination": "Ga {modifier} richting {destination}",
                 "exit": "Ga {modifier} naar {way_name}"
             },
-            "left": {
-                "default": "Ga {modifier}",
-                "name": "Ga {modifier} om op {way_name} te blijven",
-                "destination": "Ga {modifier} richting {destination}",
-                "exit": "Ga {modifier} naar {way_name}"
-            },
-            "right": {
-                "default": "Ga {modifier}",
-                "name": "Ga {modifier} om op {way_name} te blijven",
-                "destination": "Ga {modifier} richting {destination}",
-                "exit": "Ga {modifier} naar {way_name}"
-            },
             "straight": {
                 "default": "Ga rechtdoor",
                 "name": "Ga rechtdoor om op {way_name} te blijven",
@@ -186,18 +174,6 @@
                 "destination": "Ga {modifier} richting {destination}",
                 "junction_name": "Ga {modifier} bij {junction_name}"
             },
-            "left": {
-                "default": "Ga {modifier}",
-                "name": "Ga {modifier} naar {way_name}",
-                "destination": "Ga {modifier} richting {destination}",
-                "junction_name": "Ga {modifier} bij {junction_name}"
-            },
-            "right": {
-                "default": "Ga {modifier}",
-                "name": "Ga {modifier} naar {way_name}",
-                "destination": "Ga {modifier} richting {destination}",
-                "junction_name": "Ga {modifier} bij {junction_name}"
-            },
             "straight": {
                 "default": "Ga rechtdoor",
                 "name": "Ga rechtdoor naar {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Houd {modifier} aan op de splitsing",
-                "name": "Houd {modifier} aan tot {way_name}",
-                "destination": "Houd {modifier} aan richting {destination}"
-            },
-            "left": {
-                "default": "Houd {modifier} aan op de splitsing",
-                "name": "Houd {modifier} aan tot {way_name}",
-                "destination": "Houd {modifier} aan richting {destination}"
-            },
-            "right": {
                 "default": "Houd {modifier} aan op de splitsing",
                 "name": "Houd {modifier} aan tot {way_name}",
                 "destination": "Houd {modifier} aan richting {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Voeg {modifier} in",
-                "name": "Voeg {modifier} in naar {way_name}",
-                "destination": "Voeg {modifier} in richting {destination}"
-            },
-            "left": {
-                "default": "Voeg {modifier} in",
-                "name": "Voeg {modifier} in naar {way_name}",
-                "destination": "Voeg {modifier} in richting {destination}"
-            },
-            "right": {
                 "default": "Voeg {modifier} in",
                 "name": "Voeg {modifier} in naar {way_name}",
                 "destination": "Voeg {modifier} in richting {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Ga {modifier}",
-                "name": "Ga {modifier} naar {way_name}",
-                "destination": "Ga {modifier} richting {destination}"
-            },
-            "left": {
-                "default": "Ga {modifier}",
-                "name": "Ga {modifier} naar {way_name}",
-                "destination": "Ga {modifier} richting {destination}"
-            },
-            "right": {
                 "default": "Ga {modifier}",
                 "name": "Ga {modifier} naar {way_name}",
                 "destination": "Ga {modifier} richting {destination}"

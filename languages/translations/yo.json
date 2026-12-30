@@ -122,18 +122,6 @@
                 "destination": "Yipada {modifier} si ọna {destination}",
                 "exit": "Yipada {modifier} pẹlẹpẹlẹ {way_name}"
             },
-            "left": {
-                "default": "Yipada {modifier}",
-                "name": "Yipada {modifier} lati duro si {way_name}",
-                "destination": "Yipada {modifier} si ọna {destination}",
-                "exit": "Yipada {modifier} pẹlẹpẹlẹ {way_name}"
-            },
-            "right": {
-                "default": "Yipada {modifier}",
-                "name": "Yipada {modifier} lati duro si {way_name}",
-                "destination": "Yipada {modifier} si ọna {destination}",
-                "exit": "Yipada {modifier} pẹlẹpẹlẹ {way_name}"
-            },
             "straight": {
                 "default": "Tẹsiwaju ni gígùn",
                 "name": "Tesiwaju ni gígùn lati duro si {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Yipada {modifier} si ọna {destination}",
                 "junction_name": "Tan-an {modifier} ni {junction_name}"
             },
-            "left": {
-                "default": "Yipada {modifier}",
-                "name": "Yipada {modifier} pẹlẹpẹlẹ {way_name}",
-                "destination": "Yipada {modifier} si ọna {destination}",
-                "junction_name": "Tan-an {modifier} ni {junction_name}"
-            },
-            "right": {
-                "default": "Yipada {modifier}",
-                "name": "Yipada {modifier} pẹlẹpẹlẹ {way_name}",
-                "destination": "Yipada {modifier} si ọna {destination}",
-                "junction_name": "Tan-an {modifier} ni {junction_name}"
-            },
             "straight": {
                 "default": "Tẹsiwaju ni gígùn",
                 "name": "Tesiwaju tẹsiwaju lẹsẹkẹsẹ {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Jeki {modifier} ni orita",
-                "name": "Jeki {modifier} pẹlẹpẹlẹ {way_name}",
-                "destination": "Jeki {modifier} si ọna {destination}"
-            },
-            "left": {
-                "default": "Jeki {modifier} ni orita",
-                "name": "Jeki {modifier} pẹlẹpẹlẹ {way_name}",
-                "destination": "Jeki {modifier} si ọna {destination}"
-            },
-            "right": {
                 "default": "Jeki {modifier} ni orita",
                 "name": "Jeki {modifier} pẹlẹpẹlẹ {way_name}",
                 "destination": "Jeki {modifier} si ọna {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Dapọ {modifier}",
-                "name": "Dapọ {modifier} pẹlẹpẹlẹ {way_name}",
-                "destination": "Dapọ {modifier} si ọna {destination}"
-            },
-            "left": {
-                "default": "Dapọ {modifier}",
-                "name": "Dapọ {modifier} pẹlẹpẹlẹ {way_name}",
-                "destination": "Dapọ {modifier} si ọna {destination}"
-            },
-            "right": {
                 "default": "Dapọ {modifier}",
                 "name": "Dapọ {modifier} pẹlẹpẹlẹ {way_name}",
                 "destination": "Dapọ {modifier} si ọna {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Tesiwaju {modifier}",
-                "name": "Tesiwaju {modifier} pẹlẹpẹlẹ {way_name}",
-                "destination": "Tesiwaju {modifier} si ọna {destination}"
-            },
-            "left": {
-                "default": "Tesiwaju {modifier}",
-                "name": "Tesiwaju {modifier} pẹlẹpẹlẹ {way_name}",
-                "destination": "Tesiwaju {modifier} si ọna {destination}"
-            },
-            "right": {
                 "default": "Tesiwaju {modifier}",
                 "name": "Tesiwaju {modifier} pẹlẹpẹlẹ {way_name}",
                 "destination": "Tesiwaju {modifier} si ọna {destination}"

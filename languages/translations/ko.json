@@ -122,18 +122,6 @@
                 "destination": "{modifier} 회전하고 {destination}까지 가세요.",
                 "exit": "{way_name} 쪽으로 {modifier} 회전 하세요."
             },
-            "left": {
-                "default": "{modifier} 회전",
-                "name": "{modifier} 회전하고 {way_name}로 직진해 주세요.",
-                "destination": "{modifier} 회전하고 {destination}까지 가세요.",
-                "exit": "{way_name} 쪽으로 {modifier} 회전 하세요."
-            },
-            "right": {
-                "default": "{modifier} 회전",
-                "name": "{modifier} 회전하고 {way_name}로 직진해 주세요.",
-                "destination": "{modifier} 회전하고 {destination}까지 가세요.",
-                "exit": "{way_name} 쪽으로 {modifier} 회전 하세요."
-            },
             "straight": {
                 "default": "계속 직진해 주세요.",
                 "name": "{way_name} 로 계속 직진해 주세요.",
@@ -186,18 +174,6 @@
                 "destination": "{modifier}회전 하신 후 {destination}로 가세요.",
                 "junction_name": "{junction_name}에서 {modifier} 회전하세요."
             },
-            "left": {
-                "default": "{modifier} 회전하세요.",
-                "name": "{modifier}회전하고 {way_name}로 가세요.",
-                "destination": "{modifier}회전 하신 후 {destination}로 가세요.",
-                "junction_name": "{junction_name}에서 {modifier} 회전하세요."
-            },
-            "right": {
-                "default": "{modifier} 회전하세요.",
-                "name": "{modifier}회전하고 {way_name}로 가세요.",
-                "destination": "{modifier}회전 하신 후 {destination}로 가세요.",
-                "junction_name": "{junction_name}에서 {modifier} 회전하세요."
-            },
             "straight": {
                 "default": "계속 직진해 주세요.",
                 "name": "{way_name}로 계속 직진해 주세요.",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "갈림길에서 {modifier} 으로 가세요.",
-                "name": "{modifier}하고 {way_name}로 가세요.",
-                "destination": "{modifier}하고 {destination}까지 가세요."
-            },
-            "left": {
-                "default": "갈림길에서 {modifier} 으로 가세요.",
-                "name": "{modifier}하고 {way_name}로 가세요.",
-                "destination": "{modifier}하고 {destination}까지 가세요."
-            },
-            "right": {
                 "default": "갈림길에서 {modifier} 으로 가세요.",
                 "name": "{modifier}하고 {way_name}로 가세요.",
                 "destination": "{modifier}하고 {destination}까지 가세요."
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "{modifier} 합류",
-                "name": "{modifier} 합류하여 {way_name}로 가세요.",
-                "destination": "{modifier} 합류하여 {destination}로 가세요."
-            },
-            "left": {
-                "default": "{modifier} 합류",
-                "name": "{modifier} 합류하여 {way_name}로 가세요.",
-                "destination": "{modifier} 합류하여 {destination}로 가세요."
-            },
-            "right": {
                 "default": "{modifier} 합류",
                 "name": "{modifier} 합류하여 {way_name}로 가세요.",
                 "destination": "{modifier} 합류하여 {destination}로 가세요."
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "{modifier} 유지하세요.",
-                "name": "{modifier} 유지해서 {way_name}로 가세요.",
-                "destination": "{modifier} 유지해서 {destination}까지 가세요."
-            },
-            "left": {
-                "default": "{modifier} 유지하세요.",
-                "name": "{modifier} 유지해서 {way_name}로 가세요.",
-                "destination": "{modifier} 유지해서 {destination}까지 가세요."
-            },
-            "right": {
                 "default": "{modifier} 유지하세요.",
                 "name": "{modifier} 유지해서 {way_name}로 가세요.",
                 "destination": "{modifier} 유지해서 {destination}까지 가세요."

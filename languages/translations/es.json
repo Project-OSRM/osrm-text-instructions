@@ -122,18 +122,6 @@
                 "destination": "Gira a {modifier} hacia {destination}",
                 "exit": "Gira a {modifier} en {way_name}"
             },
-            "left": {
-                "default": "Gira a {modifier}",
-                "name": "Cruza a la{modifier}  en {way_name}",
-                "destination": "Gira a {modifier} hacia {destination}",
-                "exit": "Gira a {modifier} en {way_name}"
-            },
-            "right": {
-                "default": "Gira a {modifier}",
-                "name": "Cruza a la{modifier}  en {way_name}",
-                "destination": "Gira a {modifier} hacia {destination}",
-                "exit": "Gira a {modifier} en {way_name}"
-            },
             "straight": {
                 "default": "Continúa recto",
                 "name": "Continúa en {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Gira a {modifier} hacia {destination}",
                 "junction_name": "Gira a {modifier} en {junction_name}"
             },
-            "left": {
-                "default": "Gira a {modifier}",
-                "name": "Gira a {modifier} en {way_name}",
-                "destination": "Gira a {modifier} hacia {destination}",
-                "junction_name": "Gira a {modifier} en {junction_name}"
-            },
-            "right": {
-                "default": "Gira a {modifier}",
-                "name": "Gira a {modifier} en {way_name}",
-                "destination": "Gira a {modifier} hacia {destination}",
-                "junction_name": "Gira a {modifier} en {junction_name}"
-            },
             "straight": {
                 "default": "Continúa recto",
                 "name": "Continúa recto en {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Mantente {modifier} en el cruza",
-                "name": "Mantente {modifier} en {way_name}",
-                "destination": "Mantente {modifier} hacia {destination}"
-            },
-            "left": {
-                "default": "Mantente {modifier} en el cruza",
-                "name": "Mantente {modifier} en {way_name}",
-                "destination": "Mantente {modifier} hacia {destination}"
-            },
-            "right": {
                 "default": "Mantente {modifier} en el cruza",
                 "name": "Mantente {modifier} en {way_name}",
                 "destination": "Mantente {modifier} hacia {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Incorpórate a {modifier}",
-                "name": "Incorpórate a {modifier} en {way_name}",
-                "destination": "Incorpórate a {modifier} hacia {destination}"
-            },
-            "left": {
-                "default": "Incorpórate a {modifier}",
-                "name": "Incorpórate a {modifier} en {way_name}",
-                "destination": "Incorpórate a {modifier} hacia {destination}"
-            },
-            "right": {
                 "default": "Incorpórate a {modifier}",
                 "name": "Incorpórate a {modifier} en {way_name}",
                 "destination": "Incorpórate a {modifier} hacia {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Continúa {modifier}",
-                "name": "Continúa {modifier} en {way_name}",
-                "destination": "Continúa {modifier} hacia {destination}"
-            },
-            "left": {
-                "default": "Continúa {modifier}",
-                "name": "Continúa {modifier} en {way_name}",
-                "destination": "Continúa {modifier} hacia {destination}"
-            },
-            "right": {
                 "default": "Continúa {modifier}",
                 "name": "Continúa {modifier} en {way_name}",
                 "destination": "Continúa {modifier} hacia {destination}"

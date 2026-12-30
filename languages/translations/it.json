@@ -122,18 +122,6 @@
                 "destination": "Gira a {modifier} verso {destination}",
                 "exit": "Gira a {modifier} in {way_name}"
             },
-            "left": {
-                "default": "Gira a {modifier}",
-                "name": "Gira a {modifier} per stare su {way_name}",
-                "destination": "Gira a {modifier} verso {destination}",
-                "exit": "Gira a {modifier} in {way_name}"
-            },
-            "right": {
-                "default": "Gira a {modifier}",
-                "name": "Gira a {modifier} per stare su {way_name}",
-                "destination": "Gira a {modifier} verso {destination}",
-                "exit": "Gira a {modifier} in {way_name}"
-            },
             "straight": {
                 "default": "Continua dritto",
                 "name": "Continua dritto per stare su {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Gira a {modifier} verso {destination}",
                 "junction_name": "Gira a {modifier} al {junction_name}"
             },
-            "left": {
-                "default": "Gira a {modifier}",
-                "name": "Gira a {modifier} in {way_name}",
-                "destination": "Gira a {modifier} verso {destination}",
-                "junction_name": "Gira a {modifier} al {junction_name}"
-            },
-            "right": {
-                "default": "Gira a {modifier}",
-                "name": "Gira a {modifier} in {way_name}",
-                "destination": "Gira a {modifier} verso {destination}",
-                "junction_name": "Gira a {modifier} al {junction_name}"
-            },
             "straight": {
                 "default": "Continua dritto",
                 "name": "Continua dritto in {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Mantieni la {modifier} al bivio",
-                "name": "Mantieni la {modifier} al bivio in {way_name}",
-                "destination": "Mantieni la {modifier} al bivio verso {destination}"
-            },
-            "left": {
-                "default": "Mantieni la {modifier} al bivio",
-                "name": "Mantieni la {modifier} al bivio in {way_name}",
-                "destination": "Mantieni la {modifier} al bivio verso {destination}"
-            },
-            "right": {
                 "default": "Mantieni la {modifier} al bivio",
                 "name": "Mantieni la {modifier} al bivio in {way_name}",
                 "destination": "Mantieni la {modifier} al bivio verso {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Immettiti a {modifier}",
-                "name": "Immettiti {modifier} in {way_name}",
-                "destination": "Immettiti {modifier} verso {destination}"
-            },
-            "left": {
-                "default": "Immettiti a {modifier}",
-                "name": "Immettiti {modifier} in {way_name}",
-                "destination": "Immettiti {modifier} verso {destination}"
-            },
-            "right": {
                 "default": "Immettiti a {modifier}",
                 "name": "Immettiti {modifier} in {way_name}",
                 "destination": "Immettiti {modifier} verso {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Continua a {modifier}",
-                "name": "Continua a {modifier} in {way_name}",
-                "destination": "Continua a {modifier} verso {destination}"
-            },
-            "left": {
-                "default": "Continua a {modifier}",
-                "name": "Continua a {modifier} in {way_name}",
-                "destination": "Continua a {modifier} verso {destination}"
-            },
-            "right": {
                 "default": "Continua a {modifier}",
                 "name": "Continua a {modifier} in {way_name}",
                 "destination": "Continua a {modifier} verso {destination}"

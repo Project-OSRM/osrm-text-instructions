@@ -122,18 +122,6 @@
                 "destination": "פנה {modifier} לכיוון {destination}",
                 "exit": "פנה {modifier} על {way_name}"
             },
-            "left": {
-                "default": "פנה {modifier}",
-                "name": "פנה {modifier} כדי להישאר ב{way_name}",
-                "destination": "פנה {modifier} לכיוון {destination}",
-                "exit": "פנה {modifier} על {way_name}"
-            },
-            "right": {
-                "default": "פנה {modifier}",
-                "name": "פנה {modifier} כדי להישאר ב{way_name}",
-                "destination": "פנה {modifier} לכיוון {destination}",
-                "exit": "פנה {modifier} על {way_name}"
-            },
             "straight": {
                 "default": "המשך ישר",
                 "name": "המשך ישר כדי להישאר על {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "פנה {modifier} לכיוון {destination}",
                 "junction_name": "פנה {modifier} על {junction_name}"
             },
-            "left": {
-                "default": "פנה {modifier}",
-                "name": "פנה {modifier} על {way_name}",
-                "destination": "פנה {modifier} לכיוון {destination}",
-                "junction_name": "פנה {modifier} על {junction_name}"
-            },
-            "right": {
-                "default": "פנה {modifier}",
-                "name": "פנה {modifier} על {way_name}",
-                "destination": "פנה {modifier} לכיוון {destination}",
-                "junction_name": "פנה {modifier} על {junction_name}"
-            },
             "straight": {
                 "default": "המשך ישר",
                 "name": "המשך ישר על {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "היצמד {modifier} בהתפצלות",
-                "name": "היצמד {modifier} על {way_name}",
-                "destination": "היצמד {modifier} לכיוון {destination}"
-            },
-            "left": {
-                "default": "היצמד {modifier} בהתפצלות",
-                "name": "היצמד {modifier} על {way_name}",
-                "destination": "היצמד {modifier} לכיוון {destination}"
-            },
-            "right": {
                 "default": "היצמד {modifier} בהתפצלות",
                 "name": "היצמד {modifier} על {way_name}",
                 "destination": "היצמד {modifier} לכיוון {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "השתלב {modifier}",
-                "name": "השתלב {modifier} על {way_name}",
-                "destination": "השתלב {modifier} לכיוון {destination}"
-            },
-            "left": {
-                "default": "השתלב {modifier}",
-                "name": "השתלב {modifier} על {way_name}",
-                "destination": "השתלב {modifier} לכיוון {destination}"
-            },
-            "right": {
                 "default": "השתלב {modifier}",
                 "name": "השתלב {modifier} על {way_name}",
                 "destination": "השתלב {modifier} לכיוון {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "המשך {modifier}",
-                "name": "המשך {modifier} על {way_name}",
-                "destination": "המשך {modifier} לכיוון {destination}"
-            },
-            "left": {
-                "default": "המשך {modifier}",
-                "name": "המשך {modifier} על {way_name}",
-                "destination": "המשך {modifier} לכיוון {destination}"
-            },
-            "right": {
                 "default": "המשך {modifier}",
                 "name": "המשך {modifier} על {way_name}",
                 "destination": "המשך {modifier} לכיוון {destination}"

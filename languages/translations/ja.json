@@ -122,18 +122,6 @@
                 "destination": "{modifier}に曲がり、{destination}へ向かう",
                 "exit": "{modifier}に曲がり、{way_name}を進む"
             },
-            "left": {
-                "default": "{modifier}に曲がる",
-                "name": "{modifier}に曲がり、{way_name}を進む",
-                "destination": "{modifier}に曲がり、{destination}へ向かう",
-                "exit": "{modifier}に曲がり、{way_name}を進む"
-            },
-            "right": {
-                "default": "{modifier}に曲がる",
-                "name": "{modifier}に曲がり、{way_name}を進む",
-                "destination": "{modifier}に曲がり、{destination}へ向かう",
-                "exit": "{modifier}に曲がり、{way_name}を進む"
-            },
             "straight": {
                 "default": "直進です",
                 "name": "{way_name}を直進です",
@@ -186,18 +174,6 @@
                 "destination": "{modifier}に曲がり、{destination}へ向かう",
                 "junction_name": "{junction_name}を{modifier}です"
             },
-            "left": {
-                "default": "{modifier}に曲がる",
-                "name": "{modifier}に曲がり、{way_name}を進む",
-                "destination": "{modifier}に曲がり、{destination}へ向かう",
-                "junction_name": "{junction_name}を{modifier}です"
-            },
-            "right": {
-                "default": "{modifier}に曲がる",
-                "name": "{modifier}に曲がり、{way_name}を進む",
-                "destination": "{modifier}に曲がり、{destination}へ向かう",
-                "junction_name": "{junction_name}を{modifier}です"
-            },
             "straight": {
                 "default": "直進です",
                 "name": "{way_name}を直進です",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "分岐を{modifier}に進む",
-                "name": "{way_name}の{modifier}車線を進む",
-                "destination": "{modifier}車線を進み、{destination}へ向かう"
-            },
-            "left": {
-                "default": "分岐を{modifier}に進む",
-                "name": "{way_name}の{modifier}車線を進む",
-                "destination": "{modifier}車線を進み、{destination}へ向かう"
-            },
-            "right": {
                 "default": "分岐を{modifier}に進む",
                 "name": "{way_name}の{modifier}車線を進む",
                 "destination": "{modifier}車線を進み、{destination}へ向かう"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "{modifier}に合流です",
-                "name": "{modifier}に合流し、{way_name}を進む",
-                "destination": "{modifier}に合流し、{destination}へ向かう"
-            },
-            "left": {
-                "default": "{modifier}に合流です",
-                "name": "{modifier}に合流し、{way_name}を進む",
-                "destination": "{modifier}に合流し、{destination}へ向かう"
-            },
-            "right": {
                 "default": "{modifier}に合流です",
                 "name": "{modifier}に合流し、{way_name}を進む",
                 "destination": "{modifier}に合流し、{destination}へ向かう"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "{modifier}に進む",
-                "name": "{way_name}を{modifier}に進む",
-                "destination": "{destination}に向けて{modifier}に進む"
-            },
-            "left": {
-                "default": "{modifier}に進む",
-                "name": "{way_name}を{modifier}に進む",
-                "destination": "{destination}に向けて{modifier}に進む"
-            },
-            "right": {
                 "default": "{modifier}に進む",
                 "name": "{way_name}を{modifier}に進む",
                 "destination": "{destination}に向けて{modifier}に進む"

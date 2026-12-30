@@ -122,18 +122,6 @@
                 "destination": "{destination} istikametinde {modifier} yöne dön",
                 "exit": "{way_name} üzerinde {modifier} yöne dön"
             },
-            "left": {
-                "default": "{modifier} yöne dön",
-                "name": "{way_name} üzerinde kalmak için {modifier} yöne dön",
-                "destination": "{destination} istikametinde {modifier} yöne dön",
-                "exit": "{way_name} üzerinde {modifier} yöne dön"
-            },
-            "right": {
-                "default": "{modifier} yöne dön",
-                "name": "{way_name} üzerinde kalmak için {modifier} yöne dön",
-                "destination": "{destination} istikametinde {modifier} yöne dön",
-                "exit": "{way_name} üzerinde {modifier} yöne dön"
-            },
             "straight": {
                 "default": "Düz devam edin",
                 "name": "{way_name} üzerinde kalmak için düz devam et",
@@ -186,18 +174,6 @@
                 "destination": "{destination} istikametinde {modifier} yöne dön",
                 "junction_name": "{junction_name} konumunda {modifier} tarafa dönün"
             },
-            "left": {
-                "default": "{modifier} tarafa dönün",
-                "name": "{way_name} üzerinde {modifier} yöne dön",
-                "destination": "{destination} istikametinde {modifier} yöne dön",
-                "junction_name": "{junction_name} konumunda {modifier} tarafa dönün"
-            },
-            "right": {
-                "default": "{modifier} tarafa dönün",
-                "name": "{way_name} üzerinde {modifier} yöne dön",
-                "destination": "{destination} istikametinde {modifier} yöne dön",
-                "junction_name": "{junction_name} konumunda {modifier} tarafa dönün"
-            },
             "straight": {
                 "default": "Düz devam edin",
                 "name": "{way_name} üzerinde düz devam et",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Yol ayrımında {modifier} yönde kal",
-                "name": "{way_name} üzerindeki yol ayrımında {modifier} yönde kal",
-                "destination": "{destination} istikametindeki yol ayrımında {modifier} yönde kal"
-            },
-            "left": {
-                "default": "Yol ayrımında {modifier} yönde kal",
-                "name": "{way_name} üzerindeki yol ayrımında {modifier} yönde kal",
-                "destination": "{destination} istikametindeki yol ayrımında {modifier} yönde kal"
-            },
-            "right": {
                 "default": "Yol ayrımında {modifier} yönde kal",
                 "name": "{way_name} üzerindeki yol ayrımında {modifier} yönde kal",
                 "destination": "{destination} istikametindeki yol ayrımında {modifier} yönde kal"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "{modifier} yöne gir",
-                "name": "{way_name} üzerinde {modifier} yöne gir",
-                "destination": "{destination} istikametinde {modifier} yöne gir"
-            },
-            "left": {
-                "default": "{modifier} yöne gir",
-                "name": "{way_name} üzerinde {modifier} yöne gir",
-                "destination": "{destination} istikametinde {modifier} yöne gir"
-            },
-            "right": {
                 "default": "{modifier} yöne gir",
                 "name": "{way_name} üzerinde {modifier} yöne gir",
                 "destination": "{destination} istikametinde {modifier} yöne gir"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "{modifier} yönde devam et",
-                "name": "{way_name} üzerinde {modifier} yönde devam et",
-                "destination": "{destination} istikametinde {modifier} yönde devam et"
-            },
-            "left": {
-                "default": "{modifier} yönde devam et",
-                "name": "{way_name} üzerinde {modifier} yönde devam et",
-                "destination": "{destination} istikametinde {modifier} yönde devam et"
-            },
-            "right": {
                 "default": "{modifier} yönde devam et",
                 "name": "{way_name} üzerinde {modifier} yönde devam et",
                 "destination": "{destination} istikametinde {modifier} yönde devam et"

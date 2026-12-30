@@ -122,18 +122,6 @@
                 "destination": "Gire {modifier} hacia {destination}",
                 "exit": "Gire {modifier} en {way_name}"
             },
-            "left": {
-                "default": "Gire {modifier}",
-                "name": "Cruce {modifier} en {way_name}",
-                "destination": "Gire {modifier} hacia {destination}",
-                "exit": "Gire {modifier} en {way_name}"
-            },
-            "right": {
-                "default": "Gire {modifier}",
-                "name": "Cruce {modifier} en {way_name}",
-                "destination": "Gire {modifier} hacia {destination}",
-                "exit": "Gire {modifier} en {way_name}"
-            },
             "straight": {
                 "default": "Continúa recto",
                 "name": "Continúa en {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Al final de la calle gira {modifier} hacia {destination}",
                 "junction_name": "Al final de la calle gira {modifier} en {junction_name}"
             },
-            "left": {
-                "default": "Al final de la calle gira {modifier}",
-                "name": "Al final de la calle gira {modifier} por {way_name}",
-                "destination": "Al final de la calle gira {modifier} hacia {destination}",
-                "junction_name": "Al final de la calle gira {modifier} en {junction_name}"
-            },
-            "right": {
-                "default": "Al final de la calle gira {modifier}",
-                "name": "Al final de la calle gira {modifier} por {way_name}",
-                "destination": "Al final de la calle gira {modifier} hacia {destination}",
-                "junction_name": "Al final de la calle gira {modifier} en {junction_name}"
-            },
             "straight": {
                 "default": "Al final de la calle continúa recto",
                 "name": "Al final de la calle continúa recto por {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Mantente {modifier} en el cruce",
-                "name": "Mantente {modifier} por {way_name}",
-                "destination": "Mantente {modifier} hacia {destination}"
-            },
-            "left": {
-                "default": "Mantente {modifier} en el cruce",
-                "name": "Mantente {modifier} por {way_name}",
-                "destination": "Mantente {modifier} hacia {destination}"
-            },
-            "right": {
                 "default": "Mantente {modifier} en el cruce",
                 "name": "Mantente {modifier} por {way_name}",
                 "destination": "Mantente {modifier} hacia {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Incorpórate {modifier}",
-                "name": "Incorpórate {modifier} por {way_name}",
-                "destination": "Incorpórate {modifier} hacia {destination}"
-            },
-            "left": {
-                "default": "Incorpórate {modifier}",
-                "name": "Incorpórate {modifier} por {way_name}",
-                "destination": "Incorpórate {modifier} hacia {destination}"
-            },
-            "right": {
                 "default": "Incorpórate {modifier}",
                 "name": "Incorpórate {modifier} por {way_name}",
                 "destination": "Incorpórate {modifier} hacia {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Continúa {modifier}",
-                "name": "Continúa {modifier} por {way_name}",
-                "destination": "Continúa {modifier} hacia {destination}"
-            },
-            "left": {
-                "default": "Continúa {modifier}",
-                "name": "Continúa {modifier} por {way_name}",
-                "destination": "Continúa {modifier} hacia {destination}"
-            },
-            "right": {
                 "default": "Continúa {modifier}",
                 "name": "Continúa {modifier} por {way_name}",
                 "destination": "Continúa {modifier} hacia {destination}"

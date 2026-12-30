@@ -122,18 +122,6 @@
                 "destination": "{destination}ဆီသို့ {modifier}ကို လှည့်ပါ",
                 "exit": "{way_name}​ပေါ်သို့ {modifier}ကိုလှည့်ပါ"
             },
-            "left": {
-                "default": "{modifier}ကိုလှည့်ပါ",
-                "name": "{way_name}​ပေါ်တွင်နေရန် {modifier}ကိုလှည့်ပါ",
-                "destination": "{destination}ဆီသို့ {modifier}ကို လှည့်ပါ",
-                "exit": "{way_name}​ပေါ်သို့ {modifier}ကိုလှည့်ပါ"
-            },
-            "right": {
-                "default": "{modifier}ကိုလှည့်ပါ",
-                "name": "{way_name}​ပေါ်တွင်နေရန် {modifier}ကိုလှည့်ပါ",
-                "destination": "{destination}ဆီသို့ {modifier}ကို လှည့်ပါ",
-                "exit": "{way_name}​ပေါ်သို့ {modifier}ကိုလှည့်ပါ"
-            },
             "straight": {
                 "default": "ဖြောင့်ဖြောင့်တန်းတန်း ဆက်သွားပါ",
                 "name": "{way_name}​ပေါ်တွင်နေရန်တည်တည့်ဆက်သွာပါ",
@@ -186,18 +174,6 @@
                 "destination": "{destination}ဆီသို့ {modifier}ကို လှည့်ပါ",
                 "junction_name": "{junction_name}​ပေါ်သို့ {modifier}ကိုလှည့်ပါ"
             },
-            "left": {
-                "default": "{modifier}သို့လှည့်ပါ",
-                "name": "{way_name}​ပေါ်သို့ {modifier}ကိုလှည့်ပါ",
-                "destination": "{destination}ဆီသို့ {modifier}ကို လှည့်ပါ",
-                "junction_name": "{junction_name}​ပေါ်သို့ {modifier}ကိုလှည့်ပါ"
-            },
-            "right": {
-                "default": "{modifier}သို့လှည့်ပါ",
-                "name": "{way_name}​ပေါ်သို့ {modifier}ကိုလှည့်ပါ",
-                "destination": "{destination}ဆီသို့ {modifier}ကို လှည့်ပါ",
-                "junction_name": "{junction_name}​ပေါ်သို့ {modifier}ကိုလှည့်ပါ"
-            },
             "straight": {
                 "default": "ဖြောင့်ဖြောင့်တန်းတန်း ဆက်သွားပါ",
                 "name": "{way_name}​ပေါ်သို့တည့်တည့်ဆက်သွားပါ",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "လမ်းဆုံလမ်းခွတွင် {modifier}ကိုဆက်သွားပါ",
-                "name": "{way_name}​ပေါ်သို့ {modifier}ကိုဆက်သွားပါ",
-                "destination": "{destination}ဆီသို့ {modifier}ကို ဆက်သွားပါ"
-            },
-            "left": {
-                "default": "လမ်းဆုံလမ်းခွတွင် {modifier}ကိုဆက်သွားပါ",
-                "name": "{way_name}​ပေါ်သို့ {modifier}ကိုဆက်သွားပါ",
-                "destination": "{destination}ဆီသို့ {modifier}ကို ဆက်သွားပါ"
-            },
-            "right": {
                 "default": "လမ်းဆုံလမ်းခွတွင် {modifier}ကိုဆက်သွားပါ",
                 "name": "{way_name}​ပေါ်သို့ {modifier}ကိုဆက်သွားပါ",
                 "destination": "{destination}ဆီသို့ {modifier}ကို ဆက်သွားပါ"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "{modifier}ကိုလာရောက်ပေါင်းဆုံပါ",
-                "name": "{way_name}​ပေါ်သို့ {modifier}ကိုလာရောက်ပေါင်းဆုံပါ",
-                "destination": "{destination}ဆီသို့ {modifier}ကို လာရောက်ပေါင်းဆုံပါ"
-            },
-            "left": {
-                "default": "{modifier}ကိုလာရောက်ပေါင်းဆုံပါ",
-                "name": "{way_name}​ပေါ်သို့ {modifier}ကိုလာရောက်ပေါင်းဆုံပါ",
-                "destination": "{destination}ဆီသို့ {modifier}ကို လာရောက်ပေါင်းဆုံပါ"
-            },
-            "right": {
                 "default": "{modifier}ကိုလာရောက်ပေါင်းဆုံပါ",
                 "name": "{way_name}​ပေါ်သို့ {modifier}ကိုလာရောက်ပေါင်းဆုံပါ",
                 "destination": "{destination}ဆီသို့ {modifier}ကို လာရောက်ပေါင်းဆုံပါ"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "{modifier}ကိုဆက်သွားပါ",
-                "name": "{way_name}​ပေါ်သို့ {modifier}ကိုဆက်သွားပါ",
-                "destination": "{destination}ဆီသို့ {modifier}ကို ဆက်သွားပါ"
-            },
-            "left": {
-                "default": "{modifier}ကိုဆက်သွားပါ",
-                "name": "{way_name}​ပေါ်သို့ {modifier}ကိုဆက်သွားပါ",
-                "destination": "{destination}ဆီသို့ {modifier}ကို ဆက်သွားပါ"
-            },
-            "right": {
                 "default": "{modifier}ကိုဆက်သွားပါ",
                 "name": "{way_name}​ပေါ်သို့ {modifier}ကိုဆက်သွားပါ",
                 "destination": "{destination}ဆီသို့ {modifier}ကို ဆက်သွားပါ"

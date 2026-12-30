@@ -122,18 +122,6 @@
                 "destination": "انعطف {modifier}ا نحو {destination}",
                 "exit": "انعطف {modifier}ا على {way_name}"
             },
-            "left": {
-                "default": "انعطف {modifier}ا",
-                "name": "انعطف {modifier}ا لتبقى على {way_name}",
-                "destination": "انعطف {modifier}ا نحو {destination}",
-                "exit": "انعطف {modifier}ا على {way_name}"
-            },
-            "right": {
-                "default": "انعطف {modifier}ا",
-                "name": "انعطف {modifier}ا لتبقى على {way_name}",
-                "destination": "انعطف {modifier}ا نحو {destination}",
-                "exit": "انعطف {modifier}ا على {way_name}"
-            },
             "straight": {
                 "default": "تابع قدما",
                 "name": "تابع قدما لتبقى على {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "انعطف {modifier}ا نحو {destination}",
                 "junction_name": "انعطف {modifier}ا على {junction_name}"
             },
-            "left": {
-                "default": "انعطف {modifier}ا",
-                "name": "انعطف {modifier}ا على {way_name}",
-                "destination": "انعطف {modifier}ا نحو {destination}",
-                "junction_name": "انعطف {modifier}ا على {junction_name}"
-            },
-            "right": {
-                "default": "انعطف {modifier}ا",
-                "name": "انعطف {modifier}ا على {way_name}",
-                "destination": "انعطف {modifier}ا نحو {destination}",
-                "junction_name": "انعطف {modifier}ا على {junction_name}"
-            },
             "straight": {
                 "default": "تابع قدماً",
                 "name": "تابع إلى الأمام على {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": " توجّه {modifier}",
-                "name": "الزم {modifier} على {way_name}",
-                "destination": "توجّه نحو {modifier} لمسافة {distance} "
-            },
-            "left": {
-                "default": " توجّه {modifier}",
-                "name": "الزم {modifier} على {way_name}",
-                "destination": "توجّه نحو {modifier} لمسافة {distance} "
-            },
-            "right": {
                 "default": " توجّه {modifier}",
                 "name": "الزم {modifier} على {way_name}",
                 "destination": "توجّه نحو {modifier} لمسافة {distance} "
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "انعطف {modifier}",
-                "name": "انعطف {modifier} على {way_name}",
-                "destination": "انعطف {modifier} باتجاه {destination}"
-            },
-            "left": {
-                "default": "انعطف {modifier}",
-                "name": "انعطف {modifier} على {way_name}",
-                "destination": "انعطف {modifier} باتجاه {destination}"
-            },
-            "right": {
                 "default": "انعطف {modifier}",
                 "name": "انعطف {modifier} على {way_name}",
                 "destination": "انعطف {modifier} باتجاه {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "تابع {modifier}ا",
-                "name": "تابع {modifier}ا على {way_name}",
-                "destination": "تابع {modifier} نحو {destination}"
-            },
-            "left": {
-                "default": "تابع {modifier}ا",
-                "name": "تابع {modifier}ا على {way_name}",
-                "destination": "تابع {modifier} نحو {destination}"
-            },
-            "right": {
                 "default": "تابع {modifier}ا",
                 "name": "تابع {modifier}ا على {way_name}",
                 "destination": "تابع {modifier} نحو {destination}"

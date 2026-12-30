@@ -122,18 +122,6 @@
                 "destination": "Veturu {modifier} direkte al {destination}",
                 "exit": "Veturu {modifier} direkte al {way_name}"
             },
-            "left": {
-                "default": "Veturu {modifier}",
-                "name": "Veturu {modifier} al {way_name}",
-                "destination": "Veturu {modifier} direkte al {destination}",
-                "exit": "Veturu {modifier} direkte al {way_name}"
-            },
-            "right": {
-                "default": "Veturu {modifier}",
-                "name": "Veturu {modifier} al {way_name}",
-                "destination": "Veturu {modifier} direkte al {destination}",
-                "exit": "Veturu {modifier} direkte al {way_name}"
-            },
             "straight": {
                 "default": "Veturu rekten",
                 "name": "Veturu rekten al {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "Veturu {modifier} direkte al {destination}",
                 "junction_name": "Veturu {modifier} al {junction_name}"
             },
-            "left": {
-                "default": "Veturu {modifier}",
-                "name": "Veturu {modifier} direkte al {way_name}",
-                "destination": "Veturu {modifier} direkte al {destination}",
-                "junction_name": "Veturu {modifier} al {junction_name}"
-            },
-            "right": {
-                "default": "Veturu {modifier}",
-                "name": "Veturu {modifier} direkte al {way_name}",
-                "destination": "Veturu {modifier} direkte al {destination}",
-                "junction_name": "Veturu {modifier} al {junction_name}"
-            },
             "straight": {
                 "default": "Veturu rekten",
                 "name": "Veturu rekten al {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "Daŭru {modifier} ĉe la vojforko",
-                "name": "Pluu {modifier} al {way_name}",
-                "destination": "Pluu {modifier} direkte al {destination}"
-            },
-            "left": {
-                "default": "Daŭru {modifier} ĉe la vojforko",
-                "name": "Pluu {modifier} al {way_name}",
-                "destination": "Pluu {modifier} direkte al {destination}"
-            },
-            "right": {
                 "default": "Daŭru {modifier} ĉe la vojforko",
                 "name": "Pluu {modifier} al {way_name}",
                 "destination": "Pluu {modifier} direkte al {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Enveturu {modifier}",
-                "name": "Enveturu {modifier} al {way_name}",
-                "destination": "Enveturu {modifier} direkte al {destination}"
-            },
-            "left": {
-                "default": "Enveturu {modifier}",
-                "name": "Enveturu {modifier} al {way_name}",
-                "destination": "Enveturu {modifier} direkte al {destination}"
-            },
-            "right": {
                 "default": "Enveturu {modifier}",
                 "name": "Enveturu {modifier} al {way_name}",
                 "destination": "Enveturu {modifier} direkte al {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Pluu {modifier}",
-                "name": "Pluu {modifier} al {way_name}",
-                "destination": "Pluu {modifier} direkte al {destination}"
-            },
-            "left": {
-                "default": "Pluu {modifier}",
-                "name": "Pluu {modifier} al {way_name}",
-                "destination": "Pluu {modifier} direkte al {destination}"
-            },
-            "right": {
                 "default": "Pluu {modifier}",
                 "name": "Pluu {modifier} al {way_name}",
                 "destination": "Pluu {modifier} direkte al {destination}"

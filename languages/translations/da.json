@@ -122,18 +122,6 @@
                 "destination": "{modifier:turn} mod {destination}",
                 "exit": "{modifier:turn} ad {way_name}"
             },
-            "left": {
-                "default": "{modifier:turn}",
-                "name": "{modifier:turn} videre ad {way_name}",
-                "destination": "{modifier:turn} mod {destination}",
-                "exit": "{modifier:turn} ad {way_name}"
-            },
-            "right": {
-                "default": "{modifier:turn}",
-                "name": "{modifier:turn} videre ad {way_name}",
-                "destination": "{modifier:turn} mod {destination}",
-                "exit": "{modifier:turn} ad {way_name}"
-            },
             "straight": {
                 "default": "Fortsæt ligeud",
                 "name": "Fortsæt ligeud ad {way_name}",
@@ -186,18 +174,6 @@
                 "destination": "{modifier:turn} mod {destination}",
                 "junction_name": "{modifier:turn} vid {junction_name} "
             },
-            "left": {
-                "default": "{modifier:turn}",
-                "name": "{modifier:turn} ad {way_name}",
-                "destination": "{modifier:turn} mod {destination}",
-                "junction_name": "{modifier:turn} vid {junction_name} "
-            },
-            "right": {
-                "default": "{modifier:turn}",
-                "name": "{modifier:turn} ad {way_name}",
-                "destination": "{modifier:turn} mod {destination}",
-                "junction_name": "{modifier:turn} vid {junction_name} "
-            },
             "straight": {
                 "default": "Fortsæt ligeud",
                 "name": "Fortsæt ligeud ad {way_name}",
@@ -213,16 +189,6 @@
         },
         "fork": {
             "default": {
-                "default": "{modifier:fork} ved udfletningen",
-                "name": "{modifier:fork} på {way_name}",
-                "destination": "{modifier:fork} mod {destination}"
-            },
-            "left": {
-                "default": "{modifier:fork} ved udfletningen",
-                "name": "{modifier:fork} på {way_name}",
-                "destination": "{modifier:fork} mod {destination}"
-            },
-            "right": {
                 "default": "{modifier:fork} ved udfletningen",
                 "name": "{modifier:fork} på {way_name}",
                 "destination": "{modifier:fork} mod {destination}"
@@ -255,16 +221,6 @@
         },
         "merge": {
             "default": {
-                "default": "Flet {modifier}",
-                "name": "Flet {modifier} ad {way_name}",
-                "destination": "Flet {modifier} mod {destination}"
-            },
-            "left": {
-                "default": "Flet {modifier}",
-                "name": "Flet {modifier} ad {way_name}",
-                "destination": "Flet {modifier} mod {destination}"
-            },
-            "right": {
                 "default": "Flet {modifier}",
                 "name": "Flet {modifier} ad {way_name}",
                 "destination": "Flet {modifier} mod {destination}"
@@ -302,16 +258,6 @@
         },
         "new name": {
             "default": {
-                "default": "Fortsæt {modifier}",
-                "name": "Fortsæt {modifier} ad {way_name}",
-                "destination": "Fortsæt {modifier} mod {destination}"
-            },
-            "left": {
-                "default": "Fortsæt {modifier}",
-                "name": "Fortsæt {modifier} ad {way_name}",
-                "destination": "Fortsæt {modifier} mod {destination}"
-            },
-            "right": {
                 "default": "Fortsæt {modifier}",
                 "name": "Fortsæt {modifier} ad {way_name}",
                 "destination": "Fortsæt {modifier} mod {destination}"
