@@ -26,6 +26,12 @@
                 "west": "zahod",
                 "northwest": "severozahod"
             },
+            "ref_direction": {
+                "north": "Sever",
+                "east": "Vzhod",
+                "south": "Jug",
+                "west": "Zahod"
+            },
             "modifier": {
                 "left": "levo",
                 "right": "desno",

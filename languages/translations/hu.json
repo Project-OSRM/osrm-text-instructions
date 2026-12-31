@@ -26,6 +26,12 @@
                 "west": "nyugat",
                 "northwest": "északnyugat"
             },
+            "ref_direction": {
+                "north": "Észak",
+                "east": "Kelet",
+                "south": "Dél",
+                "west": "Nyugat"
+            },
             "modifier": {
                 "left": "balra",
                 "right": "jobbra",

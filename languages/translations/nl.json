@@ -26,6 +26,12 @@
                 "west": "west",
                 "northwest": "noordwest"
             },
+            "ref_direction": {
+                "north": "Noord",
+                "east": "Oost",
+                "south": "Zuid",
+                "west": "West"
+            },
             "modifier": {
                 "left": "links",
                 "right": "rechts",

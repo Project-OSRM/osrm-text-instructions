@@ -26,6 +26,12 @@
                 "west": "vest",
                 "northwest": "nordvest"
             },
+            "ref_direction": {
+                "north": "Nord",
+                "east": "Øst",
+                "south": "Sør",
+                "west": "Vest"
+            },
             "modifier": {
                 "left": "venstre",
                 "right": "høyre",

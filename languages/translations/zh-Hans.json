@@ -26,6 +26,12 @@
                 "west": "西",
                 "northwest": "西北"
             },
+            "ref_direction": {
+                "north": "北",
+                "east": "东",
+                "south": "南",
+                "west": "西"
+            },
             "modifier": {
                 "left": "向左",
                 "right": "向右",

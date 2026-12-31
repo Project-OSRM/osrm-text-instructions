@@ -26,6 +26,12 @@
                 "west": "batı",
                 "northwest": "kuzeybatı"
             },
+            "ref_direction": {
+                "north": "Kuzey",
+                "east": "Doğu",
+                "south": "Güney",
+                "west": "Batı"
+            },
             "modifier": {
                 "left": "sol",
                 "right": "sağ",

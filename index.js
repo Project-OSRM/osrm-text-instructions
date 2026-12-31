@@ -84,6 +84,17 @@ module.exports = function(version) {
             }
             name = name.replace(' (' + step.ref + ')', '');
 
+            // OSRM appends direction markers to individual refs. Road labels
+            // can differ from compass bearings (e.g. French "Nord" vs "le nord").
+            var direction = ref && ref.match(/ \$(north|east|south|west)$/);
+            if (direction && direction.index > 0) {
+                var baseRef = ref.slice(0, direction.index);
+                // The name may repeat only the first ref in a list.
+                if (ref !== step.ref) name = name.replace(' (' + ref + ')', '');
+                if (name === ref || name === baseRef) name = '';
+                ref = baseRef + ' ' + instructions[language][version].constants.ref_direction[direction[1]];
+            }
+
             // In attempt to avoid using the highway name of a way,
             // check and see if the step has a class which should signal
             // the ref should be used instead of the name.

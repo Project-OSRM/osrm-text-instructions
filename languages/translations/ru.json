@@ -26,6 +26,12 @@
                 "west": "западном",
                 "northwest": "северо-западном"
             },
+            "ref_direction": {
+                "north": "Север",
+                "east": "Восток",
+                "south": "Юг",
+                "west": "Запад"
+            },
             "modifier": {
                 "left": "налево",
                 "right": "направо",

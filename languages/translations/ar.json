@@ -26,6 +26,12 @@
                 "west": "غرباً",
                 "northwest": "شمالاً غرباً"
             },
+            "ref_direction": {
+                "north": "شمال",
+                "east": "شرق",
+                "south": "جنوب",
+                "west": "غرب"
+            },
             "modifier": {
                 "left": "يسار",
                 "right": "يمين",

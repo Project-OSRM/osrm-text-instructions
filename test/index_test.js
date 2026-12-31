@@ -147,7 +147,20 @@ tape.test('v5 wayName', function(assert) {
         [makeStep('ref', 'name (ref)'), 'Name (ref)'],
         [makeStep('ref; other', 'name (ref; other)'), 'Name (ref)'],
         [makeStep('ref1; ref2', 'name'), 'Name (ref1)'],
-        [makeStep('ref1; ref2', 'name (ref1; ref2)'), 'Name (ref1)']
+        [makeStep('ref1; ref2', 'name (ref1; ref2)'), 'Name (ref1)'],
+        [makeStep('I 495 $north', 'I 495'), 'I 495 North'],
+        [makeStep('I 495 $south', 'I 495 $south'), 'I 495 South'],
+        [makeStep('CA 74 $east; US 1 $west', 'Highway (CA 74 $east; US 1 $west)'), 'Highway (CA 74 East)'],
+        [makeStep('I 495 $north; US 1 $west', 'Beltway (I 495 $north)'), 'Beltway (I 495 North)'],
+        [makeStep('I 495 $north; US 1 $west', 'I 495 $north'), 'I 495 North'],
+        [makeStep('I 495; US 1 $west', ''), 'I 495'],
+        [makeStep('I 495 Nord', ''), 'I 495 Nord'],
+        [makeStep('I 495 $North', ''), 'I 495 $North'],
+        [makeStep(' $west', ''), ' $west'],
+        [makeStep('I 495 $northeast', ''), 'I 495 $northeast'],
+        [makeStep('I 495 $north Business', ''), 'I 495 $north Business'],
+        [makeStep('A$west', ''), 'A$west'],
+        [makeStep('', 'Road $north'), 'Road $north']
     ].forEach((c, i) => {
         assert.equal(v5Compiler.getWayName('en', c[0]), c[1], `correct way name for non motorway test ${i}`);
     });
@@ -159,7 +172,8 @@ tape.test('v5 wayName', function(assert) {
         [makeStep('ref', 'name (ref)'), 'name'],
         [makeStep('ref1', 'name (ref1)'), 'ref1'],
         [makeStep('ref1; ref2', 'name'), 'ref1'],
-        [makeStep('ref1; ref2', 'name (ref1; ref2)'), 'ref1']
+        [makeStep('ref1; ref2', 'name (ref1; ref2)'), 'ref1'],
+        [makeStep('CA 74 $west', 'Ortega Highway'), 'CA 74 West']
     ].forEach((c, i) => {
         assert.equal(v5Compiler.getWayName('en', c[0], {classes: ['motorway']}), c[1], `correct way name for motorway test ${i}`);
     });
@@ -169,7 +183,9 @@ tape.test('v5 wayName', function(assert) {
         [makeStep('123', 'ABC'), 'name ABC (ref 123)'],
         [makeStep('123', 'ABC (123)'), 'name ABC (ref 123)'],
         [makeStep('123; 456', 'ABC (123; 456)'), 'name ABC (ref 123)'],
-        [makeStep('123; 456', 'ABC'), 'name ABC (ref 123)']
+        [makeStep('123; 456', 'ABC'), 'name ABC (ref 123)'],
+        [makeStep('I 495 $north', 'Beltway'), 'name Beltway (ref I 495 North)'],
+        [makeStep('CA 74 $west', ''), 'ref CA 74 West']
     ].forEach((c, i) => {
         assert.equal(v5Compiler.getWayName('en', c[0], {
             formatToken: function(token, value) {
@@ -253,6 +269,29 @@ tape.test('v5 compile', function(t) {
             v5Compiler.compile('foo');
         }, /language code foo not loaded/);
 
+        assert.end();
+    });
+
+    t.test('road directions are independent of departure bearings and destination signs', function(assert) {
+        var step = {
+            maneuver: {
+                type: 'depart',
+                'bearing_after': 90
+            },
+            ref: 'I 495 $north'
+        };
+        assert.equal(v5Compiler.compile('fr', step), 'Se diriger vers l’est sur I 495 Nord');
+        assert.equal(v5Compiler.compile('en', step), 'Head east on I 495 North');
+        assert.equal(step.ref, 'I 495 $north');
+
+        assert.equal(v5Compiler.compile('en', {
+            maneuver: {
+                type: 'turn',
+                modifier: 'right'
+            },
+            ref: 'I 495 $north',
+            destinations: 'I 495 Nord: Montréal'
+        }), 'Turn right towards I 495 Nord: Montréal');
         assert.end();
     });
 

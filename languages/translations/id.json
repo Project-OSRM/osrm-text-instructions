@@ -26,6 +26,12 @@
                 "west": "barat",
                 "northwest": "barat laut"
             },
+            "ref_direction": {
+                "north": "Utara",
+                "east": "Timur",
+                "south": "Selatan",
+                "west": "Barat"
+            },
             "modifier": {
                 "left": "kiri",
                 "right": "kanan",

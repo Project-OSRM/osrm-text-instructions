@@ -26,6 +26,12 @@
                 "west": "zachód",
                 "northwest": "północny zachód"
             },
+            "ref_direction": {
+                "north": "Północ",
+                "east": "Wschód",
+                "south": "Południe",
+                "west": "Zachód"
+            },
             "modifier": {
                 "left": "lewo",
                 "right": "prawo",

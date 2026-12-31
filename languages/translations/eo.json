@@ -26,6 +26,12 @@
                 "west": "okcidenten",
                 "northwest": "nord-okcidenten"
             },
+            "ref_direction": {
+                "north": "Nordo",
+                "east": "Oriento",
+                "south": "Sudo",
+                "west": "Okcidento"
+            },
             "modifier": {
                 "left": "maldekstren",
                 "right": "dekstren",

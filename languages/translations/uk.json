@@ -26,6 +26,12 @@
                 "west": "захід",
                 "northwest": "північний захід"
             },
+            "ref_direction": {
+                "north": "Північ",
+                "east": "Схід",
+                "south": "Південь",
+                "west": "Захід"
+            },
             "modifier": {
                 "left": "ліворуч",
                 "right": "праворуч",

@@ -26,6 +26,12 @@
                 "west": "länteen",
                 "northwest": "luoteeseen"
             },
+            "ref_direction": {
+                "north": "Pohjoinen",
+                "east": "Itä",
+                "south": "Etelä",
+                "west": "Länsi"
+            },
             "modifier": {
                 "left": "vasemmall(e/a)",
                 "right": "oikeall(e/a)",

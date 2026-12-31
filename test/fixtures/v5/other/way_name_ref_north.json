@@ -1,0 +1,43 @@
+{
+    "step": {
+        "maneuver": {
+            "type": "turn",
+            "modifier": "right"
+        },
+        "name": "",
+        "ref": "I 495 $north"
+    },
+    "instructions": {
+        "ar": "اسلك مسار الدوران يمينا على I 495 شمال",
+        "ca": "Gira a la dreta a I 495 Nord",
+        "da": "Drej til højre ad I 495 Nord",
+        "de": "Rechts abbiegen auf I 495 Nord",
+        "en": "Turn right onto I 495 North",
+        "eo": "Turniĝu dekstren al I 495 Nordo",
+        "es": "Gira a la derecha en I 495 Norte",
+        "es-ES": "Gira a la derecha por I 495 Norte",
+        "fi": "Käänny oikeaan tielle I 495 Pohjoinen",
+        "fr": "Tourner à droite sur I 495 Nord",
+        "he": "פנה ימינה לI 495 צפון",
+        "hu": "Forduljon be jobbra az I 495 Észak felé",
+        "id": "Belok kanan ke I 495 Utara",
+        "it": "Svolta a destra in I 495 Nord",
+        "ja": "右折してI 495 北を進む",
+        "ko": "우회전 하시고 I 495 북쪽로 가세요.",
+        "my": "I 495 မြောက်ပေါ်သို့ညာဘက်ကိုလာရောက်ပေါင်းဆုံပါ",
+        "nl": "Ga rechtsaf naar I 495 Noord",
+        "no": "Sving til høyre inn på I 495 Nord",
+        "pl": "Skręć w prawo na I 495 Północ",
+        "pt-BR": "Vire à direita em I 495 Norte",
+        "pt-PT": "Vire à direita para I 495 Norte",
+        "ro": "Virați la dreapta pe I 495 Nord",
+        "ru": "Поверните направо на I 495 Север",
+        "sl": "Zavijte desno na I 495 Sever",
+        "sv": "Sväng höger in på I 495 Norr",
+        "tr": "I 495 Kuzey üzerinde sağa dön",
+        "uk": "Поверніть праворуч на I 495 Північ",
+        "vi": "Quẹo phải vào I 495 Bắc",
+        "yo": "Ya si apa ọtunI 495 Àríwá",
+        "zh-Hans": "右转，驶入I 495 北"
+    }
+}
