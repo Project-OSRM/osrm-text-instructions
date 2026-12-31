@@ -26,6 +26,12 @@
                 "west": "서쪽",
                 "northwest": "북서쪽"
             },
+            "ref_direction": {
+                "north": "북쪽",
+                "east": "동쪽",
+                "south": "남쪽",
+                "west": "서쪽"
+            },
             "modifier": {
                 "left": "좌회전",
                 "right": "우회전",

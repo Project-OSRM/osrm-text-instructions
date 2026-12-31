@@ -26,6 +26,12 @@
                 "west": "מערב",
                 "northwest": "צפון מערב"
             },
+            "ref_direction": {
+                "north": "צפון",
+                "east": "מזרח",
+                "south": "דרום",
+                "west": "מערב"
+            },
             "modifier": {
                 "left": "שמאלה",
                 "right": "ימינה",

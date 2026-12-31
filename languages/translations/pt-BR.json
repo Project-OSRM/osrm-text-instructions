@@ -26,6 +26,12 @@
                 "west": "oeste",
                 "northwest": "noroeste"
             },
+            "ref_direction": {
+                "north": "Norte",
+                "east": "Leste",
+                "south": "Sul",
+                "west": "Oeste"
+            },
             "modifier": {
                 "left": "à esquerda",
                 "right": "à direita",

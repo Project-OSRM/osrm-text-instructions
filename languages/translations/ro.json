@@ -26,6 +26,12 @@
                 "west": "vest",
                 "northwest": "nord-vest"
             },
+            "ref_direction": {
+                "north": "Nord",
+                "east": "Est",
+                "south": "Sud",
+                "west": "Vest"
+            },
             "modifier": {
                 "left": "stânga",
                 "right": "dreapta",

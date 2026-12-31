@@ -26,6 +26,12 @@
                 "west": "tây",
                 "northwest": "tây bắc"
             },
+            "ref_direction": {
+                "north": "Bắc",
+                "east": "Đông",
+                "south": "Nam",
+                "west": "Tây"
+            },
             "modifier": {
                 "left": "trái",
                 "right": "phải",

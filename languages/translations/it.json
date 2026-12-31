@@ -26,6 +26,12 @@
                 "west": "ovest",
                 "northwest": "nord-ovest"
             },
+            "ref_direction": {
+                "north": "Nord",
+                "east": "Est",
+                "south": "Sud",
+                "west": "Ovest"
+            },
             "modifier": {
                 "left": "sinistra",
                 "right": "destra",

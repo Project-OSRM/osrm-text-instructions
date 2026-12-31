@@ -345,6 +345,17 @@ tape.test('verify existence/update fixtures', function(assert) {
                 ref: 'Ref1;Ref2'
             };
             checkOrWrite(baseStep, path.join(basePath, 'way_name_ref'));
+            ['north', 'east', 'south', 'west'].forEach((direction) => {
+                var step = {
+                    maneuver: {
+                        type: 'turn',
+                        modifier: 'right'
+                    },
+                    name: '',
+                    ref: 'I 495 $' + direction
+                };
+                checkOrWrite(step, path.join(basePath, `way_name_ref_${direction}`));
+            });
             baseStep = {
                 maneuver: {
                     type: 'turn',

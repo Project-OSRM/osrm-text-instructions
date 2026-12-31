@@ -2,6 +2,7 @@
 All notable changes to this project will be documented in this file. For change log formatting, see http://keepachangelog.com/
 
 ## Unreleased
+- Translate cardinal directions in road references such as `I 495 $north` into the instruction language. [#396](https://github.com/Project-OSRM/osrm-text-instructions/pull/396)
 - Add TypeScript support. [#321](https://github.com/Project-OSRM/osrm-text-instructions/pull/321)
 
 ## 0.15.0 2024-03-03

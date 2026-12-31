@@ -26,6 +26,12 @@
                 "west": "oorun",
                 "northwest": "ariwa-oorun"
             },
+            "ref_direction": {
+                "north": "Àríwá",
+                "east": "Ìlà-oòrùn",
+                "south": "Gúúsù",
+                "west": "Ìwọ̀-oòrùn"
+            },
             "modifier": {
                 "left": "apa osi",
                 "right": "ọtun",
