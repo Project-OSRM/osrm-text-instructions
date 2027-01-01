@@ -133,31 +133,31 @@
                 "default": "Резко поверните налево",
                 "name": "Резко поверните налево на {way_name:accusative}",
                 "destination": "Резко поверните налево в направлении {destination}",
-                "junction_name": "На {junction_name} резко поверните налево"
+                "junction_name": "На {junction_name:dative} резко поверните налево"
             },
             "sharp right": {
                 "default": "Резко поверните направо",
                 "name": "Резко поверните направо на {way_name:accusative}",
                 "destination": "Резко поверните направо в направлении {destination}",
-                "junction_name": "На {junction_name} резко поверните направо"
+                "junction_name": "На {junction_name:dative} резко поверните направо"
             },
             "slight left": {
                 "default": "Плавно поверните налево",
                 "name": "Плавно поверните налево на {way_name:accusative}",
                 "destination": "Плавно поверните налево в направлении {destination}",
-                "junction_name": "На {junction_name} плавно поверните налево"
+                "junction_name": "На {junction_name:dative} плавно поверните налево"
             },
             "slight right": {
                 "default": "Плавно поверните направо",
                 "name": "Плавно поверните направо на {way_name:accusative}",
                 "destination": "Плавно поверните направо в направлении {destination}",
-                "junction_name": "На {junction_name} плавно поверните направо"
+                "junction_name": "На {junction_name:dative} плавно поверните направо"
             },
             "uturn": {
                 "default": "Развернитесь",
                 "name": "Развернитесь и продолжите движение по {way_name:dative}",
                 "destination": "Развернитесь в направлении {destination}",
-                "junction_name": "Развернитесь на {junction_name}"
+                "junction_name": "Развернитесь на {junction_name:dative}"
             }
         },
         "depart": {
@@ -172,19 +172,19 @@
                 "default": "Поверните {modifier}",
                 "name": "Поверните {modifier} на {way_name:accusative}",
                 "destination": "Поверните {modifier} в направлении {destination}",
-                "junction_name": "На {junction_name} поверните {modifier}"
+                "junction_name": "На {junction_name:dative} поверните {modifier}"
             },
             "straight": {
                 "default": "Двигайтесь прямо",
                 "name": "Двигайтесь прямо по {way_name:dative}",
                 "destination": "Двигайтесь прямо в направлении {destination}",
-                "junction_name": "На {junction_name} двигатесь прямо"
+                "junction_name": "На {junction_name:dative} двигатесь прямо"
             },
             "uturn": {
                 "default": "В конце дороги развернитесь",
                 "name": "Развернитесь в конце {way_name:genitive}",
                 "destination": "В конце дороги развернитесь в направлении {destination}",
-                "junction_name": "В конце дороги развернитесь на {junction_name}"
+                "junction_name": "В конце дороги развернитесь на {junction_name:dative}"
             }
         },
         "fork": {
@@ -472,25 +472,25 @@
                 "default": "Двигайтесь {modifier}",
                 "name": "Двигайтесь {modifier} на {way_name:accusative}",
                 "destination": "Двигайтесь {modifier} в направлении {destination}",
-                "junction_name": "На {junction_name} двигайтесь {modifier}"
+                "junction_name": "На {junction_name:dative} двигайтесь {modifier}"
             },
             "left": {
                 "default": "Поверните налево",
                 "name": "Поверните налево на {way_name:accusative}",
                 "destination": "Поверните налево в направлении {destination}",
-                "junction_name": "На {junction_name} поверните налево"
+                "junction_name": "На {junction_name:dative} поверните налево"
             },
             "right": {
                 "default": "Поверните направо",
                 "name": "Поверните направо на {way_name:accusative}",
                 "destination": "Поверните направо в направлении {destination}",
-                "junction_name": "На {junction_name} поверните направо"
+                "junction_name": "На {junction_name:dative} поверните направо"
             },
             "straight": {
                 "default": "Двигайтесь прямо",
                 "name": "Двигайтесь по {way_name:dative}",
                 "destination": "Двигайтесь в направлении {destination}",
-                "junction_name": "На {junction_name} двигайтесь прямо"
+                "junction_name": "На {junction_name:dative} двигайтесь прямо"
             }
         },
         "use lane": {
