@@ -1,7 +1,14 @@
 # Change Log
 All notable changes to this project will be documented in this file. For change log formatting, see http://keepachangelog.com/
 
-## master
+## Unreleased
+- Add TypeScript support. [#321](https://github.com/Project-OSRM/osrm-text-instructions/pull/321)
+
+## 0.15.0 2024-03-03
+
+- This package now requires Node 16 and above. [#312](https://github.com/Project-OSRM/osrm-text-instructions/pull/312)
+- Added a Catalan localization. [#312](https://github.com/Project-OSRM/osrm-text-instructions/pull/312)
+- Updated translations in Brazilian Portuguese, Danish, Esperanto, French, Hungarian, Japanese, Polish, Russian, Simplified Chinese, Swedish, Ukrainian, and Yoruba. [#312](https://github.com/Project-OSRM/osrm-text-instructions/pull/312)
 
 - Updated Russian translation and grammar for named intersections. [#296](https://github.com/Project-OSRM/osrm-text-instructions/pull/296)
 

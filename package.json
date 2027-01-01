@@ -3,8 +3,9 @@
   "description": "OSRM Text Instructions",
   "url": "https://github.com/Project-OSRM/osrm-text-instructions.js",
   "homepage": "http://project-osrm.org",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "main": "./index.js",
+  "types": "./index.d.ts",
   "license": "BSD-2-Clause",
   "bugs": {
     "url": "https://github.com/Project-OSRM/osrm-text-instructions.js/issues"
@@ -14,15 +15,20 @@
     "url": "git://github.com/Project-OSRM/osrm-text-instructions.js/"
   },
   "devDependencies": {
-    "eslint": "^3.19.0",
-    "mkdirp": "^0.5.1",
-    "request": "^2.79.0",
-    "tape": "^4.9.2"
+    "@eslint/js": "^10.0.1",
+    "@transifex/api": "^8.0.0",
+    "@types/node": "^26.0.0",
+    "eslint": "^10.2.0",
+    "mkdirp": "^3.0.1",
+    "tape": "^5.9.0",
+    "typescript": "^7.0.2"
   },
   "scripts": {
-    "lint": "eslint *.js test/*.js scripts/*.js",
+    "lint": "eslint eslint.config.js index.js languages.js test/*.js scripts/*.js",
     "pretest": "npm run lint",
     "test": "tape test/*_test.js",
-    "transifex": "node scripts/transifex.js"
+    "transifex": "node scripts/transifex.js",
+    "type-check": "tsc --noEmit --project tsconfig.example.json",
+    "validate-types": "tsc --noEmit --project tsconfig.types.json"
   }
 }

@@ -45,9 +45,9 @@
         },
         "modes": {
             "ferry": {
-                "default": "Погрузитесь на паром",
-                "name": "Погрузитесь на паром {way_name}",
-                "destination": "Погрузитесь на паром в направлении {destination}"
+                "default": "Садитесь на паром",
+                "name": "Садитесь на паром {way_name}",
+                "destination": "Садитесь на паром в направлении {destination}"
             }
         },
         "phrase": {
